@@ -54,6 +54,46 @@ export function safeFile(base,rel){
 }
 function files(dir){if(!fs.existsSync(dir))return [];return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>{if(e.isSymbolicLink())throw Error('Symlink source is not allowed');const p=path.join(dir,e.name);return e.isDirectory()?files(p):[p]})}
 function textSafe(s){if(/<\s*(script|iframe|object|embed)\b|javascript\s*:|data\s*:\s*text\/html/i.test(s))throw Error('Unsafe active content')}
+function publishAnnualCalendars(base, put) {
+ const source = path.join(base, 'annual/calendars');
+ if (!fs.existsSync(source)) return;
+ const files = fs.readdirSync(source).filter(name => /^\d{4}\.json$/.test(name)).sort();
+ if (files.length < 1 || files.length > 40) throw Error('Invalid annual calendar count');
+ const entries = files.map(file => {
+  const year = Number(file.slice(0, 4));
+  const payload = fs.readFileSync(safeFile(source, file));
+  const data = JSON.parse(payload.toString('utf8'));
+  if (year < 2026 || year > 2100 || data.year !== year || payload.length > 12_000_000 ||
+      !Array.isArray(data.events) || data.events.length < 1 || data.events.length > 2000) {
+   throw Error('Invalid annual calendar: ' + file);
+  }
+  const validDay = day => typeof day === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(day) &&
+   day.startsWith(year + '-') && !Number.isNaN(Date.parse(day)) && new Date(day).toISOString().startsWith(day + 'T');
+  const eventIds = new Set();
+  for (const event of data.events) {
+   if (!event.id?.trim() || eventIds.has(event.id) || !event.title_id?.trim() ||
+       !validDay(event.start_date) || !validDay(event.end_date) || event.end_date < event.start_date) {
+    throw Error('Invalid annual calendar event in ' + file + ': ' + event.id);
+   }
+   const sourceUrl = new URL(event.official_event_url ?? event.source_url);
+   if (sourceUrl.protocol !== 'https:' || sourceUrl.username || sourceUrl.password) {
+    throw Error('Invalid annual calendar source: ' + event.id);
+   }
+   eventIds.add(event.id);
+  }
+  const sha256 = hash(payload);
+  const output = 'annual/calendars/' + year + '/' + sha256 + '.json';
+  put(output, payload);
+  return {
+   kind: 'calendar', year, language: 'id', id: 'church-calendar-' + year,
+   title: 'Kalender Gereja ' + year, author: 'General Conference',
+   attribution: 'General Conference of Seventh-day Adventists — Special Days and Official Meeting Schedule',
+   rightsStatus: 'verified', offlineAllowed: true, bytes: payload.length, sha256,
+   url: 'https://aiwerek-tech.github.io/sabatku-books/' + output,
+  };
+ });
+ put('annual/catalog.json', {version: 1, entries});
+}
 export function build(base=root,{write=true}={}){
  const config=read(path.join(base,'repository.json'));
  const pins=read(path.join(base,'contracts/lock.json'));
@@ -162,9 +202,10 @@ export function build(base=root,{write=true}={}){
   }
   put('mission/index.json',{schemaVersion:1,quarters});
  }
+ if (config.domain === 'books') publishAnnualCalendars(base, put);
  put('index.html','<!doctype html><meta charset="utf-8"><title>'+config.name+'</title><h1>'+config.name+'</h1><p>Public content catalog Â· '+catalog.length+' published entries</p><a href="catalog.json">Catalog JSON</a>');
  {const out=path.join(base,'public');for(const [p,b]of outputs){const f=path.join(out,p);if(fs.existsSync(f)&&/\/revisions\//.test(p)&&!fs.readFileSync(f).equals(b))throw Error('Immutable revision modified: '+p)}}
- if(write){const out=path.join(base,'public');fs.mkdirSync(out,{recursive:true});for(const [p,b]of [...outputs].sort(([a],[b])=>(a==='catalog.json')-(b==='catalog.json'))){const f=path.join(out,p);fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,b)}}
+ if(write){const out=path.join(base,'public');fs.mkdirSync(out,{recursive:true});for(const [p,b]of [...outputs].sort(([a],[b])=>Number(a.endsWith('catalog.json'))-Number(b.endsWith('catalog.json')))){const f=path.join(out,p);fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,b)}}
  return {documents:documents.length,published:catalog.length,files:outputs.size,catalog:structuredClone(catalog)};
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){try{const {catalog,...summary}=build(root,{write:!process.argv.includes('--check')});console.log(JSON.stringify(summary))}catch(e){console.error(e.message);process.exitCode=1}}
