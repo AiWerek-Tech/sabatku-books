@@ -1,0 +1,66 @@
+{
+  "id": "sabatku-smart-content-2026",
+  "revision": 1,
+  "status": "published",
+  "template": "hero_poster",
+  "tone": "brand",
+  "priority": "important",
+  "pinned": true,
+  "delivery": "inbox",
+  "publishedAt": "2026-11-27T08:00:00Z",
+  "channels": ["all"],
+  "badge": {
+    "id": "Pembaruan SabatKu",
+    "en": "SabatKu Highlight"
+  },
+  "title": {
+    "id": "Konten & Pengumuman SabatKu Kini Tersinkron Otomatis",
+    "en": "SabatKu Content & Announcements Now Sync Automatically"
+  },
+  "summary": {
+    "id": "Renungan Buka Sabat, Renungan Pagi, Sekolah Sabat, Buku, Kalender Gereja, dan pengumuman resmi diperbarui otomatis tanpa update aplikasi.",
+    "en": "Sabbath Opening Devotionals, Morning Devotionals, Sabbath School, Books, Church Calendar, and official notices now refresh automatically."
+  },
+  "image": {
+    "file": "assets/sabatku-smart-content-banner.png",
+    "aspectRatio": "16:9",
+    "caption": {
+      "id": "Sinkronisasi pintar konten & pusat pengumuman SabatKu",
+      "en": "SabatKu smart content sync & announcements hub"
+    }
+  },
+  "content": {
+    "id": {
+      "paragraphs": [
+        "SabatKu kini terhubung langsung dengan repositori konten resmi SabatKu. Setiap kali ada materi bacaan baru, revisi pelajaran Sekolah Sabat, Renungan Buka Sabat, maupun pengumuman penting, aplikasi akan mendeteksinya secara otomatis di latar belakang.",
+        "Konten ringan langsung diperbarui otomatis agar selalu siap dibaca secara offline, sementara buku dan pelajaran tersimpan dapat diperbarui otomatis di Wi-Fi atau dengan satu ketukan dari notifikasi."
+      ],
+      "highlights": [
+        "Cek pembaruan pintar setiap 6 jam dengan hemat kuota (ETag)",
+        "Modul Renungan Buka Sabat 52 pekan kini tersedia dengan sorotan & catatan",
+        "Pengumuman resmi mendukung poster gambar & penanda status dibaca"
+      ],
+      "callout": "Anda dapat mengatur preferensi sinkronisasi Wi-Fi dan memeriksa pembaruan kapan saja melalui Pengaturan → Pembaruan Materi."
+    },
+    "en": {
+      "paragraphs": [
+        "SabatKu is now directly connected to the official SabatKu content repository. Whenever new devotionals, Sabbath School revisions, Sabbath Opening readings, or official notices are published, the app detects them automatically.",
+        "Lightweight daily content updates seamlessly in the background for offline reading, while downloaded books and lessons refresh automatically on Wi-Fi or with one tap."
+      ],
+      "highlights": [
+        "Smart 6-hour background checks with bandwidth-saving ETag validation",
+        "Dedicated 52-week Sabbath Opening Devotional module with highlights & notes",
+        "Official announcements now support rich posters & read/unread tracking"
+      ],
+      "callout": "Manage Wi-Fi auto-update preferences or run a manual check anytime in Settings → Content Updates."
+    }
+  },
+  "primaryAction": {
+    "label": {
+      "id": "Buka Renungan Buka Sabat",
+      "en": "Open Sabbath Devotional"
+    },
+    "target": "sabatku://sabbath-devotional"
+  },
+  "shareable": true
+}

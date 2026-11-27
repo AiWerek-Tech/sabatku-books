@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "sabbath-opening-2026-id",
+  "year": 2026,
+  "language": "id",
+  "title": "Renungan Buka Sabat 2026",
+  "series": "Renungan Buka Sabat",
+  "author": "Tim Konten SabatKu",
+  "attribution": "SabatKu — Renungan Buka Sabat",
+  "rightsStatus": "verified",
+  "offlineAllowed": true,
+  "description": "Kumpulan renungan khusus menyambut Hari Sabat setiap Jumat petang.",
+  "entries": [
+    {
+      "week": 1,
+      "fridayDate": "2026-01-02",
+      "sabbathDate": "2026-01-03",
+      "title": "Judul Renungan Buka Sabat Pekan Pertama",
+      "theme": "Penciptaan & Perhentian",
+      "verseRef": "Kejadian 2:2-3",
+      "verseBook": "GEN",
+      "verseChapter": 2,
+      "verseNumber": 3,
+      "verseText": "",
+      "paragraphs": [
+        "Tuliskan paragraf pertama isi renungan Buka Sabat di sini.",
+        "Tuliskan paragraf kedua dan seterusnya di sini."
+      ],
+      "reflectionQuestions": [
+        "Berkat apa yang paling disyukuri keluarga kita sepanjang pekan ini?",
+        "Bagaimana kita dapat menguduskan waktu Sabat dengan penuh sukacita?"
+      ],
+      "prayer": "Tuhan Pencipta langit dan bumi, terima kasih atas hari Sabat yang kudus. Kiranya damai-Mu memenuhi rumah kami. Amin.",
+      "furtherReadings": [
+        { "title": "Mengingat Hari Sabat", "book": "EXO", "chapter": 20, "verse": 8 },
+        { "title": "Kesukaan pada Hari Sabat", "book": "ISA", "chapter": 58, "verse": 13 }
+      ],
+      "author": ""
+    }
+  ]
+}

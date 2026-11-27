@@ -54,45 +54,577 @@ export function safeFile(base,rel){
 }
 function files(dir){if(!fs.existsSync(dir))return [];return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>{if(e.isSymbolicLink())throw Error('Symlink source is not allowed');const p=path.join(dir,e.name);return e.isDirectory()?files(p):[p]})}
 function textSafe(s){if(/<\s*(script|iframe|object|embed)\b|javascript\s*:|data\s*:\s*text\/html/i.test(s))throw Error('Unsafe active content')}
-function publishAnnualCalendars(base, put) {
- const source = path.join(base, 'annual/calendars');
- if (!fs.existsSync(source)) return;
- const files = fs.readdirSync(source).filter(name => /^\d{4}\.json$/.test(name)).sort();
- if (files.length < 1 || files.length > 40) throw Error('Invalid annual calendar count');
- const entries = files.map(file => {
-  const year = Number(file.slice(0, 4));
-  const payload = fs.readFileSync(safeFile(source, file));
-  const data = JSON.parse(payload.toString('utf8'));
-  if (year < 2026 || year > 2100 || data.year !== year || payload.length > 12_000_000 ||
-      !Array.isArray(data.events) || data.events.length < 1 || data.events.length > 2000) {
-   throw Error('Invalid annual calendar: ' + file);
+function publishAnnualContent(base, put) {
+ const entries = [];
+ const isLeap = year => (year % 4 === 0 && year % 100 !== 0) || year % 400 === 0;
+ const yearDays = year => (isLeap(year) ? 366 : 365);
+ const validDayForYear = (day, year) =>
+  typeof day === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(day) &&
+  day.startsWith(year + '-') && !Number.isNaN(Date.parse(day)) && new Date(day).toISOString().startsWith(day + 'T');
+
+ // 1. Annual Church Calendars (annual/calendars/YYYY.json)
+ const calendarSource = path.join(base, 'annual/calendars');
+ if (fs.existsSync(calendarSource)) {
+  const calendarFiles = fs.readdirSync(calendarSource).filter(name => /^\d{4}\.json$/.test(name)).sort();
+  if (calendarFiles.length > 40) throw Error('Invalid annual calendar count');
+  for (const file of calendarFiles) {
+   const year = Number(file.slice(0, 4));
+   const payload = fs.readFileSync(safeFile(calendarSource, file));
+   const data = JSON.parse(payload.toString('utf8'));
+   const dataYear = data.year ?? data.metadata?.year;
+   if (year < 2026 || year > 2100 || dataYear !== year || payload.length > 12_000_000 ||
+       !Array.isArray(data.events) || data.events.length < 1 || data.events.length > 2000) {
+    throw Error('Invalid annual calendar: ' + file);
+   }
+   const eventIds = new Set();
+   for (const event of data.events) {
+    if (!event.id?.trim() || eventIds.has(event.id) || !event.title_id?.trim() ||
+        !validDayForYear(event.start_date, year) || !validDayForYear(event.end_date, year) || event.end_date < event.start_date) {
+     throw Error('Invalid annual calendar event in ' + file + ': ' + event.id);
+    }
+    const sourceUrl = new URL(event.official_event_url ?? event.source_url);
+    if (sourceUrl.protocol !== 'https:' || sourceUrl.username || sourceUrl.password) {
+     throw Error('Invalid annual calendar source: ' + event.id);
+    }
+    eventIds.add(event.id);
+   }
+   const sha256 = hash(payload);
+   const output = 'annual/calendars/' + year + '/' + sha256 + '.json';
+   put(output, payload);
+   entries.push({
+    kind: 'calendar', year, language: 'id', id: 'church-calendar-' + year,
+    title: 'Kalender Gereja ' + year, author: 'General Conference',
+    attribution: 'General Conference of Seventh-day Adventists — Special Days and Official Meeting Schedule',
+    rightsStatus: 'verified', offlineAllowed: true, bytes: payload.length, sha256,
+    url: 'https://aiwerek-tech.github.io/sabatku-books/' + output,
+   });
   }
-  const validDay = day => typeof day === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(day) &&
-   day.startsWith(year + '-') && !Number.isNaN(Date.parse(day)) && new Date(day).toISOString().startsWith(day + 'T');
-  const eventIds = new Set();
-  for (const event of data.events) {
-   if (!event.id?.trim() || eventIds.has(event.id) || !event.title_id?.trim() ||
-       !validDay(event.start_date) || !validDay(event.end_date) || event.end_date < event.start_date) {
-    throw Error('Invalid annual calendar event in ' + file + ': ' + event.id);
+ }
+
+ // 2. Annual Morning Devotionals (annual/devotionals/YYYY-*.json)
+ const devotionalSource = path.join(base, 'annual/devotionals');
+ if (fs.existsSync(devotionalSource)) {
+  const devFiles = fs.readdirSync(devotionalSource).filter(name => /^\d{4}-[a-zA-Z0-9_-]+\.json$/.test(name)).sort();
+  if (devFiles.length > 40) throw Error('Invalid annual devotional count');
+  for (const file of devFiles) {
+   const raw = fs.readFileSync(safeFile(devotionalSource, file), 'utf8');
+   textSafe(raw);
+   const data = JSON.parse(raw);
+   const year = Number(data.year);
+   const language = data.language;
+   if (!Number.isInteger(year) || year < 2026 || year > 2100 || !['id', 'en'].includes(language) ||
+       !data.id?.trim() || !/^[a-zA-Z0-9_-]{1,120}$/.test(data.id) ||
+       !data.title?.trim() || !data.author?.trim() || !data.attribution?.trim() ||
+       !['verified', 'public-domain'].includes(data.rightsStatus) || data.offlineAllowed !== true ||
+       !Array.isArray(data.entries) || data.entries.length !== yearDays(year)) {
+    throw Error('Invalid annual devotional package: ' + file);
    }
-   const sourceUrl = new URL(event.official_event_url ?? event.source_url);
-   if (sourceUrl.protocol !== 'https:' || sourceUrl.username || sourceUrl.password) {
-    throw Error('Invalid annual calendar source: ' + event.id);
+   const seenDates = new Set();
+   for (const item of data.entries) {
+    if (!validDayForYear(item.date, year) || seenDates.has(item.date) || !item.title?.trim() || !item.html?.trim()) {
+     throw Error('Invalid annual devotional entry in ' + file + ': ' + item.date);
+    }
+    seenDates.add(item.date);
    }
-   eventIds.add(event.id);
+   const payload = Buffer.from(JSON.stringify(data.entries), 'utf8');
+   if (payload.length > 12_000_000) throw Error('Annual devotional exceeds 12 MB limit: ' + file);
+   const sha256 = hash(payload);
+   const output = 'annual/devotionals/' + year + '/' + sha256 + '.json';
+   put(output, payload);
+   entries.push({
+    kind: 'devotional',
+    year,
+    language,
+    id: data.id.trim(),
+    title: data.title.trim(),
+    series: (data.series || (language === 'en' ? 'Morning Devotional' : 'Renungan Pagi')).trim(),
+    author: data.author.trim(),
+    description: (data.description || '').trim(),
+    attribution: data.attribution.trim(),
+    rightsStatus: data.rightsStatus,
+    offlineAllowed: true,
+    bytes: payload.length,
+    sha256,
+    url: 'https://aiwerek-tech.github.io/sabatku-books/' + output,
+   });
+  }
+ }
+
+ // 3. Annual Week of Prayer (annual/wop/*.json)
+ const wopSource = path.join(base, 'annual/wop');
+ if (fs.existsSync(wopSource)) {
+  const wopFiles = fs.readdirSync(wopSource).filter(name => /^[a-zA-Z0-9_-]+\.json$/.test(name)).sort();
+  if (wopFiles.length > 60) throw Error('Invalid annual WOP count');
+  for (const file of wopFiles) {
+   const raw = fs.readFileSync(safeFile(wopSource, file), 'utf8');
+   textSafe(raw);
+   const data = JSON.parse(raw);
+   const year = Number(data.year);
+   const language = data.language;
+   if (!Number.isInteger(year) || year < 2026 || year > 2100 || !['id', 'en'].includes(language) ||
+       !data.id?.trim() || !/^[a-zA-Z0-9_-]{1,120}$/.test(data.id) ||
+       !data.title?.trim() || !data.author?.trim() || !data.attribution?.trim() ||
+       !['verified', 'public-domain'].includes(data.rightsStatus) || data.offlineAllowed !== true ||
+       !Array.isArray(data.days) || data.days.length < 1 || data.days.length > 60) {
+    throw Error('Invalid WOP package: ' + file);
+   }
+   for (const res of data.resources || []) {
+    const u = new URL(res.url);
+    if (u.protocol !== 'https:' || u.username || u.password) throw Error('Invalid WOP resource URL in ' + file);
+   }
+   const payloadObject = {
+    editionId: data.id.trim(),
+    language,
+    introductionTitle: data.introductionTitle || '',
+    introductionParagraphs: data.introductionParagraphs || [],
+    authorBio: data.authorBio || '',
+    backCoverTitle: data.backCoverTitle || '',
+    backCoverParagraphs: data.backCoverParagraphs || [],
+    days: data.days,
+   };
+   const payload = Buffer.from(JSON.stringify(payloadObject, null, 2) + '\n', 'utf8');
+   if (payload.length > 12_000_000) throw Error('WOP payload exceeds 12 MB limit: ' + file);
+   const sha256 = hash(payload);
+   const output = 'annual/wop/' + year + '/' + sha256 + '.json';
+   put(output, payload);
+   entries.push({
+    kind: 'wop',
+    year,
+    language,
+    id: data.id.trim(),
+    title: data.title.trim(),
+    subtitle: (data.subtitle || '').trim(),
+    series: (data.series || (language === 'en' ? 'Week of Prayer' : 'Pekan Doa')).trim(),
+    theme: (data.theme || data.description || '').trim(),
+    author: data.author.trim(),
+    audience: data.audience || 'adult',
+    startDate: data.startDate || '',
+    endDate: data.endDate || '',
+    dayCount: data.days.length,
+    calendarEventId: data.calendarEventId || '',
+    coverUrl: data.coverUrl || '',
+    notes: (data.notes || data.description || '').trim(),
+    description: (data.description || data.notes || '').trim(),
+    attribution: data.attribution.trim(),
+    rightsStatus: data.rightsStatus,
+    offlineAllowed: true,
+    resources: data.resources || [],
+    introductionTitle: data.introductionTitle || '',
+    introductionParagraphs: data.introductionParagraphs || [],
+    authorBio: data.authorBio || '',
+    backCoverTitle: data.backCoverTitle || '',
+    backCoverParagraphs: data.backCoverParagraphs || [],
+    bytes: payload.length,
+    sha256,
+    url: 'https://aiwerek-tech.github.io/sabatku-books/' + output,
+   });
+  }
+ }
+
+ // 4. Annual One-Chapter-a-Day Bible Plans (annual/bible-plans/YYYY.json)
+ const biblePlanSource = path.join(base, 'annual/bible-plans');
+ if (fs.existsSync(biblePlanSource)) {
+  const planFiles = fs.readdirSync(biblePlanSource).filter(name => /^\d{4}\.json$/.test(name)).sort();
+  if (planFiles.length > 40) throw Error('Invalid bible-plan count');
+  for (const file of planFiles) {
+   const year = Number(file.slice(0, 4));
+   const payload = fs.readFileSync(safeFile(biblePlanSource, file));
+   textSafe(payload.toString('utf8'));
+   const data = JSON.parse(payload.toString('utf8'));
+   if (year < 2026 || year > 2100 || data.year !== year || payload.length > 4_000_000 ||
+       !data.id?.trim() || !/^[a-zA-Z0-9_-]{1,120}$/.test(data.id) ||
+       !data.title?.trim() || !data.author?.trim() || !data.attribution?.trim() ||
+       !['verified', 'public-domain'].includes(data.rightsStatus) || data.offlineAllowed !== true ||
+       !Array.isArray(data.readings) || data.readings.length !== yearDays(year)) {
+    throw Error('Invalid annual bible plan: ' + file);
+   }
+   const seenDates = new Set();
+   for (const r of data.readings) {
+    if (!validDayForYear(r.date, year) || seenDates.has(r.date) ||
+        typeof r.bookCode !== 'string' || !/^[1-3]?[A-Z]{2,3}$/.test(r.bookCode) ||
+        !Number.isInteger(r.chapter) || r.chapter < 1 || r.chapter > 150) {
+     throw Error('Invalid bible plan reading in ' + file + ': ' + r.date);
+    }
+    seenDates.add(r.date);
+   }
+   const sha256 = hash(payload);
+   const output = 'annual/bible-plans/' + year + '/' + sha256 + '.json';
+   put(output, payload);
+   entries.push({
+    kind: 'bible-plan',
+    year,
+    language: data.language || 'id',
+    id: data.id.trim(),
+    title: data.title.trim(),
+    author: data.author.trim(),
+    attribution: data.attribution.trim(),
+    sourceUrl: data.sourceUrl || '',
+    rightsStatus: data.rightsStatus,
+    offlineAllowed: true,
+    dayCount: data.readings.length,
+    bytes: payload.length,
+    sha256,
+    url: 'https://aiwerek-tech.github.io/sabatku-books/' + output,
+   });
+  }
+ }
+
+ // 5. Annual Sabbath Opening Devotionals (annual/sabbath-devotionals/YYYY-(id|en).json)
+ const sabbathDevotionalSource = path.join(base, 'annual/sabbath-devotionals');
+ if (fs.existsSync(sabbathDevotionalSource)) {
+  const devFiles = fs.readdirSync(sabbathDevotionalSource).filter(name => /^\d{4}-(id|en)\.json$/.test(name)).sort();
+  if (devFiles.length > 40) throw Error('Invalid sabbath devotional count');
+  for (const file of devFiles) {
+   const match = /^(\d{4})-(id|en)\.json$/.exec(file);
+   const year = Number(match[1]);
+   const language = match[2];
+   const payload = fs.readFileSync(safeFile(sabbathDevotionalSource, file));
+   textSafe(payload.toString('utf8'));
+   const data = JSON.parse(payload.toString('utf8'));
+   if (year < 2026 || year > 2100 || data.year !== year || data.language !== language || payload.length > 12_000_000 ||
+       !data.id?.trim() || !/^[a-zA-Z0-9_-]{1,120}$/.test(data.id) ||
+       !data.title?.trim() || !data.author?.trim() || !data.attribution?.trim() ||
+       !['verified', 'public-domain'].includes(data.rightsStatus) || data.offlineAllowed !== true ||
+       !Array.isArray(data.entries) || data.entries.length < 1 || data.entries.length > 53) {
+    throw Error('Invalid sabbath devotional package: ' + file);
+   }
+   const weeks = new Set();
+   for (const item of data.entries) {
+    if (!Number.isInteger(item.week) || item.week < 1 || item.week > 53 || weeks.has(item.week) ||
+        !item.title?.trim() || !Array.isArray(item.paragraphs) || item.paragraphs.filter(p => typeof p === 'string' && p.trim()).length < 1) {
+     throw Error('Invalid sabbath devotional entry in ' + file + ': week ' + item.week);
+    }
+    weeks.add(item.week);
+   }
+   const sha256 = hash(payload);
+   const output = 'annual/sabbath-devotionals/' + year + '/' + sha256 + '.json';
+   put(output, payload);
+   entries.push({
+    kind: 'sabbath-devotional',
+    year,
+    language,
+    id: data.id.trim(),
+    title: data.title.trim(),
+    series: (data.series || (language === 'en' ? 'Sabbath Opening Devotional' : 'Renungan Buka Sabat')).trim(),
+    author: data.author.trim(),
+    description: (data.description || '').trim(),
+    attribution: data.attribution.trim(),
+    rightsStatus: data.rightsStatus,
+    offlineAllowed: true,
+    entryCount: data.entries.length,
+    bytes: payload.length,
+    sha256,
+    url: 'https://aiwerek-tech.github.io/sabatku-books/' + output,
+   });
+  }
+ }
+
+ // 6. Indonesia Sabbath Regions Directory (annual/sabbath-regions/regions.json)
+ const regionsSource = path.join(base, 'annual/sabbath-regions/regions.json');
+ if (fs.existsSync(regionsSource)) {
+  const payload = fs.readFileSync(safeFile(path.join(base, 'annual/sabbath-regions'), 'regions.json'));
+  textSafe(payload.toString('utf8'));
+  const data = JSON.parse(payload.toString('utf8'));
+  if (!Array.isArray(data.regions) || data.regions.length < 500 || payload.length > 4_000_000) {
+   throw Error('Invalid sabbath regions payload');
+  }
+  const regionIds = new Set();
+  for (const r of data.regions) {
+   if (!r.id?.trim() || regionIds.has(r.id) || !r.name?.trim() || !r.province?.trim() ||
+       typeof r.latitude !== 'number' || r.latitude < -11.5 || r.latitude > 6.5 ||
+       typeof r.longitude !== 'number' || r.longitude < 94.0 || r.longitude > 142.0 ||
+       !Number.isInteger(r.utcOffsetHours) || r.utcOffsetHours < 7 || r.utcOffsetHours > 9) {
+    throw Error('Invalid sabbath region row: ' + r.id);
+   }
+   regionIds.add(r.id);
   }
   const sha256 = hash(payload);
-  const output = 'annual/calendars/' + year + '/' + sha256 + '.json';
+  const output = 'annual/sabbath-regions/' + sha256 + '.json';
   put(output, payload);
-  return {
-   kind: 'calendar', year, language: 'id', id: 'church-calendar-' + year,
-   title: 'Kalender Gereja ' + year, author: 'General Conference',
-   attribution: 'General Conference of Seventh-day Adventists — Special Days and Official Meeting Schedule',
-   rightsStatus: 'verified', offlineAllowed: true, bytes: payload.length, sha256,
+  entries.push({
+   kind: 'sabbath-regions',
+   year: Number(data.year) || 2026,
+   language: 'id',
+   id: (data.id || 'indonesia-sabbath-regions').trim(),
+   title: (data.title || 'Daftar Wilayah Waktu Sabat Indonesia').trim(),
+   author: (data.author || 'Badan Informasi Geospasial (BIG)').trim(),
+   attribution: (data.attribution || data.source || 'Badan Informasi Geospasial (BIG) · Batas Wilayah Administrasi Kabupaten/Kota').trim(),
+   rightsStatus: 'verified',
+   offlineAllowed: true,
+   regionCount: data.regions.length,
+   bytes: payload.length,
+   sha256,
    url: 'https://aiwerek-tech.github.io/sabatku-books/' + output,
+  });
+ }
+
+ if (entries.length > 0) {
+  const annualCatalog = {version: 1, entries};
+  put('annual/catalog.json', annualCatalog);
+  return hash(Buffer.from(JSON.stringify(annualCatalog)));
+ }
+ return null;
+}
+
+const ANNOUNCEMENT_TEMPLATES = new Set([
+ 'hero_poster', 'official_notice', 'feature_spotlight',
+ 'campaign_support', 'event_invitation', 'quote_message',
+]);
+const ANNOUNCEMENT_TONES = new Set(['brand', 'gold', 'emerald', 'crimson', 'slate']);
+const ANNOUNCEMENT_PRIORITIES = new Set(['normal', 'important', 'urgent']);
+const ANNOUNCEMENT_DELIVERIES = new Set(['inbox', 'notification', 'modal_and_notification']);
+const ANNOUNCEMENT_CHANNELS = new Set(['all', 'github', 'github-beta', 'play']);
+const ANNOUNCEMENT_ASPECTS = new Set(['16:9', '4:3', '1:1', '4:5']);
+const MAX_ANNOUNCEMENT_IMAGE_BYTES = 2 * 1024 * 1024;
+const ALLOWED_SABATKU_TARGETS = new Set([
+ 'sabatku://today', 'sabatku://learn', 'sabatku://books', 'sabatku://bible',
+ 'sabatku://sabbath', 'sabatku://sabbath-devotional', 'sabatku://church-calendar',
+ 'sabatku://one-chapter', 'sabatku://kids-bible-plan', 'sabatku://prayer-777',
+ 'sabatku://wop', 'sabatku://devotional', 'sabatku://dashboard-layout',
+ 'sabatku://settings/notifications', 'sabatku://settings/app-update',
+]);
+
+function detectImageExtension(bytes) {
+ if (bytes.length >= 8 && bytes[0] === 0x89 && bytes[1] === 0x50 && bytes[2] === 0x4e && bytes[3] === 0x47) return '.png';
+ if (bytes.length >= 3 && bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff) return '.jpg';
+ if (bytes.length >= 12 && bytes.subarray(0, 4).toString('ascii') === 'RIFF' && bytes.subarray(8, 12).toString('ascii') === 'WEBP') return '.webp';
+ return null;
+}
+
+function validateLocalizedPair(obj, field, file, required = true) {
+ if (!obj || typeof obj !== 'object') {
+  if (required) throw Error(`Announcement ${file}: missing localized ${field}`);
+  return null;
+ }
+ const idText = typeof obj.id === 'string' ? obj.id.trim() : '';
+ const enText = typeof obj.en === 'string' ? obj.en.trim() : '';
+ if (required && !idText) throw Error(`Announcement ${file}: ${field}.id is required`);
+ if (!idText && !enText) return null;
+ return { id: idText || enText, en: enText || idText };
+}
+
+function validateAnnouncementAction(action, field, file) {
+ if (action == null) return null;
+ if (typeof action !== 'object') throw Error(`Announcement ${file}: invalid ${field}`);
+ const label = validateLocalizedPair(action.label, `${field}.label`, file, true);
+ const target = typeof action.target === 'string' ? action.target.trim() : '';
+ const rawUrl = typeof action.url === 'string' ? action.url.trim() : '';
+ if (!target && !rawUrl) throw Error(`Announcement ${file}: ${field} needs target or url`);
+ if (target && !ALLOWED_SABATKU_TARGETS.has(target)) {
+  throw Error(`Announcement ${file}: disallowed internal target ${target}`);
+ }
+ if (rawUrl) {
+  let u;
+  try { u = new URL(rawUrl); } catch { throw Error(`Announcement ${file}: invalid ${field}.url`); }
+  if (u.protocol !== 'https:' || !u.hostname || u.username || u.password) {
+   throw Error(`Announcement ${file}: ${field}.url must be HTTPS without credentials`);
+  }
+ }
+ return { label, ...(target ? { target } : {}), ...(rawUrl ? { url: rawUrl } : {}) };
+}
+
+function publishAnnouncements(base, put) {
+ const announcementsRoot = path.join(base, 'announcements');
+ const itemsDir = path.join(announcementsRoot, 'items');
+ if (!fs.existsSync(itemsDir)) return null;
+ const itemFiles = fs.readdirSync(itemsDir).filter(name => /^[a-z0-9][a-z0-9_-]*\.json$/.test(name)).sort();
+ if (itemFiles.length > 100) throw Error('Too many announcement items (max 100)');
+
+ const seenIds = new Set();
+ const publishedAssets = new Map();
+ const entries = [];
+
+ for (const file of itemFiles) {
+  const raw = fs.readFileSync(safeFile(itemsDir, file), 'utf8');
+  textSafe(raw);
+  const d = JSON.parse(raw);
+  const id = typeof d.id === 'string' ? d.id.trim() : '';
+  if (!/^[a-z0-9][a-z0-9_-]{1,79}$/.test(id) || seenIds.has(id)) {
+   throw Error(`Announcement ${file}: invalid or duplicate id "${id}"`);
+  }
+  seenIds.add(id);
+
+  const status = d.status || 'published';
+  if (!['published', 'draft', 'archived'].includes(status)) {
+   throw Error(`Announcement ${file}: invalid status "${status}"`);
+  }
+  const revision = Number(d.revision ?? 1);
+  if (!Number.isInteger(revision) || revision < 1 || revision > 10_000) {
+   throw Error(`Announcement ${file}: invalid revision`);
+  }
+  const template = d.template || 'official_notice';
+  if (!ANNOUNCEMENT_TEMPLATES.has(template)) {
+   throw Error(`Announcement ${file}: unknown template "${template}"`);
+  }
+  const tone = d.tone || 'brand';
+  if (!ANNOUNCEMENT_TONES.has(tone)) {
+   throw Error(`Announcement ${file}: unknown tone "${tone}"`);
+  }
+  const priority = d.priority || 'normal';
+  if (!ANNOUNCEMENT_PRIORITIES.has(priority)) {
+   throw Error(`Announcement ${file}: unknown priority "${priority}"`);
+  }
+  const delivery = d.delivery || 'inbox';
+  if (!ANNOUNCEMENT_DELIVERIES.has(delivery)) {
+   throw Error(`Announcement ${file}: unknown delivery "${delivery}"`);
+  }
+  if (typeof d.publishedAt !== 'string' || Number.isNaN(Date.parse(d.publishedAt))) {
+   throw Error(`Announcement ${file}: invalid publishedAt`);
+  }
+  if (d.expiresAt != null) {
+   if (typeof d.expiresAt !== 'string' || Number.isNaN(Date.parse(d.expiresAt)) || Date.parse(d.expiresAt) < Date.parse(d.publishedAt)) {
+    throw Error(`Announcement ${file}: invalid expiresAt`);
+   }
+  }
+  const channels = Array.isArray(d.channels) && d.channels.length ? d.channels : ['all'];
+  for (const ch of channels) {
+   if (!ANNOUNCEMENT_CHANNELS.has(ch)) throw Error(`Announcement ${file}: unknown channel "${ch}"`);
+  }
+  const badge = validateLocalizedPair(d.badge, 'badge', file, true);
+  const title = validateLocalizedPair(d.title, 'title', file, true);
+  const summary = validateLocalizedPair(d.summary, 'summary', file, true);
+
+  const normalizeContentLang = (block, lang) => {
+   if (!block || typeof block !== 'object') return null;
+   const paragraphs = Array.isArray(block.paragraphs) ? block.paragraphs.map(p => String(p).trim()).filter(Boolean) : [];
+   const highlights = Array.isArray(block.highlights) ? block.highlights.map(h => String(h).trim()).filter(Boolean) : [];
+   const callout = typeof block.callout === 'string' ? block.callout.trim() : '';
+   const quoteText = typeof block.quoteText === 'string' ? block.quoteText.trim() : '';
+   const quoteSource = typeof block.quoteSource === 'string' ? block.quoteSource.trim() : '';
+   const verseRef = typeof block.verseRef === 'string' ? block.verseRef.trim() : '';
+   if (!paragraphs.length && !quoteText) {
+    throw Error(`Announcement ${file}: content.${lang} needs at least one paragraph or quoteText`);
+   }
+   return {
+    paragraphs,
+    ...(highlights.length ? { highlights } : {}),
+    ...(callout ? { callout } : {}),
+    ...(quoteText ? { quoteText } : {}),
+    ...(quoteSource ? { quoteSource } : {}),
+    ...(verseRef ? { verseRef } : {}),
+   };
   };
+  const contentId = normalizeContentLang(d.content?.id, 'id');
+  if (!contentId) throw Error(`Announcement ${file}: content.id is required`);
+  const contentEn = normalizeContentLang(d.content?.en, 'en') || contentId;
+
+  let image = null;
+  if (d.image != null) {
+   if (typeof d.image !== 'object') throw Error(`Announcement ${file}: invalid image`);
+   const aspectRatio = d.image.aspectRatio || '16:9';
+   if (!ANNOUNCEMENT_ASPECTS.has(aspectRatio)) throw Error(`Announcement ${file}: invalid image.aspectRatio`);
+   const caption = validateLocalizedPair(d.image.caption, 'image.caption', file, false);
+   if (typeof d.image.file === 'string' && d.image.file.trim()) {
+    const imgPath = safeFile(announcementsRoot, d.image.file.trim());
+    const bytes = fs.readFileSync(imgPath);
+    if (!bytes.length || bytes.length > MAX_ANNOUNCEMENT_IMAGE_BYTES) {
+     throw Error(`Announcement ${file}: image exceeds 2 MiB limit or is empty`);
+    }
+    const ext = detectImageExtension(bytes);
+    if (!ext) throw Error(`Announcement ${file}: image must be a valid PNG, JPEG, or WebP`);
+    const sha256 = hash(bytes);
+    const dest = `announcements/assets/${sha256}${ext}`;
+    if (!publishedAssets.has(dest)) {
+     publishedAssets.set(dest, bytes);
+     put(dest, bytes);
+    }
+    image = {
+     url: `https://aiwerek-tech.github.io/sabatku-books/${dest}`,
+     sha256,
+     bytes: bytes.length,
+     aspectRatio,
+     ...(caption ? { caption } : {}),
+    };
+   } else if (typeof d.image.url === 'string' && d.image.url.trim()) {
+    let u;
+    try { u = new URL(d.image.url.trim()); } catch { throw Error(`Announcement ${file}: invalid image.url`); }
+    if (u.protocol !== 'https:' || !u.hostname || u.username || u.password) {
+     throw Error(`Announcement ${file}: image.url must be HTTPS without credentials`);
+    }
+    image = {
+     url: u.href,
+     aspectRatio,
+     ...(caption ? { caption } : {}),
+    };
+   } else {
+    throw Error(`Announcement ${file}: image needs file or url`);
+   }
+  }
+
+  let eventMeta = null;
+  if (d.eventMeta != null) {
+   if (typeof d.eventMeta !== 'object') throw Error(`Announcement ${file}: invalid eventMeta`);
+   eventMeta = {
+    dateLabel: String(d.eventMeta.dateLabel || '').trim(),
+    timeLabel: String(d.eventMeta.timeLabel || '').trim(),
+    location: String(d.eventMeta.location || '').trim(),
+    organizer: String(d.eventMeta.organizer || '').trim(),
+   };
+  }
+
+  let copyBox = null;
+  if (d.copyBox != null) {
+   if (typeof d.copyBox !== 'object' || typeof d.copyBox.value !== 'string' || !d.copyBox.value.trim()) {
+    throw Error(`Announcement ${file}: copyBox.value is required`);
+   }
+   copyBox = {
+    label: validateLocalizedPair(d.copyBox.label, 'copyBox.label', file, true),
+    value: d.copyBox.value.trim(),
+    subtext: typeof d.copyBox.subtext === 'string' ? d.copyBox.subtext.trim() : '',
+    copyLabel: validateLocalizedPair(d.copyBox.copyLabel, 'copyBox.copyLabel', file, false) || { id: 'Salin', en: 'Copy' },
+    dialable: d.copyBox.dialable === true,
+    ...(typeof d.copyBox.progressCurrent === 'number' && typeof d.copyBox.progressTarget === 'number' && d.copyBox.progressTarget > 0
+     ? {
+        progressCurrent: d.copyBox.progressCurrent,
+        progressTarget: d.copyBox.progressTarget,
+        progressUnit: typeof d.copyBox.progressUnit === 'string' ? d.copyBox.progressUnit.trim() : '',
+       }
+     : {}),
+   };
+  }
+
+  const primaryAction = validateAnnouncementAction(d.primaryAction, 'primaryAction', file);
+  const secondaryAction = validateAnnouncementAction(d.secondaryAction, 'secondaryAction', file);
+
+  if (status !== 'published') continue;
+  entries.push({
+   id,
+   revision,
+   template,
+   tone,
+   priority,
+   pinned: d.pinned === true,
+   delivery,
+   publishedAt: d.publishedAt,
+   ...(d.expiresAt ? { expiresAt: d.expiresAt } : {}),
+   channels,
+   ...(d.requiresDonationEnabled === true ? { requiresDonationEnabled: true } : {}),
+   ...(Number.isInteger(d.minVersionCode) ? { minVersionCode: d.minVersionCode } : {}),
+   ...(Number.isInteger(d.maxVersionCode) ? { maxVersionCode: d.maxVersionCode } : {}),
+   badge,
+   title,
+   summary,
+   ...(image ? { image } : {}),
+   content: { id: contentId, en: contentEn },
+   ...(eventMeta ? { eventMeta } : {}),
+   ...(copyBox ? { copyBox } : {}),
+   ...(primaryAction ? { primaryAction } : {}),
+   ...(secondaryAction ? { secondaryAction } : {}),
+   shareable: d.shareable !== false,
+  });
+ }
+
+ entries.sort((a, b) => {
+  if (a.pinned !== b.pinned) return a.pinned ? -1 : 1;
+  const timeDiff = Date.parse(b.publishedAt) - Date.parse(a.publishedAt);
+  if (timeDiff !== 0) return timeDiff;
+  return a.id.localeCompare(b.id);
  });
- put('annual/catalog.json', {version: 1, entries});
+
+ const revision = hash(Buffer.from(JSON.stringify(entries)));
+ const catalogPayload = { schemaVersion: 1, revision, entries };
+ put('announcements/catalog.json', catalogPayload);
+ return revision;
 }
 export function build(base=root,{write=true}={}){
  const config=read(path.join(base,'repository.json'));
@@ -184,9 +716,12 @@ export function build(base=root,{write=true}={}){
  for(const p of plans)for(const t of p.targets){const e=editions.get(t.editionId);if(!e||!e.nodes.some(n=>n.id===t.nodeId))throw Error('Broken reading target');}
  put('reading-plans.json',plans.filter(p=>p.targets.every(t=>editions.get(t.editionId)?.status==='published')));
  catalog.sort((a,b)=>a.id.localeCompare(b.id));
- put('catalog.json',{schemaVersion:config.domain==='books'?'sabatku-library-v1':'sabatku-publications-v1',domain:config.domain,revision:hash(Buffer.from(JSON.stringify(catalog))),entries:catalog,taxonomy:'taxonomy.json'});put('taxonomy.json',taxonomy);
+ const booksRevision=hash(Buffer.from(JSON.stringify(catalog)));
+ put('catalog.json',{schemaVersion:config.domain==='books'?'sabatku-library-v1':'sabatku-publications-v1',domain:config.domain,revision:booksRevision,entries:catalog,taxonomy:'taxonomy.json'});put('taxonomy.json',taxonomy);
+ let missionRevision=null;
  if(config.domain==='books'&&fs.existsSync(path.join(base,'mission'))){
   const quarters=fs.readdirSync(path.join(base,'mission')).filter(f=>/^\d{4}-q[1-4]\.json$/.test(f)).sort();
+  const missionHashes=[];
   for(const file of quarters){
    const q=read(path.join(base,'mission',file));
    if(q.schemaVersion!==1||!q.id||!Array.isArray(q.countries)||!Array.isArray(q.activities))throw Error('Invalid mission companion: '+file);
@@ -199,10 +734,25 @@ export function build(base=root,{write=true}={}){
     for(const s of stories)if(!manifest.nodes.some(n=>n.id===s.id&&n.readingDate===s.date)||!s.englishTextUrl.startsWith('https://sabbath-school.adventech.io/'))throw Error('Mission story relationship is invalid: '+s.id);
    }
    put('mission/'+file,q);
+   missionHashes.push(file+':'+hash(Buffer.from(JSON.stringify(q))));
   }
   put('mission/index.json',{schemaVersion:1,quarters});
+  missionRevision=hash(Buffer.from(missionHashes.join('\n')));
  }
- if (config.domain === 'books') publishAnnualCalendars(base, put);
+ const annualRevision = config.domain === 'books' ? publishAnnualContent(base, put) : null;
+ const announcementsRevision = config.domain === 'books' ? publishAnnouncements(base, put) : null;
+ if (config.domain === 'books') {
+  const combinedRevision = hash(Buffer.from([booksRevision, annualRevision || '', missionRevision || '', announcementsRevision || ''].join('|')));
+  put('content-manifest.json', {
+   schemaVersion: 1,
+   domain: config.domain,
+   booksRevision,
+   annualRevision,
+   missionRevision,
+   announcementsRevision,
+   combinedRevision,
+  });
+ }
  put('index.html','<!doctype html><meta charset="utf-8"><title>'+config.name+'</title><h1>'+config.name+'</h1><p>Public content catalog Â· '+catalog.length+' published entries</p><a href="catalog.json">Catalog JSON</a>');
  {const out=path.join(base,'public');for(const [p,b]of outputs){const f=path.join(out,p);if(fs.existsSync(f)&&/\/revisions\//.test(p)&&!fs.readFileSync(f).equals(b))throw Error('Immutable revision modified: '+p)}}
  if(write){const out=path.join(base,'public');fs.mkdirSync(out,{recursive:true});for(const [p,b]of [...outputs].sort(([a],[b])=>Number(a.endsWith('catalog.json'))-Number(b.endsWith('catalog.json')))){const f=path.join(out,p);fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,b)}}
