@@ -1,6 +1,6 @@
 {
   "id": "dashboard-flexible-layout",
-  "revision": 1,
+  "revision": 2,
   "status": "published",
   "template": "feature_spotlight",
   "tone": "brand",
@@ -25,7 +25,7 @@
     "id": {
       "paragraphs": [
         "Sekarang Anda dapat memilih kartu apa saja yang tampil di halaman Beranda (Hari Ini) serta mengatur urutannya secara fleksibel, termasuk Bacaan Terjadwal, Pekan Doa, Agenda Gereja, dan Waktu Hari Sabat.",
-        "Gunakan prasetel Fokus Inti Saja bila Anda ingin tampilan beranda yang ringkas, atau tampilkan seluruh modul agar seluruh bacaan harian langsung terjangkau."
+        "Gunakan prasetel Fokus Inti Saja bila Anda ingin tampilan beranda yang ringkas, atau tampilkan seluruh kartu agar semua bacaan harian langsung terjangkau."
       ],
       "highlights": [
         "Aktifkan atau sembunyikan kartu beranda kapan saja",
