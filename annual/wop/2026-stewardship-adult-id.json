@@ -41,6 +41,15 @@
       "notes": "Kumpulan materi Bahasa Indonesia."
     },
     {
+      "id": "stw-slides-drive-id",
+      "title": "Folder Slide Presentasi PDF Hari 1–8 (Google Drive · Cadangan)",
+      "type": "drive",
+      "url": "https://drive.google.com/drive/folders/1ktuUhOYvN5yfHe3nybS5Q8lfwvPLZOUs",
+      "language": "id",
+      "offlineAllowed": false,
+      "notes": "Tautan cadangan Google Drive berisi 8 slide presentasi PDF harian Tim SabatKu (164 slide · 35,4 MB total)."
+    },
+    {
       "id": "stw-portal-id",
       "title": "Portal Resmi Departemen Penatalayanan GC",
       "type": "link",
@@ -128,6 +137,16 @@
           "language": "id",
           "offlineAllowed": false,
           "notes": "Rekaman resmi audio renungan harian di Spotify. Putar di browser aplikasi atau aplikasi Spotify."
+        },
+        {
+          "id": "stw-slide-pdf-id-day-1",
+          "title": "Slide Presentasi Hari ke-1 — Menjadi Apa yang Kita Kelola (PDF)",
+          "type": "pdf",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/wop-stewardship-2026-slides-v1/sabatku-wop-2026-stewardship-id-day-01-slides.pdf",
+          "language": "id",
+          "offlineAllowed": true,
+          "durationLabel": "19 slide · 4,1 MB",
+          "notes": "Slide presentasi resmi Tim SabatKu untuk Hari ke-1 (19 slide 16:9 · 4,1 MB). Buka langsung online dalam Mode Slide, unduh offline di latar belakang, atau simpan ke folder Unduhan HP."
         }
       ]
     },
@@ -182,6 +201,16 @@
           "language": "id",
           "offlineAllowed": false,
           "notes": "Rekaman resmi audio renungan harian di Spotify. Putar di browser aplikasi atau aplikasi Spotify."
+        },
+        {
+          "id": "stw-slide-pdf-id-day-2",
+          "title": "Slide Presentasi Hari ke-2 — Mengisi Energi untuk Perjalanan Hidup (PDF)",
+          "type": "pdf",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/wop-stewardship-2026-slides-v1/sabatku-wop-2026-stewardship-id-day-02-slides.pdf",
+          "language": "id",
+          "offlineAllowed": true,
+          "durationLabel": "23 slide · 6,4 MB",
+          "notes": "Slide presentasi resmi Tim SabatKu untuk Hari ke-2 (23 slide 16:9 · 6,4 MB). Buka langsung online dalam Mode Slide, unduh offline di latar belakang, atau simpan ke folder Unduhan HP."
         }
       ]
     },
@@ -248,6 +277,16 @@
           "language": "id",
           "offlineAllowed": false,
           "notes": "Rekaman resmi audio renungan harian di Spotify. Putar di browser aplikasi atau aplikasi Spotify."
+        },
+        {
+          "id": "stw-slide-pdf-id-day-3",
+          "title": "Slide Presentasi Hari ke-3 — Membiasakan Kehadiran Menerima Kasih Karunia (PDF)",
+          "type": "pdf",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/wop-stewardship-2026-slides-v1/sabatku-wop-2026-stewardship-id-day-03-slides.pdf",
+          "language": "id",
+          "offlineAllowed": true,
+          "durationLabel": "22 slide · 4,3 MB",
+          "notes": "Slide presentasi resmi Tim SabatKu untuk Hari ke-3 (22 slide 16:9 · 4,3 MB). Buka langsung online dalam Mode Slide, unduh offline di latar belakang, atau simpan ke folder Unduhan HP."
         }
       ]
     },
@@ -310,6 +349,16 @@
           "language": "id",
           "offlineAllowed": false,
           "notes": "Rekaman resmi audio renungan harian di Spotify. Putar di browser aplikasi atau aplikasi Spotify."
+        },
+        {
+          "id": "stw-slide-pdf-id-day-4",
+          "title": "Slide Presentasi Hari ke-4 — Memelihara Bait Roh Kudus (PDF)",
+          "type": "pdf",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/wop-stewardship-2026-slides-v1/sabatku-wop-2026-stewardship-id-day-04-slides.pdf",
+          "language": "id",
+          "offlineAllowed": true,
+          "durationLabel": "22 slide · 4,5 MB",
+          "notes": "Slide presentasi resmi Tim SabatKu untuk Hari ke-4 (22 slide 16:9 · 4,5 MB). Buka langsung online dalam Mode Slide, unduh offline di latar belakang, atau simpan ke folder Unduhan HP."
         }
       ]
     },
@@ -372,6 +421,16 @@
           "language": "id",
           "offlineAllowed": false,
           "notes": "Rekaman resmi audio renungan harian di Spotify. Putar di browser aplikasi atau aplikasi Spotify."
+        },
+        {
+          "id": "stw-slide-pdf-id-day-5",
+          "title": "Slide Presentasi Hari ke-5 — Handuk dan Baskom (PDF)",
+          "type": "pdf",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/wop-stewardship-2026-slides-v1/sabatku-wop-2026-stewardship-id-day-05-slides.pdf",
+          "language": "id",
+          "offlineAllowed": true,
+          "durationLabel": "21 slide · 4,5 MB",
+          "notes": "Slide presentasi resmi Tim SabatKu untuk Hari ke-5 (21 slide 16:9 · 4,5 MB). Buka langsung online dalam Mode Slide, unduh offline di latar belakang, atau simpan ke folder Unduhan HP."
         }
       ]
     },
@@ -437,6 +496,16 @@
           "language": "id",
           "offlineAllowed": false,
           "notes": "Rekaman resmi audio renungan harian di Spotify. Putar di browser aplikasi atau aplikasi Spotify."
+        },
+        {
+          "id": "stw-slide-pdf-id-day-6",
+          "title": "Slide Presentasi Hari ke-6 — Karunia Sebelum Kejatuhan (PDF)",
+          "type": "pdf",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/wop-stewardship-2026-slides-v1/sabatku-wop-2026-stewardship-id-day-06-slides.pdf",
+          "language": "id",
+          "offlineAllowed": true,
+          "durationLabel": "18 slide · 3,9 MB",
+          "notes": "Slide presentasi resmi Tim SabatKu untuk Hari ke-6 (18 slide 16:9 · 3,9 MB). Buka langsung online dalam Mode Slide, unduh offline di latar belakang, atau simpan ke folder Unduhan HP."
         }
       ]
     },
@@ -506,6 +575,16 @@
           "language": "id",
           "offlineAllowed": false,
           "notes": "Rekaman resmi audio renungan harian di Spotify. Putar di browser aplikasi atau aplikasi Spotify."
+        },
+        {
+          "id": "stw-slide-pdf-id-day-7",
+          "title": "Slide Presentasi Hari ke-7 — Belajar untuk Mengutamakan Tuhan (PDF)",
+          "type": "pdf",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/wop-stewardship-2026-slides-v1/sabatku-wop-2026-stewardship-id-day-07-slides.pdf",
+          "language": "id",
+          "offlineAllowed": true,
+          "durationLabel": "19 slide · 3,7 MB",
+          "notes": "Slide presentasi resmi Tim SabatKu untuk Hari ke-7 (19 slide 16:9 · 3,7 MB). Buka langsung online dalam Mode Slide, unduh offline di latar belakang, atau simpan ke folder Unduhan HP."
         }
       ]
     },
@@ -578,6 +657,16 @@
           "language": "id",
           "offlineAllowed": false,
           "notes": "Rekaman resmi audio renungan harian di Spotify. Putar di browser aplikasi atau aplikasi Spotify."
+        },
+        {
+          "id": "stw-slide-pdf-id-day-8",
+          "title": "Slide Presentasi Hari ke-8 — Menyelaraskan Hati Kita dengan Misi Allah (PDF)",
+          "type": "pdf",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/wop-stewardship-2026-slides-v1/sabatku-wop-2026-stewardship-id-day-08-slides.pdf",
+          "language": "id",
+          "offlineAllowed": true,
+          "durationLabel": "20 slide · 3,9 MB",
+          "notes": "Slide presentasi resmi Tim SabatKu untuk Hari ke-8 (20 slide 16:9 · 3,9 MB). Buka langsung online dalam Mode Slide, unduh offline di latar belakang, atau simpan ke folder Unduhan HP."
         }
       ]
     }
