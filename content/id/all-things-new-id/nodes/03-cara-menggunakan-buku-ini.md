@@ -1,0 +1,7 @@
+# Cara Menggunakan Buku Ini
+
+Baik Kitab Daniel maupun Kitab Wahyu disusun berdasarkan pasal dan ayat. Kitab Daniel terdiri atas 12 pasal dan Kitab Wahyu terdiri atas 22 pasal. Nomor pasal ditampilkan dengan ukuran huruf yang lebih besar, sedangkan ayat-ayat yang menjadi bagian dari pasal tersebut diberi nomor dengan ukuran huruf yang lebih kecil. Sebagai contoh, “Daniel 8:14” merujuk pada Kitab Daniel pasal kedelapan, ayat 14, dan “Wahyu 14:6” merujuk pada Kitab Wahyu pasal keempat belas, ayat 6. [ATN 6.5]
+
+Buku ini dirancang untuk memberi Anda gambaran menyeluruh mengenai tema-tema penuh kuasa yang disajikan dalam Kitab Daniel dan Kitab Wahyu. Meskipun sebagian besar ayatnya sudah jelas dengan sendirinya, beberapa di antaranya memerlukan penjelasan tambahan. Oleh sebab itu, di sepanjang buku ini Anda akan menemukan catatan-catatan yang menerangi bagian-bagian yang lebih sulit. Catatan tersebut ditampilkan dengan jenis huruf yang berbeda tepat di bawah ayat-ayat Alkitab. Karena mungkin masih ada beberapa pertanyaan Anda yang belum terjawab, kesempatan untuk pendalaman lebih lanjut tersedia dengan membaca bagian berwarna cokelat berjudul **“Catatan Tambahan.”** [ATN 7.1]
+
+Penutup agung sejarah dunia akan segera tiba! Dan kedua kitab ini, apabila dibaca dengan penuh perenungan dan saksama, dapat menolong kita memahami apa yang ada tepat di hadapan kita serta bertumbuh menjadi pribadi-pribadi yang penuh keadilan, kebaikan, dan kasih yang siap menyongsong saat itu. [ATN 7.2]

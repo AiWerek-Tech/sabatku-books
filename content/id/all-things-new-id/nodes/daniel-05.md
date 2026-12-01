@@ -1,0 +1,41 @@
+# Daniel 5
+
+### Catatan Tambahan: Informasi Penting tentang Daniel 5
+
+- Sekitar 50 tahun telah berlalu sejak mimpi Nebukadnezar dalam Daniel 2. Daniel kini telah berusia lanjut. Nebukadnezar telah wafat, dan keturunannya, Belsyazar, kini duduk di atas takhta. [ATN 23.3]
+
+- Belsyazar, cucu Nebukadnezar, tidak memiliki rasa hormat yang sama kepada Allah Yang Mahatinggi. [ATN 23.4]
+
+- Pemerintahan Belsyazar atas Babel telah diteguhkan melalui penemuan Tawarikh Nabonidus. [ATN 23.5]
+
+- Di sini, dalam pasal 5, bala tentara Kekaisaran Media-Persia secara harfiah sedang berkemah di luar tembok kota Babel untuk mengepungnya. [ATN 23.6]
+
+- Peralihan dari emas ke perak dalam mimpi Nebukadnezar pada pasal 2 akan segera terjadi. [ATN 23.7]
+
+> **1** Raja Belsyazar mengadakan perjamuan yang besar untuk para pembesarnya, seribu orang jumlahnya; dan di hadapan seribu orang itu ia minum-minum anggur. **2** Dalam kemabukan anggur, Belsyazar menitahkan orang membawa perkakas dari emas dan perak yang telah diambil oleh Nebukadnezar, ayahnya, dari dalam Bait Suci di Yerusalem, supaya raja dan para pembesarnya, para isteri dan para gundik mereka minum dari perkakas itu. **3** Kemudian dibawalah perkakas dari emas dan perak itu, yang diambil dari dalam Bait Suci, Rumah Allah di Yerusalem, lalu raja dan para pembesarnya, para isteri dan para gundik mereka minum dari perkakas itu; **4** mereka minum anggur dan memuji-muji dewa-dewa dari emas dan perak, tembaga, besi, kayu dan batu. [ATN 23.8]
+
+> **5** Pada waktu itu juga tampaklah jari-jari tangan manusia menulis pada kapur dinding istana raja, di depan kaki dian, dan raja melihat punggung tangan yang sedang menulis itu. **6** Lalu raja menjadi pucat, dan pikiran-pikirannya menggelisahkan dia; sendi-sendi pangkal pahanya menjadi lemas dan lututnya berantukan. **7** Kemudian berserulah raja dengan keras, supaya para ahli jampi, para Kasdim dan para ahli nujum dibawa menghadap. Berkatalah raja kepada para orang bijaksana di Babel itu: "Setiap orang yang dapat membaca tulisan ini dan dapat memberitahukan maknanya kepadaku, kepadanya akan dikenakan pakaian dari kain ungu, dan lehernya akan dikalungkan rantai emas, dan di dalam kerajaanku ia akan mempunyai kekuasaan sebagai orang ketiga." **8** Tetapi semua orang bijaksana dari raja, yang telah datang menghadap, tidak sanggup membaca tulisan itu dan tidak sanggup memberitahukan maknanya kepada raja. **9** Sesudah itu sangatlah cemas hati raja Belsyazar dan ia menjadi pucat; juga para pembesarnya terperanjat. [ATN 23.9]
+
+> **10** Karena perkataan raja dan para pembesarnya itu masuklah permaisuri ke dalam ruang perjamuan; berkatalah ia: "Ya raja, kekallah hidup tuanku! Janganlah pikiran-pikiran tuanku menggelisahkan tuanku dan janganlah menjadi pucat; **11** sebab dalam kerajaan tuanku ada seorang yang penuh dengan roh para dewa yang kudus! Dalam zaman ayah tuanku ada terdapat pada orang itu kecerahan, akal budi dan hikmat yang seperti hikmat para dewa. Ia telah diangkat oleh raja Nebukadnezar, ayah tuanku menjadi kepala orang-orang berilmu, para ahli jampi, para Kasdim dan para ahli nujum, **12** karena pada orang itu terdapat roh yang luar biasa dan pengetahuan dan akal budi, sehingga dapat menerangkan mimpi, menyingkapkan hal-hal yang tersembunyi dan menguraikan kekusutan, yakni pada Daniel yang dinamai Beltsazar oleh raja. Baiklah sekarang Daniel dipanggil dan ia akan memberitahukan maknanya!" [ATN 23.10]
+
+> **13** Lalu dibawalah Daniel menghadap raja. Bertanyalah raja kepada Daniel: "Engkaukah Daniel itu, salah seorang buangan yang telah diangkut oleh raja, ayahku, dari tanah Yehuda? **14** Telah kudengar tentang engkau, bahwa engkau penuh dengan roh para dewa, dan bahwa padamu terdapat kecerahan, akal budi dan hikmat yang luar biasa. **15** Kepadaku telah dibawa orang-orang bijaksana, para ahli jampi, supaya mereka membaca tulisan ini dan memberitahukan maknanya kepadaku, tetapi mereka tidak sanggup mengatakan makna perkataan itu. **16** Tetapi telah kudengar tentang engkau, bahwa engkau dapat memberikan makna dan dapat menguraikan kekusutan. Oleh sebab itu, jika engkau dapat membaca tulisan itu dan dapat memberitahukan maknanya kepadaku, maka kepadamu akan dikenakan pakaian dari kain ungu dan pada lehermu akan dikalungkan rantai emas, dan dalam kerajaan ini engkau akan mempunyai kekuasaan sebagai orang ketiga." [ATN 24.1]
+
+> **17** Kemudian Daniel menjawab raja: "Tahanlah hadiah tuanku, berikanlah pemberian tuanku kepada orang lain! Namun demikian, aku akan membaca tulisan itu bagi raja dan memberitahukan maknanya kepada tuanku. **18** Ya tuanku raja! Allah, Yang Mahatinggi, telah memberikan kekuasaan sebagai raja, kebesaran, kemuliaan dan keluhuran kepada Nebukadnezar, ayah tuanku. **19** Dan oleh karena kebesaran yang telah diberikan-Nya kepadanya itu, maka takut dan gentarlah terhadap dia orang-orang dari segala bangsa, suku bangsa dan bahasa; dibunuhnya siapa yang dikehendakinya dan dibiarkannya hidup siapa yang dikehendakinya, ditinggikannya siapa yang dikehendakinya dan direndahkannya siapa yang dikehendakinya. **20** Tetapi ketika ia menjadi tinggi hati dan keras kepala, sehingga berlaku terlalu angkuh, maka ia dijatuhkan dari takhta kerajaannya dan kemuliaannya diambil dari padanya. **21** Ia dihalau dari antara manusia dan hatinya menjadi sama seperti hati binatang, dan tempat tinggalnya ada di antara keledai hutan; kepadanya diberikan makanan rumput seperti kepada lembu, dan tubuhnya basah oleh embun dari langit, sampai ia mengakui, bahwa Allah, Yang Mahatinggi, berkuasa atas kerajaan manusia dan mengangkat siapa yang dikehendaki-Nya untuk kedudukan itu. [ATN 24.2]
+
+> **22** Tetapi tuanku, Belsyazar, anaknya, tidak merendahkan diri, walaupun tuanku mengetahui semuanya ini. **23** Tuanku meninggikan diri terhadap Yang Berkuasa di sorga: perkakas dari Bait-Nya dibawa orang kepada tuanku, lalu tuanku serta para pembesar tuanku, para isteri dan para gundik tuanku telah minum anggur dari perkakas itu; tuanku telah memuji-muji dewa-dewa dari perak dan emas, dari tembaga, besi, kayu dan batu, yang tidak dapat melihat atau mendengar atau mengetahui, dan tidak tuanku muliakan Allah, yang menggenggam nafas tuanku dan menentukan segala jalan tuanku. **24** Sebab itu Ia menyuruh punggung tangan itu dan dituliskanlah tulisan ini. [ATN 25.1]
+
+> **25** Maka inilah tulisan yang tertulis itu: Mené, mené, tekél ufarsin. [ATN 25.2]
+
+> **26** Dan inilah makna perkataan itu: Mené: masa pemerintahan tuanku dihitung oleh Allah dan telah diakhiri; **27** Tekél: tuanku ditimbang dengan neraca dan didapati terlalu ringan; **28** Peres: kerajaan tuanku dipecah dan diberikan kepada orang Media dan Persia." **29** Lalu atas titah Belsyazar dikenakanlah kepada Daniel pakaian dari kain ungu dan pada lehernya dikalungkan rantai emas, dan dimaklumkanlah tentang dia, bahwa di dalam kerajaan ia akan mempunyai kekuasaan sebagai orang ketiga. [ATN 25.4]
+
+> **30** Pada malam itu juga terbunuhlah Belsyazar, raja orang Kasdim itu. **31** Darius, orang Media, menerima pemerintahan ketika ia berumur enam puluh dua tahun. [ATN 25.5]
+
+### Tafsiran
+
+- Belsyazar pasti telah mendengar seluruh kisah tentang Nebukadnezar dan rasa hormatnya kepada Allah Yang Mahatinggi, namun ia memilih untuk tidak memerintah dengan keadilan, kebaikan, ataupun kasih. Akibatnya, Kerajaan Babel pun dihancurkan. [ATN 25.6]
+
+- Allah adalah Penguasa yang berdaulat sepenuhnya. Ia bersabar terhadap mereka yang memerintah atas berbagai bangsa dewasa ini, serta memberkati mereka yang memerintah dengan keadilan, kebaikan, dan kasih. [ATN 25.7]
+
+- Namun, apabila suatu pemerintahan terus-menerus menindas sesama, pada akhirnya kesabaran Allah akan mencapai batasnya, tepat seperti yang terjadi pada Belsyazar. [ATN 25.8]
+
+- Jika Anda sedang mengalami penindasan, ingatlah nubuat Daniel 2 dan taruhlah kepercayaan Anda kepada Allah. Keadilan akan segera datang! Kesudahan segala sesuatu dan permulaan kerajaan Allah yang kekal, yang penuh dengan keadilan, kebaikan, dan kasih, sudah hampir tiba. [ATN 25.9]

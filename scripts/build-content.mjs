@@ -742,6 +742,20 @@ export function build(base=root,{write=true}={}){
  const annualRevision = config.domain === 'books' ? publishAnnualContent(base, put) : null;
  const announcementsRevision = config.domain === 'books' ? publishAnnouncements(base, put) : null;
  if (config.domain === 'books') {
+  const sharedCoversDir = path.join(base, 'assets/covers');
+  if (fs.existsSync(sharedCoversDir)) {
+   const coverFiles = fs.readdirSync(sharedCoversDir).filter(name => /^[a-z0-9][a-z0-9._-]*\.(?:jpg|jpeg|png|webp)$/i.test(name)).sort();
+   for (const file of coverFiles) {
+    const coverBytes = fs.readFileSync(safeFile(sharedCoversDir, file));
+    if (!coverBytes.length || coverBytes.length > MAX_ANNOUNCEMENT_IMAGE_BYTES) {
+     throw Error(`Shared cover ${file} is empty or exceeds 2 MiB limit`);
+    }
+    validateBookCover(coverBytes);
+    put('assets/covers/' + file, coverBytes);
+   }
+  }
+ }
+ if (config.domain === 'books') {
   const combinedRevision = hash(Buffer.from([booksRevision, annualRevision || '', missionRevision || '', announcementsRevision || ''].join('|')));
   put('content-manifest.json', {
    schemaVersion: 1,

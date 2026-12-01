@@ -33,7 +33,7 @@ function rootCopy(){
 }
 test('published editions, including Elia Modern, enter the catalog with official sources',()=>{
  const result=build(root,{write:false});
- assert.equal(result.published,7);
+ assert.equal(result.published,8);
  const elia=JSON.parse(fs.readFileSync(path.join(root,'content/id/elia-modern/edition.json'),'utf8'));
  assert.equal(elia.status,'published');
  assert.ok(result.catalog.some(entry=>entry.id==='edition:elia-modern:id:sabatku'));
@@ -55,7 +55,30 @@ test('published editions, including Elia Modern, enter the catalog with official
  assert.equal(english.nodes.filter(node=>node.id.startsWith('chapter-')).length,42);
  assert.equal(english.sources.find(source=>source.primary).url,'https://egwwritings.org/read?panels=p12269.2&index=0');
  assert.equal(english.sources.find(source=>source.kind==='pdf').offlineAllowed,true);
- assert.equal(result.documents,15);
+ assert.equal(result.documents,17);
+ const atnWork=JSON.parse(fs.readFileSync(path.join(root,'content/id/all-things-new-id/work.json'),'utf8'));
+ const atnEdition=JSON.parse(fs.readFileSync(path.join(root,'content/id/all-things-new-id/edition.json'),'utf8'));
+ assert.equal(atnWork.id,'work:all-things-new');
+ assert.equal(atnWork.author,'Shane Anderson');
+ assert.equal(atnWork.externalIdentifiers.find(item=>item.providerId==='egw-writings').value,'14894');
+ assert.equal(atnEdition.id,'edition:all-things-new:id:sabatku');
+ assert.equal(atnEdition.status,'published');
+ assert.equal(atnEdition.rights.status,'verified');
+ assert.equal(atnEdition.rights.offlineAllowed,true);
+ assert.equal(atnEdition.nodes.filter(node=>node.id.startsWith('chapter-daniel-')).length,12);
+ assert.equal(atnEdition.nodes.filter(node=>node.id.startsWith('chapter-revelation-')).length,22);
+ for(const node of atnEdition.nodes){
+  const body=fs.readFileSync(path.join(root,'content/id/all-things-new-id',node.file),'utf8');
+  assert.ok(body.trim().length>80,`${node.id} must have complete Indonesian content`);
+  assert.doesNotMatch(body,/Konten buku ini masih dalam proses/,`${node.id} must not contain pending placeholder`);
+ }
+ const atnCatalog=result.catalog.find(entry=>entry.id==='edition:all-things-new:id:sabatku');
+ assert.ok(atnCatalog,'published All Things New Indonesian edition must enter catalog');
+ assert.equal(atnCatalog.locale,'id');
+ assert.equal(atnCatalog.author,'Shane Anderson');
+ assert.equal(atnCatalog.contentMode,'hosted');
+ assert.equal(atnCatalog.offlineAllowed,true);
+ assert.ok(fs.existsSync(path.join(root,'assets/covers/all-things-new.jpg')));
  assert.equal(result.catalog.find(entry=>entry.locale==='en').id,'edition:love-under-fire:en:sabatku');
  assert.equal(result.catalog.find(entry=>entry.locale==='en').contentMode,'hosted');
  assert.equal(result.catalog.find(entry=>entry.locale==='en').sources.find(source=>source.kind==='pdf').offlineAllowed,true);

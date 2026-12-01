@@ -1,0 +1,393 @@
+{
+  "kind": "edition",
+  "id": "edition:all-things-new:id:sabatku",
+  "key": "all-things-new-id",
+  "workId": "work:all-things-new",
+  "locale": "id",
+  "title": "Segala Sesuatu Menjadi Baru — Nubuat Pengharapan",
+  "description": "Buku misi global OneVoice27 (#AllThingsNew) karya Shane Anderson yang menguraikan kitab Daniel dan Wahyu pasal demi pasal dengan tafsiran praktis, catatan tambahan, dan glosarium simbol nubuat yang menuntun pada pengharapan di dalam Kristus.",
+  "revision": "1",
+  "status": "published",
+  "rights": {
+    "status": "verified",
+    "attribution": "All Things New—Prophecies of Hope oleh Shane Anderson (Review and Herald Publishing Association, 2027). Edisi Bahasa Indonesia standar GMAHK untuk aplikasi SabatKu; kutipan ayat Alkitab menggunakan Alkitab Terjemahan Baru (TB) © Lembaga Alkitab Indonesia.",
+    "offlineAllowed": true,
+    "permissionNote": "Edisi Bahasa Indonesia buku misi global OneVoice27 (#AllThingsNew) ini telah selesai diterjemahkan secara utuh (43 node: Daniel 1–12, Wahyu 1–22 dengan teks Alkitab TB LAI, seluruh Catatan Tambahan, Tafsiran, Struktur Kiastik, dan Glosarium) dan diterbitkan untuk penggunaan digital serta penyimpanan offline di aplikasi SabatKu."
+  },
+  "primaryThemeId": "prophecy-eschatology",
+  "themeIds": [
+    "prophecy-eschatology",
+    "prophecy-eschatology:daniel",
+    "prophecy-eschatology:revelation",
+    "biblical-studies",
+    "biblical-studies:commentaries"
+  ],
+  "collectionIds": [
+    "official-church-guides"
+  ],
+  "audienceIds": [
+    "all",
+    "adults",
+    "young-adults"
+  ],
+  "sourceUrl": "https://m.egwwritings.org/en/book/14894.0",
+  "sources": [
+    {
+      "kind": "online-text",
+      "label": "Baca edisi Inggris di EGW Writings",
+      "url": "https://m.egwwritings.org/en/book/14894.0",
+      "primary": true,
+      "offlineAllowed": false
+    },
+    {
+      "kind": "provider-page",
+      "label": "Halaman resmi buku OneVoice27",
+      "url": "https://onevoice27.org/allthingsnewbook",
+      "primary": false,
+      "offlineAllowed": false
+    }
+  ],
+  "cover": "assets/cover.jpg",
+  "nodes": [
+    {
+      "id": "front-information",
+      "order": 0,
+      "title": "Informasi tentang Buku",
+      "nodeType": "front-matter",
+      "file": "nodes/00-informasi-buku.md"
+    },
+    {
+      "id": "part-daniel",
+      "order": 1,
+      "title": "Bagian I — Kitab Daniel",
+      "nodeType": "part",
+      "file": "nodes/01-bagian-daniel.md"
+    },
+    {
+      "id": "daniel-introduction",
+      "order": 1,
+      "title": "Pendahuluan Kitab Daniel",
+      "nodeType": "section",
+      "file": "nodes/02-daniel-pendahuluan.md",
+      "parentId": "part-daniel"
+    },
+    {
+      "id": "daniel-how-to-use",
+      "order": 2,
+      "title": "Cara Menggunakan Buku Ini",
+      "nodeType": "section",
+      "file": "nodes/03-cara-menggunakan-buku-ini.md",
+      "parentId": "part-daniel"
+    },
+    {
+      "id": "chapter-daniel-01",
+      "order": 3,
+      "title": "Daniel 1",
+      "nodeType": "chapter",
+      "file": "nodes/daniel-01.md",
+      "parentId": "part-daniel"
+    },
+    {
+      "id": "chapter-daniel-02",
+      "order": 4,
+      "title": "Daniel 2",
+      "nodeType": "chapter",
+      "file": "nodes/daniel-02.md",
+      "parentId": "part-daniel"
+    },
+    {
+      "id": "chapter-daniel-03",
+      "order": 5,
+      "title": "Daniel 3",
+      "nodeType": "chapter",
+      "file": "nodes/daniel-03.md",
+      "parentId": "part-daniel"
+    },
+    {
+      "id": "chapter-daniel-04",
+      "order": 6,
+      "title": "Daniel 4",
+      "nodeType": "chapter",
+      "file": "nodes/daniel-04.md",
+      "parentId": "part-daniel"
+    },
+    {
+      "id": "chapter-daniel-05",
+      "order": 7,
+      "title": "Daniel 5",
+      "nodeType": "chapter",
+      "file": "nodes/daniel-05.md",
+      "parentId": "part-daniel"
+    },
+    {
+      "id": "chapter-daniel-06",
+      "order": 8,
+      "title": "Daniel 6",
+      "nodeType": "chapter",
+      "file": "nodes/daniel-06.md",
+      "parentId": "part-daniel"
+    },
+    {
+      "id": "chapter-daniel-07",
+      "order": 9,
+      "title": "Daniel 7",
+      "nodeType": "chapter",
+      "file": "nodes/daniel-07.md",
+      "parentId": "part-daniel"
+    },
+    {
+      "id": "chapter-daniel-08",
+      "order": 10,
+      "title": "Daniel 8",
+      "nodeType": "chapter",
+      "file": "nodes/daniel-08.md",
+      "parentId": "part-daniel"
+    },
+    {
+      "id": "chapter-daniel-09",
+      "order": 11,
+      "title": "Daniel 9",
+      "nodeType": "chapter",
+      "file": "nodes/daniel-09.md",
+      "parentId": "part-daniel"
+    },
+    {
+      "id": "chapter-daniel-10",
+      "order": 12,
+      "title": "Daniel 10",
+      "nodeType": "chapter",
+      "file": "nodes/daniel-10.md",
+      "parentId": "part-daniel"
+    },
+    {
+      "id": "chapter-daniel-11",
+      "order": 13,
+      "title": "Daniel 11",
+      "nodeType": "chapter",
+      "file": "nodes/daniel-11.md",
+      "parentId": "part-daniel"
+    },
+    {
+      "id": "chapter-daniel-12",
+      "order": 14,
+      "title": "Daniel 12",
+      "nodeType": "chapter",
+      "file": "nodes/daniel-12.md",
+      "parentId": "part-daniel"
+    },
+    {
+      "id": "part-revelation",
+      "order": 2,
+      "title": "Bagian II — Kitab Wahyu",
+      "nodeType": "part",
+      "file": "nodes/20-bagian-wahyu.md"
+    },
+    {
+      "id": "revelation-introduction",
+      "order": 1,
+      "title": "Pendahuluan Kitab Wahyu",
+      "nodeType": "section",
+      "file": "nodes/21-wahyu-pendahuluan.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "revelation-about",
+      "order": 2,
+      "title": "Tentang Kitab Wahyu",
+      "nodeType": "section",
+      "file": "nodes/22-tentang-kitab-wahyu.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "revelation-chiastic-structure",
+      "order": 3,
+      "title": "Catatan Tambahan: Struktur Kiastik Kitab Wahyu",
+      "nodeType": "section",
+      "file": "nodes/23-struktur-kiastik-wahyu.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-01",
+      "order": 4,
+      "title": "Wahyu 1",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-01.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-02",
+      "order": 5,
+      "title": "Wahyu 2",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-02.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-03",
+      "order": 6,
+      "title": "Wahyu 3",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-03.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-04",
+      "order": 7,
+      "title": "Wahyu 4",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-04.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-05",
+      "order": 8,
+      "title": "Wahyu 5",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-05.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-06",
+      "order": 9,
+      "title": "Wahyu 6",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-06.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-07",
+      "order": 10,
+      "title": "Wahyu 7",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-07.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-08",
+      "order": 11,
+      "title": "Wahyu 8",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-08.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-09",
+      "order": 12,
+      "title": "Wahyu 9",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-09.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-10",
+      "order": 13,
+      "title": "Wahyu 10",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-10.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-11",
+      "order": 14,
+      "title": "Wahyu 11",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-11.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-12",
+      "order": 15,
+      "title": "Wahyu 12",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-12.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-13",
+      "order": 16,
+      "title": "Wahyu 13",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-13.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-14",
+      "order": 17,
+      "title": "Wahyu 14",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-14.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-15",
+      "order": 18,
+      "title": "Wahyu 15",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-15.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-16",
+      "order": 19,
+      "title": "Wahyu 16",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-16.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-17",
+      "order": 20,
+      "title": "Wahyu 17",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-17.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-18",
+      "order": 21,
+      "title": "Wahyu 18",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-18.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-19",
+      "order": 22,
+      "title": "Wahyu 19",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-19.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-20",
+      "order": 23,
+      "title": "Wahyu 20",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-20.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-21",
+      "order": 24,
+      "title": "Wahyu 21",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-21.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "chapter-revelation-22",
+      "order": 25,
+      "title": "Wahyu 22",
+      "nodeType": "chapter",
+      "file": "nodes/wahyu-22.md",
+      "parentId": "part-revelation"
+    },
+    {
+      "id": "glossary",
+      "order": 3,
+      "title": "Glosarium Istilah dan Simbol Kitab Daniel dan Wahyu",
+      "nodeType": "glossary",
+      "file": "nodes/99-glosarium.md"
+    }
+  ]
+}
