@@ -9,6 +9,8 @@
   "scripts": {
     "validate": "node scripts/build-content.mjs --check",
     "build:content": "node scripts/build-content.mjs",
+    "build:hymnal": "node scripts/build-hymnal.mjs",
+    "validate:hymnal": "node scripts/build-hymnal.mjs --check",
     "test": "node --test --test-concurrency=1 tests/*.test.mjs",
     "manage:books": "node scripts/manage-books.mjs"
   },
