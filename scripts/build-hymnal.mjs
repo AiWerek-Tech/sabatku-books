@@ -189,7 +189,7 @@ export function buildHymnalPackages({
     schemaVersion: 'sabatku-hymnal-manifest-v1',
     contentVersion: editionsManifest.map((e) => `${e.code}@${e.revision}`).join(';'),
     minAppVersionCode: 29,
-    generatedAt: '2026-12-07T12:00:00Z',
+    generatedAt: '2026-12-08T00:00:00Z',
     updatePolicy: {
       checkIntervalHours: 24,
       wifiRecommendedThresholdBytes: 5242880,
@@ -211,6 +211,11 @@ export function buildHymnalPackages({
     fs.writeFileSync(path.join(outDir, 'license-index.json'), `${JSON.stringify({ generatedAt: manifest.generatedAt, editions: licenseIndex }, null, 2)}\n`);
     fs.writeFileSync(path.join(outDir, 'attribution.json'), `${JSON.stringify({ generatedAt: manifest.generatedAt, attributions }, null, 2)}\n`);
     fs.writeFileSync(path.join(outDir, 'quality-report.json'), `${JSON.stringify({ mode, editions: qualityEditions }, null, 2)}\n`);
+    // Copy optional static partitur images into public/hymnal/partitur when present
+    const partiturSrc = path.join(repoRoot, 'hymnal', 'partitur');
+    if (fs.existsSync(partiturSrc)) {
+      fs.cpSync(partiturSrc, path.join(outDir, 'partitur'), { recursive: true, force: true });
+    }
     // Always write manifest.json last so clients never see partial publishes
     fs.writeFileSync(path.join(outDir, 'manifest.json'), `${JSON.stringify(manifest, null, 2)}\n`);
   }

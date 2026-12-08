@@ -5,14 +5,28 @@ import os from 'node:os';
 import path from 'node:path';
 import { buildHymnalPackages } from '../scripts/build-hymnal.mjs';
 
-test('build-hymnal validates and builds verified public-domain edition cleanly', () => {
+test('build-hymnal validates and builds authorized LSEB, LSEL, and SDA Hymnal editions cleanly', () => {
   const tmpOut = fs.mkdtempSync(path.join(os.tmpdir(), 'sabatku-hymnal-out-'));
   try {
     const res = buildHymnalPackages({ outDir: tmpOut, mode: 'production', checkOnly: false });
     assert.equal(res.manifest.schemaVersion, 'sabatku-hymnal-manifest-v1');
-    assert.equal(res.manifest.editions.length, 1);
-    assert.equal(res.manifest.editions[0].code, 'sda-pd');
-    assert.equal(res.manifest.editions[0].songCount, 46);
+    assert.equal(res.manifest.editions.length, 3);
+
+    const byCode = Object.fromEntries(res.manifest.editions.map((e) => [e.code, e]));
+    assert.equal(byCode.lseb.songCount, 525);
+    assert.equal(byCode.lseb.capabilities.notation, true);
+    assert.equal(byCode.lseb.capabilities.vocalAudio, false);
+    assert.equal(byCode.lseb.capabilities.instrumentalAudio, false);
+
+    assert.equal(byCode.lsel.songCount, 342);
+    assert.equal(byCode.lsel.capabilities.notation, true);
+    assert.equal(byCode.lsel.capabilities.vocalAudio, false);
+    assert.equal(byCode.lsel.capabilities.instrumentalAudio, false);
+
+    assert.equal(byCode.hymnal.songCount, 695);
+    assert.equal(byCode.hymnal.capabilities.vocalAudio, false);
+    assert.equal(byCode.hymnal.capabilities.instrumentalAudio, false);
+
     assert.equal(fs.existsSync(path.join(tmpOut, 'manifest.json')), true);
     assert.equal(fs.existsSync(path.join(tmpOut, 'license-index.json')), true);
   } finally {
@@ -24,12 +38,12 @@ test('build-hymnal production mode rejects BLOCKED_PENDING_LICENSE editions', ()
   const tmpSrc = fs.mkdtempSync(path.join(os.tmpdir(), 'sabatku-hymnal-src-'));
   const tmpOut = fs.mkdtempSync(path.join(os.tmpdir(), 'sabatku-hymnal-out-'));
   try {
-    const base = JSON.parse(fs.readFileSync(path.resolve('hymnal/sources/sda-pd.json'), 'utf8'));
-    base.edition.code = 'lseb-unlicensed-test';
+    const base = JSON.parse(fs.readFileSync(path.resolve('hymnal/sources/lseb.json'), 'utf8'));
+    base.edition.code = 'pk-unlicensed-test';
     base.edition.license.status = 'BLOCKED_PENDING_LICENSE';
     base.edition.license.redistributionAllowed = false;
     base.songs = [base.songs[0]];
-    base.songs[0].id = 'lseb-unlicensed-test:001';
+    base.songs[0].id = 'pk-unlicensed-test:001';
     base.curatedCollections = [];
     fs.writeFileSync(path.join(tmpSrc, 'blocked.json'), JSON.stringify(base));
 
