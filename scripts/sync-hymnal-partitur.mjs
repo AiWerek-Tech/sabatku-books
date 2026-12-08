@@ -4,57 +4,53 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, '..');
-const sourcesDir = path.join(repoRoot, 'hymnal', 'sources');
 const partiturDir = path.join(repoRoot, 'hymnal', 'partitur');
 
 /**
- * Mirrors authorized sheet music (partitur) JPEGs for lseb & lsel into
- * `hymnal/partitur/<edition>/<nnn>.jpg` so `build-hymnal.mjs` can publish them
- * statically on GitHub Pages without bundling large images inside the Android APK.
+ * Imports locally authorized sheet music (partitur) image files from a maintainer folder
+ * into `hymnal/partitur/<edition>/<nnn>.jpg` so `build-hymnal.mjs` can publish them
+ * statically on GitHub Pages without inflating the Android APK.
  *
- * Strictly skips any audio/non-notation media.
+ * Usage:
+ *   node scripts/sync-hymnal-partitur.mjs --edition=lseb --source-dir="D:\path\to\lseb-partitur"
  */
-async function syncPartitur() {
-  const files = fs.readdirSync(sourcesDir).filter((f) => f.endsWith('.json')).sort();
-  let downloaded = 0;
-  let skipped = 0;
-  let failed = 0;
-
-  for (const file of files) {
-    const doc = JSON.parse(fs.readFileSync(path.join(sourcesDir, file), 'utf8'));
-    const edCode = doc.edition.code;
-    const outEdDir = path.join(partiturDir, edCode);
-    fs.mkdirSync(outEdDir, { recursive: true });
-
-    for (const song of doc.songs) {
-      for (const m of song.media ?? []) {
-        if (m.mediaType !== 'NOTATION' || !m.fallbackUrl) continue;
-        const padNum = String(song.numberInt ?? song.number).padStart(3, '0');
-        const target = path.join(outEdDir, `${padNum}.jpg`);
-        if (fs.existsSync(target) && fs.statSync(target).size > 1024) {
-          skipped++;
-          continue;
-        }
-        try {
-          const resp = await fetch(m.fallbackUrl, { headers: { 'User-Agent': 'SabatKu-PartiturSync/1.0' } });
-          if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-          const buf = Buffer.from(await resp.arrayBuffer());
-          // Verify JPEG magic bytes (FF D8 FF)
-          if (buf.length < 1024 || buf[0] !== 0xff || buf[1] !== 0xd8 || buf[2] !== 0xff) {
-            throw new Error('Invalid JPEG header');
-          }
-          fs.writeFileSync(target, buf);
-          downloaded++;
-        } catch (err) {
-          failed++;
-          console.error(`Failed ${edCode} #${song.number}: ${err.message}`);
-        }
-      }
-    }
+function importLocalPartitur() {
+  const editionArg = process.argv.find((a) => a.startsWith('--edition='))?.split('=')[1];
+  const sourceArg = process.argv.find((a) => a.startsWith('--source-dir='))?.split('=').slice(1).join('=');
+  if (!editionArg || !sourceArg) {
+    console.error('Usage: node scripts/sync-hymnal-partitur.mjs --edition=<lseb|lsel> --source-dir=<dir>');
+    process.exit(1);
   }
+  const srcDir = path.resolve(sourceArg);
+  if (!fs.existsSync(srcDir)) {
+    console.error(`Source directory not found: ${srcDir}`);
+    process.exit(1);
+  }
+  const outDir = path.join(partiturDir, editionArg);
+  fs.mkdirSync(outDir, { recursive: true });
 
-  console.log(`Partitur sync complete: downloaded=${downloaded}, skipped=${skipped}, failed=${failed}`);
-  if (failed > 0) process.exitCode = 1;
+  let copied = 0;
+  let skipped = 0;
+  for (const name of fs.readdirSync(srcDir).sort()) {
+    const m = /^(\d{1,4})\.(jpe?g|png|webp)$/i.exec(name);
+    if (!m) {
+      skipped++;
+      continue;
+    }
+    const padNum = m[1].padStart(3, '0');
+    const srcFile = path.join(srcDir, name);
+    const buf = fs.readFileSync(srcFile);
+    const isJpeg = buf.length >= 12 && buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff;
+    const isPng = buf.length >= 12 && buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47;
+    if (!isJpeg && !isPng) {
+      skipped++;
+      continue;
+    }
+    const ext = isPng ? 'png' : 'jpg';
+    fs.writeFileSync(path.join(outDir, `${padNum}.${ext}`), buf);
+    copied++;
+  }
+  console.log(`Imported ${copied} authorized partitur files for '${editionArg}' (skipped ${skipped}).`);
 }
 
-syncPartitur();
+importLocalPartitur();
