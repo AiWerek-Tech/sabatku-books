@@ -16,12 +16,12 @@ test('build-hymnal validates and builds authorized LSEB, LSEL, Pelangi Kasih, SD
     assert.equal(byCode.lseb.songCount, 525);
     assert.equal(byCode.lseb.capabilities.notation, true);
     assert.equal(byCode.lseb.capabilities.vocalAudio, false);
-    assert.equal(byCode.lseb.capabilities.instrumentalAudio, false);
+    assert.equal(byCode.lseb.capabilities.instrumentalAudio, true);
 
     assert.equal(byCode.lsel.songCount, 342);
     assert.equal(byCode.lsel.capabilities.notation, true);
     assert.equal(byCode.lsel.capabilities.vocalAudio, false);
-    assert.equal(byCode.lsel.capabilities.instrumentalAudio, false);
+    assert.equal(byCode.lsel.capabilities.instrumentalAudio, true);
 
     assert.equal(byCode.pk.songCount, 305);
     assert.equal(byCode.pk.capabilities.notation, false);
@@ -31,7 +31,7 @@ test('build-hymnal validates and builds authorized LSEB, LSEL, Pelangi Kasih, SD
     assert.equal(byCode.hymnal.songCount, 695);
     assert.equal(byCode.hymnal.capabilities.notation, false);
     assert.equal(byCode.hymnal.capabilities.vocalAudio, false);
-    assert.equal(byCode.hymnal.capabilities.instrumentalAudio, false);
+    assert.equal(byCode.hymnal.capabilities.instrumentalAudio, true);
 
     assert.equal(byCode.ays.songCount, 214);
     assert.equal(byCode.ays.capabilities.notation, false);
