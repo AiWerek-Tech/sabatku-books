@@ -185,9 +185,12 @@ export function buildHymnalPackages({
   const collectionsBuf = Buffer.from(`${JSON.stringify({ schemaVersion: 'sabatku-hymnal-collections-v1', collections: allCollections }, null, 2)}\n`, 'utf8');
   const collectionsSha = sha256(collectionsBuf);
 
+  const rawVersion = editionsManifest.map((e) => `${e.code}@${e.revision}:${e.sha256.slice(0, 8)}`).join(';');
+  const contentVersion = `v1-${editionsManifest.length}ed-${sha256(Buffer.from(rawVersion, 'utf8')).slice(0, 12)}`;
+
   const manifest = {
     schemaVersion: 'sabatku-hymnal-manifest-v1',
-    contentVersion: editionsManifest.map((e) => `${e.code}@${e.revision}`).join(';'),
+    contentVersion,
     minAppVersionCode: 29,
     generatedAt: '2026-12-08T00:00:00Z',
     updatePolicy: {

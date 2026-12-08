@@ -1,5 +1,5 @@
-"""Enrich SabatKu authorized hymnal editions (LSEB, LSEL, SDA Hymnal) with verified
-factual metadata (author, composer, tune, year, localized worship topic, scripture refs)
+"""Enrich SabatKu authorized hymnal editions (LSEB, LSEL, Pelangi Kasih, SDA Hymnal, Advent Youth Sing)
+with verified factual metadata (author, composer, tune, year, localized worship topic, scripture refs)
 and warm, accurate Indonesian/English 'Kisah & Latar Belakang Lagu' stories.
 Zero external domain references; strictly factual and copyright-safe."""
 from __future__ import annotations
@@ -331,14 +331,15 @@ def main() -> None:
     v2 = json.loads(V2_PATH.read_text(encoding="utf-8")) if V2_PATH.is_file() else {}
     sdah_cats = {int(k): v for k, v in v2.get("sdah_by_num", {}).items()}
 
+    edition_codes = ("lseb", "lsel", "pk", "hymnal", "ays")
     docs = {
         code: json.loads((BOOKS_SRC_DIR / f"{code}.json").read_text(encoding="utf-8"))
-        for code in ("lseb", "lsel", "hymnal")
+        for code in edition_codes
     }
 
-    # Build English-title -> LSEB/LSEL author & composer lookup to backfill SDA Hymnal missing authors!
+    # Build English-title -> ID author & composer lookup to backfill missing English authors!
     id_meta_by_en: dict[str, dict] = {}
-    for code in ("lseb", "lsel"):
+    for code in ("lseb", "lsel", "pk"):
         for s in docs[code]["songs"]:
             nt = norm(s.get("originalTitle"))
             if nt and nt not in id_meta_by_en:
@@ -370,21 +371,25 @@ def main() -> None:
             sdah_facts_by_norm[nt] = combined
 
     stats = {}
-    for code in ("lseb", "lsel", "hymnal"):
+    for code in edition_codes:
         doc = docs[code]
         curated_hits = 0
         profile_hits = 0
         authors_added = 0
         tunes_added = 0
         refs_added = 0
+        is_english_edition = code in ("hymnal", "ays")
 
         for song in doc["songs"]:
             cands = []
-            if code == "hymnal":
+            if is_english_edition:
                 if song.get("title"):
                     cands.append(norm(song["title"]))
                 if song.get("firstLine"):
                     cands.append(norm(song["firstLine"].rstrip(",.;:!?")))
+                elif song.get("sections"):
+                    fl = (song["sections"][0].get("body") or "").splitlines()[0]
+                    cands.append(norm(fl.rstrip(",.;:!?")))
             else:
                 if song.get("originalTitle"):
                     cands.append(norm(song["originalTitle"]))
@@ -421,7 +426,7 @@ def main() -> None:
             sdah_refs = (sdah_info or {}).get("scriptures") or []
             if not song.get("scriptureRef") and sdah_refs:
                 first_ref = sdah_refs[0]
-                song["scriptureRef"] = first_ref if code == "hymnal" else translate_ref_to_id(first_ref)
+                song["scriptureRef"] = first_ref if is_english_edition else translate_ref_to_id(first_ref)
                 refs_added += 1
                 existing_xrefs = song.setdefault("crossReferences", [])
                 parsed = parse_en_scripture_xref(first_ref)

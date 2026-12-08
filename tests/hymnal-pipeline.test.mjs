@@ -5,12 +5,12 @@ import os from 'node:os';
 import path from 'node:path';
 import { buildHymnalPackages } from '../scripts/build-hymnal.mjs';
 
-test('build-hymnal validates and builds authorized LSEB, LSEL, and SDA Hymnal editions cleanly', () => {
+test('build-hymnal validates and builds authorized LSEB, LSEL, Pelangi Kasih, SDA Hymnal, and Advent Youth Sing editions cleanly', () => {
   const tmpOut = fs.mkdtempSync(path.join(os.tmpdir(), 'sabatku-hymnal-out-'));
   try {
     const res = buildHymnalPackages({ outDir: tmpOut, mode: 'production', checkOnly: false });
     assert.equal(res.manifest.schemaVersion, 'sabatku-hymnal-manifest-v1');
-    assert.equal(res.manifest.editions.length, 3);
+    assert.equal(res.manifest.editions.length, 5);
 
     const byCode = Object.fromEntries(res.manifest.editions.map((e) => [e.code, e]));
     assert.equal(byCode.lseb.songCount, 525);
@@ -23,9 +23,20 @@ test('build-hymnal validates and builds authorized LSEB, LSEL, and SDA Hymnal ed
     assert.equal(byCode.lsel.capabilities.vocalAudio, false);
     assert.equal(byCode.lsel.capabilities.instrumentalAudio, false);
 
+    assert.equal(byCode.pk.songCount, 305);
+    assert.equal(byCode.pk.capabilities.notation, false);
+    assert.equal(byCode.pk.capabilities.vocalAudio, false);
+    assert.equal(byCode.pk.capabilities.instrumentalAudio, false);
+
     assert.equal(byCode.hymnal.songCount, 695);
+    assert.equal(byCode.hymnal.capabilities.notation, false);
     assert.equal(byCode.hymnal.capabilities.vocalAudio, false);
     assert.equal(byCode.hymnal.capabilities.instrumentalAudio, false);
+
+    assert.equal(byCode.ays.songCount, 214);
+    assert.equal(byCode.ays.capabilities.notation, false);
+    assert.equal(byCode.ays.capabilities.vocalAudio, false);
+    assert.equal(byCode.ays.capabilities.instrumentalAudio, false);
 
     assert.equal(fs.existsSync(path.join(tmpOut, 'manifest.json')), true);
     assert.equal(fs.existsSync(path.join(tmpOut, 'license-index.json')), true);

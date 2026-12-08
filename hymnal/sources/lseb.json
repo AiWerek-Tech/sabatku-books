@@ -15270,12 +15270,12 @@
       "timings": [],
       "tuneName": "China (Bradbury)",
       "story": {
-        "storyId": "Ditulis oleh Anna B. Warner pada tahun 1860 untuk novel 'Say and Seal' (ditulis bersama kakaknya Susan) sebagai nyanyian penghiburan bagi seorang anak yang sedang sakit keras. Dua tahun kemudian, komponis William B. Bradbury menggubah melodi lembutnya dan menambahkan reff 'Ya, Yesus kasih padaku'. Kesederhanaan beritanya bahkan pernah disebut teolog Karl Barth sebagai ringkasan teologi terdalam yang pernah ia pelajari.",
-        "storyEn": "Written in 1860 by Anna B. Warner for a story comforting a dying child; William B. Bradbury added the gentle tune and refrain in 1862.",
-        "worshipNoteId": "Dicintai anak-anak hingga lansia sebagai pengingat sederhana dan mendalam akan kasih Yesus.",
-        "worshipNoteEn": "Beloved across all ages as a simple, profound confession of Christ's love.",
-        "topicId": "Yesus Kristus · Kasih Kristus",
-        "topicEn": "Jesus Christ · Love of Christ",
+        "storyId": "Ditulis pada tahun 1860 oleh Anna Bartlett Warner sebagai nyanyian penghiburan bagi seorang anak yang sedang sakit keras, lalu diberi melodi dan reff oleh William B. Bradbury pada tahun 1862. Menjadi salah satu lagu Kristen paling dikenal sepanjang masa tentang kepastian kasih Yesus yang tertulis dalam Alkitab.",
+        "storyEn": "Written in 1860 by Anna Bartlett Warner to comfort a gravely ill child and set to its beloved melody and refrain by William B. Bradbury in 1862.",
+        "worshipNoteId": "Lagu dasar iman yang hangat bagi anak-anak, mezbah keluarga, dan peneguhan kasih Kristus.",
+        "worshipNoteEn": "A foundational song of Christ's love for children, family altar, and quiet assurance.",
+        "topicId": "Kasih Yesus · Anak & Keluarga",
+        "topicEn": "Love of Jesus · Children & Family",
         "yearWritten": 1860
       }
     },
@@ -41077,14 +41077,15 @@
       ],
       "timings": [],
       "story": {
-        "storyId": "Himne pujian ini digubah syair sekaligus melodinya oleh Frances Rudley Havergal. Lagu ini dikenal dengan judul asli 'Whisper A Prayer'.",
-        "storyEn": "This worship hymn was written and composed by Frances Rudley Havergal.",
-        "worshipNoteId": null,
-        "worshipNoteEn": null,
-        "topicId": null,
-        "topicEn": null,
-        "yearWritten": null
-      }
+        "storyId": "Lagu doa sederhana yang akrab di Sekolah Sabat dan kebaktian pemuda Advent. Syairnya mengajarkan kebiasaan berdoa sejak pagi, siang, hingga malam karena Tuhan selalu mendengar dan menjawab setiap doa umat-Nya.",
+        "storyEn": "A beloved Sabbath School and youth prayer song encouraging believers to pray morning, noon, and evening with confidence that God hears and answers.",
+        "worshipNoteId": "Cocok sebagai lagu pengantar doa syafaat, Doa 777, maupun renungan pagi dan petang.",
+        "worshipNoteEn": "Well suited as an opening prayer chorus for Prayer 777, family altar, and morning or evening devotion.",
+        "topicId": "Doa · Saat Teduh",
+        "topicEn": "Prayer · Quiet Devotion",
+        "yearWritten": 1950
+      },
+      "tuneName": "Whisper a Prayer"
     },
     {
       "id": "lseb:431",
@@ -48173,14 +48174,15 @@
       ],
       "timings": [],
       "story": {
-        "storyId": "Himne pujian ini digubah syair sekaligus melodinya oleh Harry D. Clarke. Lagu ini dikenal dengan judul asli 'Into My Heart'.",
-        "storyEn": "This worship hymn was written and composed by Harry D. Clarke.",
-        "worshipNoteId": null,
-        "worshipNoteEn": null,
-        "topicId": null,
-        "topicEn": null,
-        "yearWritten": null
-      }
+        "storyId": "Ditulis oleh Harry D. Clarke pada tahun 1924 sebagai doa singkat yang tulus mengundang Tuhan Yesus masuk dan tinggal di dalam hati hari ini dan selamanya (Wahyu 3:20).",
+        "storyEn": "Written in 1924 by Harry D. Clarke as a simple, heartfelt prayer inviting Jesus to come into our hearts today and remain forever (Revelation 3:20).",
+        "worshipNoteId": "Cocok untuk doa penyerahan diri anak-anak, pemuda, maupun penutupan renungan.",
+        "worshipNoteEn": "A tender consecration chorus for children, youth, and closing devotionals.",
+        "topicId": "Penyerahan Diri · Doa",
+        "topicEn": "Consecration · Prayer",
+        "yearWritten": 1924
+      },
+      "tuneName": "Into My Heart"
     },
     {
       "id": "lseb:510",
@@ -48804,7 +48806,7 @@
       "title": "Tuhan Memberkati Dan Melindungimu",
       "originalTitle": "The Lord Bless You Keep You",
       "author": "Peter C. Lutkin",
-      "composer": null,
+      "composer": "Peter C. Lutkin",
       "arranger": "Peter C. Lutkin",
       "musicalKey": "C",
       "timeSignature": "4/4",
@@ -48851,8 +48853,8 @@
       "timings": [],
       "tuneName": "Choral Blessing",
       "story": {
-        "storyId": "Lagu rohani bertema Tanggapan Ibadah ini ditulis syairnya oleh Peter C. Lutkin, berasal dari sekitar tahun 1900. Lagu ini dikenal dengan judul asli 'The Lord Bless You Keep You' serta menggunakan nama melodi 'Choral Blessing'.",
-        "storyEn": "This Sentences And Responses hymn features lyrics by Peter C. Lutkin, dating from around 1900. It is set to the tune 'Choral Blessing'.",
+        "storyId": "Lagu rohani bertema Tanggapan Ibadah ini digubah syair sekaligus melodinya oleh Peter C. Lutkin, berasal dari sekitar tahun 1900. Lagu ini dikenal dengan judul asli 'The Lord Bless You Keep You' serta menggunakan nama melodi 'Choral Blessing'.",
+        "storyEn": "This Sentences And Responses hymn was written and composed by Peter C. Lutkin, dating from around 1900. It is set to the tune 'Choral Blessing'.",
         "worshipNoteId": "Cocok mengiringi ibadah bertema tanggapan ibadah bersama jemaat maupun keluarga.",
         "worshipNoteEn": "Well suited for worship focused on sentences and responses.",
         "topicId": "Tanggapan Ibadah",

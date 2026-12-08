@@ -16687,14 +16687,15 @@
       ],
       "timings": [],
       "story": {
-        "storyId": "Himne pujian ini ditulis syairnya oleh Arr. by Mrs James Pate, diberi melodi oleh Frances Rudley Havergal. Lagu ini dikenal dengan judul asli 'Whisper A Prayer'.",
-        "storyEn": "This worship hymn features lyrics by Arr. by Mrs James Pate, music by Frances Rudley Havergal.",
-        "worshipNoteId": null,
-        "worshipNoteEn": null,
-        "topicId": null,
-        "topicEn": null,
-        "yearWritten": null
-      }
+        "storyId": "Lagu doa sederhana yang akrab di Sekolah Sabat dan kebaktian pemuda Advent. Syairnya mengajarkan kebiasaan berdoa sejak pagi, siang, hingga malam karena Tuhan selalu mendengar dan menjawab setiap doa umat-Nya.",
+        "storyEn": "A beloved Sabbath School and youth prayer song encouraging believers to pray morning, noon, and evening with confidence that God hears and answers.",
+        "worshipNoteId": "Cocok sebagai lagu pengantar doa syafaat, Doa 777, maupun renungan pagi dan petang.",
+        "worshipNoteEn": "Well suited as an opening prayer chorus for Prayer 777, family altar, and morning or evening devotion.",
+        "topicId": "Doa · Saat Teduh",
+        "topicEn": "Prayer · Quiet Devotion",
+        "yearWritten": 1950
+      },
+      "tuneName": "Whisper a Prayer"
     },
     {
       "id": "lsel:174",
@@ -30201,14 +30202,15 @@
       ],
       "timings": [],
       "story": {
-        "storyId": "Himne pujian ini ditulis syairnya oleh H. D. C, diberi melodi oleh Harry D. Clarke. Lagu ini dikenal dengan judul asli 'Into My Heart'.",
-        "storyEn": "This worship hymn features lyrics by H. D. C, music by Harry D. Clarke.",
-        "worshipNoteId": null,
-        "worshipNoteEn": null,
-        "topicId": null,
-        "topicEn": null,
-        "yearWritten": null
-      }
+        "storyId": "Ditulis oleh Harry D. Clarke pada tahun 1924 sebagai doa singkat yang tulus mengundang Tuhan Yesus masuk dan tinggal di dalam hati hari ini dan selamanya (Wahyu 3:20).",
+        "storyEn": "Written in 1924 by Harry D. Clarke as a simple, heartfelt prayer inviting Jesus to come into our hearts today and remain forever (Revelation 3:20).",
+        "worshipNoteId": "Cocok untuk doa penyerahan diri anak-anak, pemuda, maupun penutupan renungan.",
+        "worshipNoteEn": "A tender consecration chorus for children, youth, and closing devotionals.",
+        "topicId": "Penyerahan Diri · Doa",
+        "topicEn": "Consecration · Prayer",
+        "yearWritten": 1924
+      },
+      "tuneName": "Into My Heart"
     },
     {
       "id": "lsel:319",
@@ -31383,7 +31385,7 @@
       "title": "Tuhan Memberkati Dan Memeliharamu",
       "originalTitle": "The Lord Bless You Keep You",
       "author": "Peters C. Lutkin",
-      "composer": null,
+      "composer": "Peter C. Lutkin",
       "arranger": "Peter C. Lutkin",
       "musicalKey": "C",
       "timeSignature": "4/4",
@@ -31436,8 +31438,8 @@
       "timings": [],
       "tuneName": "Choral Blessing",
       "story": {
-        "storyId": "Lagu rohani bertema Tanggapan Ibadah ini ditulis syairnya oleh Peters C. Lutkin, berasal dari sekitar tahun 1900. Lagu ini dikenal dengan judul asli 'The Lord Bless You Keep You' serta menggunakan nama melodi 'Choral Blessing'.",
-        "storyEn": "This Sentences And Responses hymn features lyrics by Peters C. Lutkin, dating from around 1900. It is set to the tune 'Choral Blessing'.",
+        "storyId": "Lagu rohani bertema Tanggapan Ibadah ini ditulis syairnya oleh Peters C. Lutkin, diberi melodi oleh Peter C. Lutkin, berasal dari sekitar tahun 1900. Lagu ini dikenal dengan judul asli 'The Lord Bless You Keep You' serta menggunakan nama melodi 'Choral Blessing'.",
+        "storyEn": "This Sentences And Responses hymn features lyrics by Peters C. Lutkin, music by Peter C. Lutkin, dating from around 1900. It is set to the tune 'Choral Blessing'.",
         "worshipNoteId": "Cocok mengiringi ibadah bertema tanggapan ibadah bersama jemaat maupun keluarga.",
         "worshipNoteEn": "Well suited for worship focused on sentences and responses.",
         "topicId": "Tanggapan Ibadah",

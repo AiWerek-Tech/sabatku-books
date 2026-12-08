@@ -15241,12 +15241,12 @@
       "timings": [],
       "tuneName": "China (Bradbury)",
       "story": {
-        "storyId": "Ditulis oleh Anna B. Warner pada tahun 1860 untuk novel 'Say and Seal' (ditulis bersama kakaknya Susan) sebagai nyanyian penghiburan bagi seorang anak yang sedang sakit keras. Dua tahun kemudian, komponis William B. Bradbury menggubah melodi lembutnya dan menambahkan reff 'Ya, Yesus kasih padaku'. Kesederhanaan beritanya bahkan pernah disebut teolog Karl Barth sebagai ringkasan teologi terdalam yang pernah ia pelajari.",
-        "storyEn": "Written in 1860 by Anna B. Warner for a story comforting a dying child; William B. Bradbury added the gentle tune and refrain in 1862.",
-        "worshipNoteId": "Dicintai anak-anak hingga lansia sebagai pengingat sederhana dan mendalam akan kasih Yesus.",
-        "worshipNoteEn": "Beloved across all ages as a simple, profound confession of Christ's love.",
-        "topicId": "Yesus Kristus · Kasih Kristus",
-        "topicEn": "Jesus Christ · Love of Christ",
+        "storyId": "Ditulis pada tahun 1860 oleh Anna Bartlett Warner sebagai nyanyian penghiburan bagi seorang anak yang sedang sakit keras, lalu diberi melodi dan reff oleh William B. Bradbury pada tahun 1862. Menjadi salah satu lagu Kristen paling dikenal sepanjang masa tentang kepastian kasih Yesus yang tertulis dalam Alkitab.",
+        "storyEn": "Written in 1860 by Anna Bartlett Warner to comfort a gravely ill child and set to its beloved melody and refrain by William B. Bradbury in 1862.",
+        "worshipNoteId": "Lagu dasar iman yang hangat bagi anak-anak, mezbah keluarga, dan peneguhan kasih Kristus.",
+        "worshipNoteEn": "A foundational song of Christ's love for children, family altar, and quiet assurance.",
+        "topicId": "Kasih Yesus · Anak & Keluarga",
+        "topicEn": "Love of Jesus · Children & Family",
         "yearWritten": 1860
       }
     },
@@ -15632,14 +15632,15 @@
       "media": [],
       "timings": [],
       "story": {
-        "storyId": "Lagu rohani bertema Yesus Kristus ini ditulis syairnya oleh Daniel Webster Whittle, diberi melodi oleh Daniel W. Whittle, berasal dari sekitar tahun 1878. Lagu ini terkait dengan berita Firman Tuhan dalam Ezekiel 34:26.",
-        "storyEn": "This Jesus Christ · Love Of Christ For Us hymn features lyrics by Daniel Webster Whittle, music by Daniel W. Whittle, dating from around 1878. It is reflecting Scripture in Ezekiel 34:26.",
-        "worshipNoteId": "Cocok mengiringi ibadah bertema yesus kristus bersama jemaat maupun keluarga.",
-        "worshipNoteEn": "Well suited for worship focused on jesus christ · love of christ for us.",
-        "topicId": "Yesus Kristus",
-        "topicEn": "Jesus Christ · Love Of Christ For Us",
-        "yearWritten": 1878
-      }
+        "storyId": "Berdasarkan janji Yehezkiel 34:26 ('Aku akan menurunkan hujan pada waktunya; itu adalah hujan yang membawa berkat'), penginjil Daniel W. Whittle dan komponis James McGranahan menggubah lagu kebangunan rohani ini pada tahun 1883 sebagai doa agar Tuhan mencurahkan hujan akhir dan penyegaran Roh Kudus atas jemaat-Nya.",
+        "storyEn": "Written in 1883 by D. W. Whittle and James McGranahan from Ezekiel 34:26, praying for refreshing showers of the Holy Spirit's revival.",
+        "worshipNoteId": "Sangat menggugah untuk Pekan Doa, kebaktian kebangunan rohani, dan doa hujan akhir.",
+        "worshipNoteEn": "A stirring prayer for revival, Week of Prayer, and the latter rain.",
+        "topicId": "Roh Kudus · Hujan Berkat & Kebangunan",
+        "topicEn": "Holy Spirit · Revival & Blessing",
+        "yearWritten": 1883
+      },
+      "tuneName": "Showers of Blessing"
     },
     {
       "id": "hymnal:196",
@@ -17096,14 +17097,15 @@
       "media": [],
       "timings": [],
       "story": {
-        "storyId": "Lagu rohani bertema Yesus Kristus · Kedatangan Kedua ini digubah syair sekaligus melodinya oleh Jessie E. Strout, berasal dari sekitar tahun 1872. Lagu ini terkait dengan berita Firman Tuhan dalam John 14:3.",
-        "storyEn": "This Jesus Christ · Second Advent hymn was written and composed by Jessie E. Strout, dating from around 1872. It is reflecting Scripture in John 14:3.",
-        "worshipNoteId": "Cocok mengiringi ibadah bertema yesus kristus · kedatangan kedua bersama jemaat maupun keluarga.",
-        "worshipNoteEn": "Well suited for worship focused on jesus christ · second advent.",
-        "topicId": "Yesus Kristus · Kedatangan Kedua",
-        "topicEn": "Jesus Christ · Second Advent",
-        "yearWritten": 1872
-      }
+        "storyId": "Salah satu himne paling ikonik dalam sejarah Advent, ditulis oleh Jessie E. Strout bersama komponis George E. Lee pada tahun 1877. Seruan lantang 'Angkatlah sangkakala dan serukanlah: Yesus datang segera!' menggemakan berita tiga malaikat dan pekabaran kedatangan Kristus ke seluruh penjuru bumi.",
+        "storyEn": "An iconic 1877 Adventist anthem by Jessie E. Strout and George E. Lee, boldly proclaiming the nearness of Christ's return.",
+        "worshipNoteId": "Pujian penuh semangat untuk kebaktian misi, pekabaran Injil, dan perhimpunan Advent.",
+        "worshipNoteEn": "A bold Adventist anthem for evangelism, camp meetings, and mission.",
+        "topicId": "Warisan Advent · Kedatangan Kedua",
+        "topicEn": "Adventist Heritage · Second Advent",
+        "yearWritten": 1877
+      },
+      "tuneName": "Jesus Is Coming Again"
     },
     {
       "id": "hymnal:214",
@@ -24888,7 +24890,7 @@
       "title": "Near the Cross",
       "originalTitle": null,
       "author": "Fanny J. Crosby",
-      "composer": null,
+      "composer": "William Howard Doane (1869)",
       "arranger": null,
       "musicalKey": "- -/-",
       "timeSignature": null,
@@ -24952,14 +24954,15 @@
       "media": [],
       "timings": [],
       "story": {
-        "storyId": "Lagu rohani bertema Injil & Keselamatan · Penyerahan Diri ini ditulis syairnya oleh Fanny J. Crosby, berasal dari sekitar tahun 1869. Biasanya dinyanyikan jemaat dengan nada dasar - -/-.",
-        "storyEn": "This Gospel · Consecration hymn features lyrics by Fanny J. Crosby, dating from around 1869.",
-        "worshipNoteId": "Cocok mengiringi ibadah bertema injil & keselamatan · penyerahan diri bersama jemaat maupun keluarga.",
-        "worshipNoteEn": "Well suited for worship focused on gospel · consecration.",
-        "topicId": "Injil & Keselamatan · Penyerahan Diri",
-        "topicEn": "Gospel · Consecration",
+        "storyId": "Digubah pada tahun 1869 ketika komponis William H. Doane mengirimkan sebuah melodi menyentuh kepada Fanny Crosby dan memintanya menuliskan syair tentang salib Kristus. Fanny menulis doa lembut agar hidupnya tetap dekat di kaki salib—sumber mata air kesembuhan dan kemuliaan sejati hingga tiba di seberang sungai kehidupan.",
+        "storyEn": "Written in 1869 by Fanny Crosby to a melody composed by William H. Doane, praying to remain ever near the healing fountain of Calvary.",
+        "worshipNoteId": "Sangat menyentuh untuk ibadah Perjamuan Kudus dan doa penyerahan pribadi.",
+        "worshipNoteEn": "A tender hymn for Communion and personal reflection at the cross.",
+        "topicId": "Yesus Kristus · Salib & Pengharapan",
+        "topicEn": "Jesus Christ · The Cross",
         "yearWritten": 1869
-      }
+      },
+      "tuneName": "Near the Cross"
     },
     {
       "id": "hymnal:313",
@@ -45583,7 +45586,7 @@
       "title": "This Little Light of Mine",
       "originalTitle": null,
       "author": "American Negro Spiritual",
-      "composer": null,
+      "composer": "Harry Dixon Loes",
       "arranger": null,
       "musicalKey": "- -/-",
       "timeSignature": null,
@@ -45626,14 +45629,15 @@
       "media": [],
       "timings": [],
       "story": {
-        "storyId": "Lagu rohani bertema Kehidupan Kristen ini ditulis syairnya oleh American Negro Spiritual, berasal dari sekitar tahun 1943. Biasanya dinyanyikan jemaat dengan nada dasar - -/-.",
-        "storyEn": "This Christian Life · LovING SERVICE hymn features lyrics by American Negro Spiritual, dating from around 1943.",
-        "worshipNoteId": "Cocok mengiringi ibadah bertema kehidupan kristen bersama jemaat maupun keluarga.",
-        "worshipNoteEn": "Well suited for worship focused on christian life · loving service.",
-        "topicId": "Kehidupan Kristen",
-        "topicEn": "Christian Life · LovING SERVICE",
-        "yearWritten": 1943
-      }
+        "storyId": "Lagu kesaksian klasik yang berakar pada sabda Yesus dalam Matius 5:14-16 ('Kamu adalah terang dunia'). Dinyanyikan lintas generasi anak-anak dan pemuda sebagai tekad untuk memancarkan kasih Kristus ke mana pun mereka pergi.",
+        "storyEn": "A classic gospel song rooted in Matthew 5:14-16 ('You are the light of the world'), inspiring generations of children and youth to let Christ's love shine everywhere.",
+        "worshipNoteId": "Sangat cocok untuk Sekolah Sabat anak, Pelangi Kasih, dan kebaktian misi.",
+        "worshipNoteEn": "A joyful favorite for children's Sabbath School and mission programs.",
+        "topicId": "Kesaksian · Terang Dunia",
+        "topicEn": "Witness · Light of the World",
+        "yearWritten": 1920
+      },
+      "tuneName": "This Little Light"
     },
     {
       "id": "hymnal:581",
@@ -48826,7 +48830,7 @@
       "numberInt": 623,
       "title": "I Will Follow Thee",
       "originalTitle": "I Will Follow Thee, My Saviour",
-      "author": null,
+      "author": "Grace Glen",
       "composer": "James Lawson",
       "arranger": "James Lawson",
       "musicalKey": "Ab",
@@ -48900,8 +48904,8 @@
       "media": [],
       "timings": [],
       "story": {
-        "storyId": "Lagu rohani bertema Kehidupan Kristen · Perjalanan Iman ini diberi melodi oleh James Lawson, berasal dari sekitar tahun 1886. Lagu ini dikenal dengan judul asli 'I Will Follow Thee, My Saviour'.",
-        "storyEn": "This Christian Life · Pilgrimage hymn music by James Lawson, dating from around 1886.",
+        "storyId": "Lagu rohani bertema Kehidupan Kristen · Perjalanan Iman ini ditulis syairnya oleh Grace Glen, diberi melodi oleh James Lawson, berasal dari sekitar tahun 1886. Lagu ini dikenal dengan judul asli 'I Will Follow Thee, My Saviour'.",
+        "storyEn": "This Christian Life · Pilgrimage hymn features lyrics by Grace Glen, music by James Lawson, dating from around 1886.",
         "worshipNoteId": "Cocok mengiringi ibadah bertema kehidupan kristen · perjalanan iman bersama jemaat maupun keluarga.",
         "worshipNoteEn": "Well suited for worship focused on christian life · pilgrimage.",
         "topicId": "Kehidupan Kristen · Perjalanan Iman",
@@ -51831,8 +51835,8 @@
       "numberInt": 669,
       "title": "The Lord Bless You and Keep You",
       "originalTitle": "The Lord Bless You Keep You",
-      "author": null,
-      "composer": null,
+      "author": "Peter C. Lutkin",
+      "composer": "Peter C. Lutkin",
       "arranger": "Peter C. Lutkin",
       "musicalKey": "C",
       "timeSignature": "4/4",
@@ -51867,8 +51871,8 @@
       "timings": [],
       "tuneName": "Choral Blessing",
       "story": {
-        "storyId": "Lagu rohani bertema Tanggapan Ibadah ini berasal dari sekitar tahun 1900. Lagu ini dikenal dengan judul asli 'The Lord Bless You Keep You' serta menggunakan nama melodi 'Choral Blessing'.",
-        "storyEn": "This Sentences And Responses hymn dating from around 1900. It is set to the tune 'Choral Blessing'.",
+        "storyId": "Lagu rohani bertema Tanggapan Ibadah ini digubah syair sekaligus melodinya oleh Peter C. Lutkin, berasal dari sekitar tahun 1900. Lagu ini dikenal dengan judul asli 'The Lord Bless You Keep You' serta menggunakan nama melodi 'Choral Blessing'.",
+        "storyEn": "This Sentences And Responses hymn was written and composed by Peter C. Lutkin, dating from around 1900. It is set to the tune 'Choral Blessing'.",
         "worshipNoteId": "Cocok mengiringi ibadah bertema tanggapan ibadah bersama jemaat maupun keluarga.",
         "worshipNoteEn": "Well suited for worship focused on sentences and responses.",
         "topicId": "Tanggapan Ibadah",
