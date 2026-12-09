@@ -9,8 +9,8 @@
     "publisher": "Indonesia Publishing House (IPH)",
     "copyrightNotice": "© Indonesia Publishing House (IPH)",
     "attribution": "Lagu Sion Edisi Lama — Hak cipta milik Indonesia Publishing House (IPH). Digunakan dengan izin resmi.",
-    "revision": "2026.12.08-r5",
-    "updatedAt": "2026-12-08T00:00:00Z",
+    "revision": "2026.12.09-r6",
+    "updatedAt": "2026-12-09T09:30:00Z",
     "license": {
       "status": "LICENSED",
       "holder": "Indonesia Publishing House (IPH)",
@@ -21,55 +21,610 @@
   },
   "categories": [
     {
-      "id": "pujian",
-      "nameId": "Pujian & Penyembahan",
-      "nameEn": "Praise & Worship",
+      "id": "kebaktian-pujian",
+      "nameId": "Kebaktian & Pujian",
+      "nameEn": "Worship & Praise",
       "sortOrder": 1
     },
     {
-      "id": "sabat",
-      "nameId": "Hari Sabat",
-      "nameEn": "Sabbath",
+      "id": "pagi-petang",
+      "nameId": "Pagi & Petang",
+      "nameEn": "Morning & Evening",
       "sortOrder": 2
     },
     {
-      "id": "doa",
-      "nameId": "Doa & Penyerahan",
-      "nameEn": "Prayer & Consecration",
+      "id": "allah-bapa",
+      "nameId": "Allah Bapa & Tritunggal",
+      "nameEn": "God the Father & Trinity",
       "sortOrder": 3
     },
     {
-      "id": "kasih",
-      "nameId": "Kasih & Pengorbanan",
-      "nameEn": "Love & Cross",
+      "id": "penciptaan-alam",
+      "nameId": "Penciptaan & Alam",
+      "nameEn": "Creation & Nature",
       "sortOrder": 4
     },
     {
-      "id": "iman",
-      "nameId": "Iman & Penghiburan",
-      "nameEn": "Faith & Comfort",
+      "id": "yesus-kelahiran",
+      "nameId": "Yesus Kristus & Kelahiran",
+      "nameEn": "Jesus Christ & Birth",
       "sortOrder": 5
     },
     {
-      "id": "kedatangan",
-      "nameId": "Kedatangan Yesus",
-      "nameEn": "Second Coming",
+      "id": "salib-pengorbanan",
+      "nameId": "Salib & Pengorbanan",
+      "nameEn": "Cross & Atonement",
       "sortOrder": 6
     },
     {
-      "id": "misi",
-      "nameId": "Pelayanan & Misi",
-      "nameEn": "Mission & Service",
+      "id": "kebangkitan-kemuliaan",
+      "nameId": "Kebangkitan & Kemuliaan",
+      "nameEn": "Resurrection & Glory",
       "sortOrder": 7
     },
     {
-      "id": "keluarga",
-      "nameId": "Keluarga & Pemuda",
-      "nameEn": "Home & Youth",
+      "id": "roh-kudus",
+      "nameId": "Roh Kudus",
+      "nameEn": "Holy Spirit",
       "sortOrder": 8
+    },
+    {
+      "id": "alkitab-firman",
+      "nameId": "Alkitab & Firman Tuhan",
+      "nameEn": "Holy Scriptures",
+      "sortOrder": 9
+    },
+    {
+      "id": "injil-panggilan",
+      "nameId": "Injil, Panggilan & Keselamatan",
+      "nameEn": "Gospel & Salvation",
+      "sortOrder": 10
+    },
+    {
+      "id": "doa-penyerahan",
+      "nameId": "Doa & Penyerahan",
+      "nameEn": "Prayer & Consecration",
+      "sortOrder": 11
+    },
+    {
+      "id": "hari-sabat",
+      "nameId": "Hari Sabat",
+      "nameEn": "The Sabbath",
+      "sortOrder": 12
+    },
+    {
+      "id": "perjamuan-kudus",
+      "nameId": "Perjamuan Kudus",
+      "nameEn": "Lord's Supper",
+      "sortOrder": 13
+    },
+    {
+      "id": "baptisan",
+      "nameId": "Baptisan & Komitmen",
+      "nameEn": "Baptism & Commitment",
+      "sortOrder": 14
+    },
+    {
+      "id": "kedatangan-kedua",
+      "nameId": "Kedatangan Yesus",
+      "nameEn": "Second Advent",
+      "sortOrder": 15
+    },
+    {
+      "id": "surga-kekekalan",
+      "nameId": "Surga & Kekekalan",
+      "nameEn": "Heaven & Eternal Life",
+      "sortOrder": 16
+    },
+    {
+      "id": "warisan-advent",
+      "nameId": "Nyanyian Pionir Advent",
+      "nameEn": "Early Advent Heritage",
+      "sortOrder": 17
+    },
+    {
+      "id": "iman-penghiburan",
+      "nameId": "Iman, Damai & Penghiburan",
+      "nameEn": "Faith, Peace & Comfort",
+      "sortOrder": 18
+    },
+    {
+      "id": "syukur-persembahan",
+      "nameId": "Syukur & Persembahan",
+      "nameEn": "Thanksgiving & Stewardship",
+      "sortOrder": 19
+    },
+    {
+      "id": "pelayanan-misi",
+      "nameId": "Pelayanan, Misi & Gereja",
+      "nameEn": "Mission, Service & Church",
+      "sortOrder": 20
+    },
+    {
+      "id": "rumah-tangga",
+      "nameId": "Rumah Tangga & Pernikahan",
+      "nameEn": "Christian Home & Marriage",
+      "sortOrder": 21
+    },
+    {
+      "id": "pemakaman-pengharapan",
+      "nameId": "Pemakaman & Pengharapan",
+      "nameEn": "Funeral & Resurrection Hope",
+      "sortOrder": 22
+    },
+    {
+      "id": "sekolah-sabat-anak",
+      "nameId": "Sekolah Sabat & Anak",
+      "nameEn": "Sabbath School & Children",
+      "sortOrder": 23
+    },
+    {
+      "id": "pemuda-koor",
+      "nameId": "Pemuda Advent & Koor",
+      "nameEn": "Youth, Choir & Fellowship",
+      "sortOrder": 24
+    },
+    {
+      "id": "penutup-respon",
+      "nameId": "Penutup Ibadah & Respon Doa",
+      "nameEn": "Closing & Prayer Responses",
+      "sortOrder": 25
     }
   ],
-  "curatedCollections": [],
+  "curatedCollections": [
+    {
+      "slug": "lsel-kebaktian",
+      "titleId": "Kebaktian (#1–59)",
+      "titleEn": "Worship (#1–59)",
+      "descriptionId": "Lagu pembukaan dan pujian kebaktian Lagu Sion Edisi Lama.",
+      "descriptionEn": "Opening and worship hymns from Lagu Sion Edisi Lama.",
+      "worshipContext": "IBADAH_KHOTBAH",
+      "hymnIds": [
+        "lsel:001",
+        "lsel:002",
+        "lsel:003",
+        "lsel:004",
+        "lsel:005",
+        "lsel:006",
+        "lsel:007",
+        "lsel:008",
+        "lsel:009",
+        "lsel:010",
+        "lsel:011",
+        "lsel:012",
+        "lsel:013",
+        "lsel:014",
+        "lsel:015",
+        "lsel:016",
+        "lsel:017",
+        "lsel:018",
+        "lsel:019",
+        "lsel:020",
+        "lsel:021",
+        "lsel:022",
+        "lsel:023",
+        "lsel:024",
+        "lsel:025",
+        "lsel:026",
+        "lsel:027",
+        "lsel:028",
+        "lsel:029",
+        "lsel:030",
+        "lsel:031",
+        "lsel:032",
+        "lsel:033",
+        "lsel:034",
+        "lsel:035",
+        "lsel:036",
+        "lsel:037",
+        "lsel:038",
+        "lsel:039",
+        "lsel:040",
+        "lsel:041",
+        "lsel:042",
+        "lsel:043",
+        "lsel:044",
+        "lsel:045",
+        "lsel:046",
+        "lsel:047",
+        "lsel:048",
+        "lsel:049",
+        "lsel:050",
+        "lsel:051",
+        "lsel:052",
+        "lsel:053",
+        "lsel:054",
+        "lsel:055",
+        "lsel:056",
+        "lsel:057",
+        "lsel:058",
+        "lsel:059"
+      ],
+      "sortOrder": 101
+    },
+    {
+      "slug": "lsel-panggilan",
+      "titleId": "Panggilan & Penyerahan (#60–86)",
+      "titleEn": "Call & Consecration (#60–86)",
+      "descriptionId": "Panggilan keselamatan, pertobatan, dan penyerahan diri kepada Yesus.",
+      "descriptionEn": "Gospel invitation, repentance, and full surrender.",
+      "worshipContext": "INJIL",
+      "hymnIds": [
+        "lsel:060",
+        "lsel:061",
+        "lsel:062",
+        "lsel:063",
+        "lsel:064",
+        "lsel:065",
+        "lsel:066",
+        "lsel:067",
+        "lsel:068",
+        "lsel:069",
+        "lsel:070",
+        "lsel:071",
+        "lsel:072",
+        "lsel:073",
+        "lsel:074",
+        "lsel:075",
+        "lsel:076",
+        "lsel:077",
+        "lsel:078",
+        "lsel:079",
+        "lsel:080",
+        "lsel:081",
+        "lsel:082",
+        "lsel:083",
+        "lsel:084",
+        "lsel:085",
+        "lsel:086"
+      ],
+      "sortOrder": 102
+    },
+    {
+      "slug": "lsel-sekolah-sabat",
+      "titleId": "Sekolah Sabat (#87–157)",
+      "titleEn": "Sabbath School (#87–157)",
+      "descriptionId": "Koleksi lengkap lagu Sekolah Sabat klasik Edisi Lama.",
+      "descriptionEn": "Classic Sabbath School hymns from Lagu Sion Edisi Lama.",
+      "worshipContext": "SEKOLAH_SABAT",
+      "hymnIds": [
+        "lsel:087",
+        "lsel:088",
+        "lsel:089",
+        "lsel:090",
+        "lsel:091",
+        "lsel:092",
+        "lsel:093",
+        "lsel:094",
+        "lsel:095",
+        "lsel:096",
+        "lsel:097",
+        "lsel:098",
+        "lsel:099",
+        "lsel:100",
+        "lsel:101",
+        "lsel:102",
+        "lsel:103",
+        "lsel:104",
+        "lsel:105",
+        "lsel:106",
+        "lsel:107",
+        "lsel:108",
+        "lsel:109",
+        "lsel:110",
+        "lsel:111",
+        "lsel:112",
+        "lsel:113",
+        "lsel:114",
+        "lsel:115",
+        "lsel:116",
+        "lsel:117",
+        "lsel:118",
+        "lsel:119",
+        "lsel:120",
+        "lsel:121",
+        "lsel:122",
+        "lsel:123",
+        "lsel:124",
+        "lsel:125",
+        "lsel:126",
+        "lsel:127",
+        "lsel:128",
+        "lsel:129",
+        "lsel:130",
+        "lsel:131",
+        "lsel:132",
+        "lsel:133",
+        "lsel:134",
+        "lsel:135",
+        "lsel:136",
+        "lsel:137",
+        "lsel:138",
+        "lsel:139",
+        "lsel:140",
+        "lsel:141",
+        "lsel:142",
+        "lsel:143",
+        "lsel:144",
+        "lsel:145",
+        "lsel:146",
+        "lsel:147",
+        "lsel:148",
+        "lsel:149",
+        "lsel:150",
+        "lsel:151",
+        "lsel:152",
+        "lsel:153",
+        "lsel:154",
+        "lsel:155",
+        "lsel:156",
+        "lsel:157"
+      ],
+      "sortOrder": 103
+    },
+    {
+      "slug": "lsel-misi",
+      "titleId": "Anggota Bekerja & Misi (#158–171)",
+      "titleEn": "Mission & Service (#158–171)",
+      "descriptionId": "Semangat pelayanan, penginjilan, dan kerja bagi Tuhan.",
+      "descriptionEn": "Active church service, evangelism, and working for Christ.",
+      "worshipContext": "KALENDER_GEREJA",
+      "hymnIds": [
+        "lsel:158",
+        "lsel:159",
+        "lsel:160",
+        "lsel:161",
+        "lsel:162",
+        "lsel:163",
+        "lsel:164",
+        "lsel:165",
+        "lsel:166",
+        "lsel:167",
+        "lsel:168",
+        "lsel:169",
+        "lsel:170",
+        "lsel:171"
+      ],
+      "sortOrder": 104
+    },
+    {
+      "slug": "lsel-doa",
+      "titleId": "Permintaan Doa (#172–192)",
+      "titleEn": "Prayer & Supplication (#172–192)",
+      "descriptionId": "Lagu jam berdoa, penyerahan, dan perlindungan Tuhan.",
+      "descriptionEn": "Hymns for the hour of prayer and divine trust.",
+      "worshipContext": "DOA_777",
+      "hymnIds": [
+        "lsel:172",
+        "lsel:173",
+        "lsel:174",
+        "lsel:175",
+        "lsel:176",
+        "lsel:177",
+        "lsel:178",
+        "lsel:179",
+        "lsel:180",
+        "lsel:181",
+        "lsel:182",
+        "lsel:183",
+        "lsel:184",
+        "lsel:185",
+        "lsel:186",
+        "lsel:187",
+        "lsel:188",
+        "lsel:189",
+        "lsel:190",
+        "lsel:191",
+        "lsel:192"
+      ],
+      "sortOrder": 105
+    },
+    {
+      "slug": "lsel-perjamuan-baptisan",
+      "titleId": "Perjamuan Suci & Baptisan (#193–203)",
+      "titleEn": "Communion & Baptism (#193–203)",
+      "descriptionId": "Lagu sakramen Perjamuan Kudus dan baptisan.",
+      "descriptionEn": "Lord's Supper and baptism selections.",
+      "worshipContext": "PERJAMUAN",
+      "hymnIds": [
+        "lsel:193",
+        "lsel:194",
+        "lsel:195",
+        "lsel:196",
+        "lsel:197",
+        "lsel:198",
+        "lsel:199",
+        "lsel:200",
+        "lsel:201",
+        "lsel:202",
+        "lsel:203"
+      ],
+      "sortOrder": 106
+    },
+    {
+      "slug": "lsel-kedatangan",
+      "titleId": "Kedatangan Kedua & Surga (#204–235)",
+      "titleEn": "Second Coming, Heaven & Pioneers (#204–235)",
+      "descriptionId": "Kedatangan Yesus kedua kali, negeri surga, dan nyanyian pionir Advent.",
+      "descriptionEn": "Second Advent, heaven, and pioneer Adventist heritage songs.",
+      "worshipContext": "KEDATANGAN_KEDUA",
+      "hymnIds": [
+        "lsel:204",
+        "lsel:205",
+        "lsel:206",
+        "lsel:207",
+        "lsel:208",
+        "lsel:209",
+        "lsel:210",
+        "lsel:211",
+        "lsel:212",
+        "lsel:213",
+        "lsel:214",
+        "lsel:215",
+        "lsel:216",
+        "lsel:217",
+        "lsel:218",
+        "lsel:219",
+        "lsel:220",
+        "lsel:221",
+        "lsel:222",
+        "lsel:223",
+        "lsel:224",
+        "lsel:225",
+        "lsel:226",
+        "lsel:227",
+        "lsel:228",
+        "lsel:229",
+        "lsel:230",
+        "lsel:231",
+        "lsel:232",
+        "lsel:233",
+        "lsel:234",
+        "lsel:235"
+      ],
+      "sortOrder": 107
+    },
+    {
+      "slug": "lsel-sabat-pagi-petang",
+      "titleId": "Hari Sabat, Roh Suci, Pagi & Petang (#236–255)",
+      "titleEn": "Sabbath, Holy Spirit & Morning/Evening (#236–255)",
+      "descriptionId": "Hari Sabat, pencurahan Roh Kudus, dan ibadah pagi serta petang.",
+      "descriptionEn": "Sabbath rest, Holy Spirit, and morning/evening devotion.",
+      "worshipContext": "BUKA_SABAT",
+      "hymnIds": [
+        "lsel:236",
+        "lsel:237",
+        "lsel:238",
+        "lsel:239",
+        "lsel:240",
+        "lsel:241",
+        "lsel:242",
+        "lsel:243",
+        "lsel:244",
+        "lsel:245",
+        "lsel:246",
+        "lsel:247",
+        "lsel:248",
+        "lsel:249",
+        "lsel:250",
+        "lsel:251",
+        "lsel:252",
+        "lsel:253",
+        "lsel:254",
+        "lsel:255"
+      ],
+      "sortOrder": 108
+    },
+    {
+      "slug": "lsel-rumah-pemakaman",
+      "titleId": "Rumah Tangga, Pemakaman & Perpisahan (#256–274)",
+      "titleEn": "Home, Funeral & Farewell (#256–274)",
+      "descriptionId": "Keluarga, pernikahan, penghiburan pemakaman, nyanyian biduan, dan perpisahan.",
+      "descriptionEn": "Home, marriage, funeral comfort, choir, and parting blessings.",
+      "worshipContext": "KELUARGA",
+      "hymnIds": [
+        "lsel:256",
+        "lsel:257",
+        "lsel:258",
+        "lsel:259",
+        "lsel:260",
+        "lsel:261",
+        "lsel:262",
+        "lsel:263",
+        "lsel:264",
+        "lsel:265",
+        "lsel:266",
+        "lsel:267",
+        "lsel:268",
+        "lsel:269",
+        "lsel:270",
+        "lsel:271",
+        "lsel:272",
+        "lsel:273",
+        "lsel:274"
+      ],
+      "sortOrder": 109
+    },
+    {
+      "slug": "lsel-pemuda-pendek",
+      "titleId": "Orang Muda, Nyanyian Pendek & Persembahan (#275–342)",
+      "titleEn": "Youth, Choruses & Offering (#275–342)",
+      "descriptionId": "Lagu Orang Muda Advent, korus pendek, dan lagu persembahan.",
+      "descriptionEn": "Youth hymns, short worship choruses, and offering songs.",
+      "worshipContext": "PEMUDA_KOOR",
+      "hymnIds": [
+        "lsel:275",
+        "lsel:276",
+        "lsel:277",
+        "lsel:278",
+        "lsel:279",
+        "lsel:280",
+        "lsel:281",
+        "lsel:282",
+        "lsel:283",
+        "lsel:284",
+        "lsel:285",
+        "lsel:286",
+        "lsel:287",
+        "lsel:288",
+        "lsel:289",
+        "lsel:290",
+        "lsel:291",
+        "lsel:292",
+        "lsel:293",
+        "lsel:294",
+        "lsel:295",
+        "lsel:296",
+        "lsel:297",
+        "lsel:298",
+        "lsel:299",
+        "lsel:300",
+        "lsel:301",
+        "lsel:302",
+        "lsel:303",
+        "lsel:304",
+        "lsel:305",
+        "lsel:306",
+        "lsel:307",
+        "lsel:308",
+        "lsel:309",
+        "lsel:310",
+        "lsel:311",
+        "lsel:312",
+        "lsel:313",
+        "lsel:314",
+        "lsel:315",
+        "lsel:316",
+        "lsel:317",
+        "lsel:318",
+        "lsel:319",
+        "lsel:320",
+        "lsel:321",
+        "lsel:322",
+        "lsel:323",
+        "lsel:324",
+        "lsel:325",
+        "lsel:326",
+        "lsel:327",
+        "lsel:328",
+        "lsel:329",
+        "lsel:330",
+        "lsel:331",
+        "lsel:332",
+        "lsel:333",
+        "lsel:334",
+        "lsel:335",
+        "lsel:336",
+        "lsel:337",
+        "lsel:338",
+        "lsel:339",
+        "lsel:340",
+        "lsel:341",
+        "lsel:342"
+      ],
+      "sortOrder": 110
+    }
+  ],
   "songs": [
     {
       "id": "lsel:001",
@@ -84,14 +639,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 100",
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "kebaktian-pujian",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -252,14 +804,10 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 100",
       "themes": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -373,10 +921,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "pujian"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -474,14 +1022,10 @@
       "timeSignature": "3/4",
       "scriptureRef": "Mazmur 47:7",
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -642,14 +1186,12 @@
       "timeSignature": "3/4",
       "scriptureRef": "1 Tawarikh 16:29",
       "themes": [
-        "doa",
-        "kasih",
-        "iman"
+        "Kebaktian"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "iman"
+        "kebaktian-pujian",
+        "salib-pengorbanan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -810,10 +1352,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "sabat"
+        "Kebaktian"
       ],
       "categories": [
-        "sabat"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -948,14 +1491,10 @@
       "timeSignature": "3/4",
       "scriptureRef": "1 Petrus 3:8",
       "themes": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "Kebaktian"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1115,12 +1654,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "iman"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1273,10 +1811,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "pujian"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1398,14 +1937,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "pujian"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1579,14 +2115,11 @@
       "timeSignature": "3/4",
       "scriptureRef": "Yohanes 12:32",
       "themes": [
-        "doa",
-        "kasih",
-        "misi"
+        "Kebaktian"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "misi"
+        "kebaktian-pujian",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1757,14 +2290,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "pujian"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1830,10 +2359,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "2 Petrus 1:4",
       "themes": [
-        "iman"
+        "Kebaktian"
       ],
       "categories": [
-        "iman"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2015,14 +2545,11 @@
       "timeSignature": "3/4",
       "scriptureRef": "1 Petrus 2:9",
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "kebaktian-pujian",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2117,12 +2644,10 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 46:2",
       "themes": [
-        "sabat",
-        "keluarga"
+        "Kebaktian"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2270,12 +2795,11 @@
       "timeSignature": "6/8",
       "scriptureRef": "Mazmur 119:44",
       "themes": [
-        "kasih",
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "pujian"
+        "kebaktian-pujian",
+        "kebangkitan-kemuliaan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2435,14 +2959,11 @@
       "timeSignature": "3/4",
       "scriptureRef": "Mazmur 48:15",
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2586,14 +3107,11 @@
       "timeSignature": "3/2",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "Kebaktian"
       ],
       "categories": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2680,14 +3198,10 @@
       "timeSignature": "4/4",
       "scriptureRef": "Kolose 1:16",
       "themes": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2835,10 +3349,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "iman"
+        "Kebaktian"
       ],
       "categories": [
-        "iman"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2925,12 +3440,10 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 95:6",
       "themes": [
-        "kasih",
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "pujian"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3074,14 +3587,12 @@
       "timeSignature": "3/4",
       "scriptureRef": "Filipi 3:12",
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "kebaktian-pujian",
+        "salib-pengorbanan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3241,12 +3752,11 @@
       "timeSignature": "2/2",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Kebaktian"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3326,12 +3836,11 @@
       "timeSignature": "3/4",
       "scriptureRef": "Yudas 1:3",
       "themes": [
-        "iman",
-        "keluarga"
+        "Kebaktian"
       ],
       "categories": [
-        "iman",
-        "keluarga"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3478,10 +3987,10 @@
       "timeSignature": "3/4",
       "scriptureRef": "Mazmur 42:2",
       "themes": [
-        "kedatangan"
+        "Kebaktian"
       ],
       "categories": [
-        "kedatangan"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3645,14 +4154,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Yohanes 12:21",
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "kebaktian-pujian",
+        "kebangkitan-kemuliaan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3816,14 +4323,10 @@
       "timeSignature": "3/4",
       "scriptureRef": "Mazmur 89:7",
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3918,14 +4421,10 @@
       "timeSignature": "4/4",
       "scriptureRef": "Yohanes 13:1",
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4086,10 +4585,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Yohanes 6:35",
       "themes": [
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "pujian"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4233,12 +4733,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "kasih"
+        "Kebaktian"
       ],
       "categories": [
-        "sabat",
-        "kasih"
+        "kebaktian-pujian",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4374,14 +4873,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "1 Yohanes 4:9",
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4546,14 +5042,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "keluarga"
+        "Kebaktian"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "keluarga"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4640,12 +5132,10 @@
       "timeSignature": "4/4",
       "scriptureRef": "Wahyu 4:11",
       "themes": [
-        "kedatangan",
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "kedatangan",
-        "pujian"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4806,10 +5296,10 @@
       "timeSignature": "3/4",
       "scriptureRef": "Mazmur 72:8",
       "themes": [
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "pujian"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4940,12 +5430,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 94:19",
       "themes": [
-        "kasih",
-        "iman"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "iman"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5099,14 +5588,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5193,14 +5679,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 46:2",
       "themes": [
-        "kasih",
-        "iman",
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "pujian"
+        "kebaktian-pujian",
+        "salib-pengorbanan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5375,10 +5859,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5467,14 +5951,11 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5563,14 +6044,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Ayub 35:10",
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5667,12 +6145,10 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 32:8",
       "themes": [
-        "doa",
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "doa",
-        "pujian"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5816,14 +6292,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "kebaktian-pujian",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5912,12 +6385,10 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Kebaktian"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5997,12 +6468,12 @@
       "timeSignature": "3/4",
       "scriptureRef": "Roma 5:20",
       "themes": [
-        "kasih",
-        "iman"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "iman"
+        "kebaktian-pujian",
+        "salib-pengorbanan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6159,12 +6630,11 @@
       "timeSignature": "6/8",
       "scriptureRef": "Yohanes 3:16",
       "themes": [
-        "kasih",
-        "kedatangan"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "kedatangan"
+        "kebaktian-pujian",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6332,14 +6802,10 @@
       "timeSignature": "6/8",
       "scriptureRef": "1 Petrus 1:16",
       "themes": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "Kebaktian"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6504,10 +6970,11 @@
       "timeSignature": "6/8",
       "scriptureRef": "Yesaya 55:1",
       "themes": [
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "pujian"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6651,14 +7118,12 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "iman"
+        "Kebaktian"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "iman"
+        "kebaktian-pujian",
+        "salib-pengorbanan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6747,12 +7212,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 46:2",
       "themes": [
-        "kasih",
-        "kedatangan"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "kedatangan"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6849,14 +7313,10 @@
       "timeSignature": "4/4",
       "scriptureRef": "Keluaran 40:35",
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7021,12 +7481,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Ibrani 6:10",
       "themes": [
-        "kasih",
-        "keluarga"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7170,10 +7629,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih"
+        "kebaktian-pujian",
+        "salib-pengorbanan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7313,10 +7774,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih"
+        "kebaktian-pujian",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7456,14 +7918,11 @@
       "timeSignature": "3/4",
       "scriptureRef": "Rut 2:4",
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7555,12 +8014,11 @@
       "timeSignature": "3/4",
       "scriptureRef": "Mazmur 16:11",
       "themes": [
-        "iman",
-        "keluarga"
+        "Kebaktian"
       ],
       "categories": [
-        "iman",
-        "keluarga"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7704,10 +8162,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa"
+        "Kebaktian"
       ],
       "categories": [
-        "doa"
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7804,14 +8262,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 29:11",
       "themes": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "Kebaktian"
       ],
       "categories": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7899,14 +8354,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Bilangan 6:24-26",
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Kebaktian"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "kebaktian-pujian",
+        "iman-penghiburan",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8037,10 +8490,11 @@
       "timeSignature": "6/8",
       "scriptureRef": "Mazmur 55:23",
       "themes": [
-        "doa"
+        "Kebaktian"
       ],
       "categories": [
-        "doa"
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8215,14 +8669,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "iman"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "iman"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8309,14 +8761,12 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8480,14 +8930,12 @@
       "timeSignature": "6/8",
       "scriptureRef": "Kolose 1:19",
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8658,14 +9106,12 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8762,10 +9208,11 @@
       "timeSignature": "3/4",
       "scriptureRef": "Mazmur 51:9",
       "themes": [
-        "pujian"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "pujian"
+        "injil-panggilan",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8937,10 +9384,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "iman"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9104,12 +9553,12 @@
       "timeSignature": "6/8",
       "scriptureRef": "2 Korintus 5:15",
       "themes": [
-        "kasih",
-        "kedatangan"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "kasih",
-        "kedatangan"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9257,12 +9706,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9439,14 +9888,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Matius 16:24",
       "themes": [
-        "doa",
-        "kasih",
-        "iman"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "iman"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9607,12 +10054,12 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "kasih",
-        "iman"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9710,14 +10157,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "injil-panggilan",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9804,10 +10248,11 @@
       "timeSignature": "6/8",
       "scriptureRef": "Mazmur 31:24",
       "themes": [
-        "kedatangan"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "kedatangan"
+        "injil-panggilan",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9902,10 +10347,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 94:22",
       "themes": [
-        "iman"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "iman"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10002,14 +10449,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "1 Korintus 1",
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10153,10 +10598,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "2 Petrus 1:4",
       "themes": [
-        "kasih"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "kasih"
+        "injil-panggilan",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10333,14 +10779,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10433,12 +10877,11 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "kasih",
-        "kedatangan"
+        "injil-panggilan",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10527,14 +10970,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10693,14 +11134,12 @@
       "timeSignature": "12/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "misi"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "misi"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10767,14 +11206,12 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10909,10 +11346,12 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "iman"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "iman"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10992,14 +11431,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Yakobus 4:8",
       "themes": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11177,12 +11614,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "kasih",
-        "kedatangan"
+        "injil-panggilan",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11269,12 +11705,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Matius 10:38",
       "themes": [
-        "kasih",
-        "pujian"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "kasih",
-        "pujian"
+        "injil-panggilan",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11450,10 +11885,12 @@
       "timeSignature": "9/4",
       "scriptureRef": "Yesaya 64:8",
       "themes": [
-        "iman"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "iman"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11618,10 +12055,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "kasih"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11714,10 +12153,12 @@
       "timeSignature": "9/8",
       "scriptureRef": null,
       "themes": [
-        "iman"
+        "Panggilan & Penyerahan"
       ],
       "categories": [
-        "iman"
+        "injil-panggilan",
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11810,12 +12251,12 @@
       "timeSignature": "9/8",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "kedatangan"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "iman",
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11978,14 +12419,12 @@
       "timeSignature": "6/8",
       "scriptureRef": "Mazmur 146:2",
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12138,12 +12577,11 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "keluarga",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12230,12 +12668,12 @@
       "timeSignature": "6/8",
       "scriptureRef": "1 Yohanes 5:4",
       "themes": [
-        "iman",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "iman",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12406,10 +12844,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "iman"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12492,14 +12932,12 @@
       "timeSignature": "3/4",
       "scriptureRef": "Markus 8:36",
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12670,14 +13108,12 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12770,12 +13206,11 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kedatangan",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12938,10 +13373,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13030,14 +13466,12 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13134,12 +13568,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "kedatangan"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "iman",
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13232,10 +13666,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13332,10 +13767,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13426,10 +13862,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "iman"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13578,12 +14016,12 @@
       "timeSignature": "9/8",
       "scriptureRef": "Yohanes 3:2",
       "themes": [
-        "kasih",
-        "iman"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "iman"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13737,12 +14175,11 @@
       "timeSignature": "3/4",
       "scriptureRef": "Yesaya 27:3",
       "themes": [
-        "kasih",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13917,10 +14354,12 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "kebangkitan-kemuliaan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14065,14 +14504,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Ulangan 33:27",
       "themes": [
-        "sabat",
-        "kedatangan",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "sabat",
-        "kedatangan",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14169,14 +14606,12 @@
       "timeSignature": "6/8",
       "scriptureRef": "1 Timotius 1:15",
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14352,14 +14787,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kedatangan",
-        "keluarga"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "doa",
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14452,10 +14884,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "kebangkitan-kemuliaan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14596,10 +15030,12 @@
       "timeSignature": "9/8",
       "scriptureRef": null,
       "themes": [
-        "doa"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "doa"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14762,10 +15198,12 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14866,12 +15304,12 @@
       "timeSignature": "2/4",
       "scriptureRef": "Efesus 1:3",
       "themes": [
-        "kasih",
-        "kedatangan"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14980,14 +15418,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15070,14 +15506,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15240,10 +15673,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15344,10 +15779,12 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "iman"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "iman"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15448,14 +15885,11 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15618,12 +16052,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15779,12 +16212,11 @@
       "timeSignature": "3/4",
       "scriptureRef": "Yohanes 15:15",
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15945,14 +16377,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16057,10 +16487,12 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "iman"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "iman"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16228,14 +16660,12 @@
       "timeSignature": "6/8",
       "scriptureRef": "Mazmur 107:1",
       "themes": [
-        "kasih",
-        "kedatangan",
-        "misi"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "misi"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16429,12 +16859,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 31:24",
       "themes": [
-        "kedatangan",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kedatangan",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16591,12 +17020,12 @@
       "timeSignature": "3/4",
       "scriptureRef": "1 Tesalonika 4:16",
       "themes": [
-        "kasih",
-        "kedatangan"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "kebangkitan-kemuliaan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16693,10 +17122,12 @@
       "timeSignature": "6/8",
       "scriptureRef": "Matius 28:20",
       "themes": [
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16872,14 +17303,12 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16972,10 +17401,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17120,10 +17550,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Lukas 10:41",
       "themes": [
-        "doa"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "doa"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17211,12 +17643,12 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17307,12 +17739,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Habakuk 2:20",
       "themes": [
-        "doa",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "doa",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17483,14 +17914,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Efesus 1:12",
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17662,14 +18091,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Ibrani 10:22",
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17841,10 +18268,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "doa"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17924,14 +18352,12 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18024,14 +18450,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "1 Yohanes 4:19",
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18192,10 +18616,12 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18358,14 +18784,12 @@
       "timeSignature": "6/8",
       "scriptureRef": "Yohanes 6:63",
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18515,14 +18939,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Amsal 11:30",
       "themes": [
-        "kedatangan",
-        "misi",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kedatangan",
-        "misi",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18694,10 +19115,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18784,14 +19206,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18892,12 +19312,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Kolose 3:17",
       "themes": [
-        "kasih",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19006,10 +19426,11 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19098,10 +19519,12 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19202,12 +19625,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19294,12 +19717,11 @@
       "timeSignature": "3/4",
       "scriptureRef": "Mazmur 96:2",
       "themes": [
-        "kedatangan",
-        "misi"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kedatangan",
-        "misi"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19394,10 +19816,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Yohanes 10:16",
       "themes": [
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19494,10 +19918,12 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "iman"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "iman"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19661,12 +20087,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Kisah Para Rasul 4:12",
       "themes": [
-        "kasih",
-        "kedatangan"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19838,12 +20263,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "1 Yohanes 3:2",
       "themes": [
-        "kasih",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -20015,14 +20439,11 @@
       "timeSignature": "6/4",
       "scriptureRef": "Wahyu 21:4",
       "themes": [
-        "kedatangan",
-        "keluarga",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -20115,14 +20536,12 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -20215,14 +20634,12 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -20319,14 +20736,12 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -20489,12 +20904,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "iman"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -20583,14 +20997,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -20730,12 +21142,12 @@
       "timeSignature": "6/8",
       "scriptureRef": "Matius 26:41",
       "themes": [
-        "iman",
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "iman",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -20828,10 +21240,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Keluaran 32:29",
       "themes": [
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -20980,10 +21394,12 @@
       "timeSignature": "6/4",
       "scriptureRef": "Mazmur 91:4",
       "themes": [
-        "iman"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "iman"
+        "sekolah-sabat-anak",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -21141,10 +21557,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Efesus 6:10",
       "themes": [
-        "pujian"
+        "Sekolah Sabat"
       ],
       "categories": [
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -21302,10 +21719,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Keluaran 40:35",
       "themes": [
-        "kedatangan"
+        "Anggota Bekerja",
+        "Misi"
       ],
       "categories": [
-        "kedatangan"
+        "pelayanan-misi",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -21459,10 +21878,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih"
+        "Anggota Bekerja",
+        "Misi"
       ],
       "categories": [
-        "kasih"
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -21547,10 +21967,11 @@
       "timeSignature": "3/4",
       "scriptureRef": "Matius 5:16",
       "themes": [
-        "misi"
+        "Anggota Bekerja",
+        "Misi"
       ],
       "categories": [
-        "misi"
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -21647,12 +22068,11 @@
       "timeSignature": "3/4",
       "scriptureRef": "Matius 9:37–38",
       "themes": [
-        "sabat",
-        "doa"
+        "Anggota Bekerja",
+        "Misi"
       ],
       "categories": [
-        "sabat",
-        "doa"
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -21806,12 +22226,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Matius 9:37",
       "themes": [
-        "misi",
-        "pujian"
+        "Anggota Bekerja",
+        "Misi"
       ],
       "categories": [
-        "misi",
-        "pujian"
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -21906,10 +22325,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Anggota Bekerja",
+        "Misi"
       ],
       "categories": [
-        "pujian"
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -21993,12 +22413,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Yesaya 61:1",
       "themes": [
-        "kasih",
-        "iman"
+        "Anggota Bekerja",
+        "Misi"
       ],
       "categories": [
-        "kasih",
-        "iman"
+        "pelayanan-misi",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -22170,10 +22590,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat"
+        "Anggota Bekerja",
+        "Misi"
       ],
       "categories": [
-        "sabat"
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -22318,14 +22739,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Yohanes 9:4",
       "themes": [
-        "sabat",
-        "iman",
-        "kedatangan"
+        "Anggota Bekerja",
+        "Misi"
       ],
       "categories": [
-        "sabat",
-        "iman",
-        "kedatangan"
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -22469,12 +22887,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian"
+        "Anggota Bekerja",
+        "Misi"
       ],
       "categories": [
-        "kasih",
-        "pujian"
+        "pelayanan-misi",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -22571,14 +22989,13 @@
       "timeSignature": "4/4",
       "scriptureRef": "Wahyu 15:4",
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Anggota Bekerja",
+        "Misi"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "pelayanan-misi",
+        "salib-pengorbanan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -22687,10 +23104,11 @@
       "timeSignature": "3/4",
       "scriptureRef": "Matius 28:19-20",
       "themes": [
-        "doa"
+        "Anggota Bekerja",
+        "Misi"
       ],
       "categories": [
-        "doa"
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -22833,10 +23251,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Anggota Bekerja",
+        "Misi"
       ],
       "categories": [
-        "pujian"
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -22933,10 +23352,11 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih"
+        "Anggota Bekerja",
+        "Misi"
       ],
       "categories": [
-        "kasih"
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -23025,14 +23445,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "iman"
+        "Permintaan Doa"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "iman"
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -23195,10 +23612,10 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "doa"
+        "Permintaan Doa"
       ],
       "categories": [
-        "doa"
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -23283,12 +23700,12 @@
       "timeSignature": "3/4",
       "scriptureRef": "Yesaya 53:6",
       "themes": [
-        "kasih",
-        "kedatangan"
+        "Permintaan Doa"
       ],
       "categories": [
-        "kasih",
-        "kedatangan"
+        "doa-penyerahan",
+        "salib-pengorbanan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -23449,14 +23866,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Efesus 3:12",
       "themes": [
-        "doa",
-        "kasih",
-        "iman"
+        "Permintaan Doa"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "iman"
+        "doa-penyerahan",
+        "salib-pengorbanan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -23600,14 +24015,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Permintaan Doa"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -23781,12 +24193,11 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman"
+        "Permintaan Doa"
       ],
       "categories": [
-        "kasih",
-        "iman"
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -23939,12 +24350,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman"
+        "Permintaan Doa"
       ],
       "categories": [
-        "kasih",
-        "iman"
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -24097,12 +24507,11 @@
       "timeSignature": "3/4",
       "scriptureRef": "Nahum 1:7",
       "themes": [
-        "kasih",
-        "iman"
+        "Permintaan Doa"
       ],
       "categories": [
-        "kasih",
-        "iman"
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -24263,10 +24672,11 @@
       "timeSignature": "3/4",
       "scriptureRef": "Mazmur 86:7",
       "themes": [
-        "iman"
+        "Permintaan Doa"
       ],
       "categories": [
-        "iman"
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -24460,12 +24870,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Amsal 18:24",
       "themes": [
-        "doa",
-        "keluarga"
+        "Permintaan Doa"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -24609,10 +25018,10 @@
       "timeSignature": "6/8",
       "scriptureRef": "Yohanes 20:18",
       "themes": [
-        "pujian"
+        "Permintaan Doa"
       ],
       "categories": [
-        "pujian"
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -24761,14 +25170,11 @@
       "timeSignature": "3/8",
       "scriptureRef": "Efesus 6:18",
       "themes": [
-        "doa",
-        "iman",
-        "kedatangan"
+        "Permintaan Doa"
       ],
       "categories": [
-        "doa",
-        "iman",
-        "kedatangan"
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -24912,10 +25318,10 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 23:2",
       "themes": [
-        "pujian"
+        "Permintaan Doa"
       ],
       "categories": [
-        "pujian"
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -25087,10 +25493,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 145:18",
       "themes": [
-        "kasih"
+        "Permintaan Doa"
       ],
       "categories": [
-        "kasih"
+        "doa-penyerahan",
+        "salib-pengorbanan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -25247,10 +25655,11 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Permintaan Doa"
       ],
       "categories": [
-        "pujian"
+        "doa-penyerahan",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -25343,10 +25752,10 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Permintaan Doa"
       ],
       "categories": [
-        "pujian"
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -25439,14 +25848,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "Permintaan Doa"
       ],
       "categories": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -25585,10 +25991,11 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "doa"
+        "Permintaan Doa"
       ],
       "categories": [
-        "doa"
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -25677,10 +26084,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa"
+        "Permintaan Doa"
       ],
       "categories": [
-        "doa"
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -25765,14 +26173,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "Permintaan Doa"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -25939,14 +26343,11 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "iman"
+        "Permintaan Doa"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "iman"
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -26035,10 +26436,12 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih"
+        "Perjamuan Suci & Baptisan"
       ],
       "categories": [
-        "kasih"
+        "perjamuan-kudus",
+        "baptisan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -26215,14 +26618,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Efesus 2:13",
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Perjamuan Suci & Baptisan"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "perjamuan-kudus",
+        "baptisan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -26400,12 +26801,12 @@
       "timeSignature": "3/4",
       "scriptureRef": "Yesaya 25:1",
       "themes": [
-        "kasih",
-        "kedatangan"
+        "Perjamuan Suci & Baptisan"
       ],
       "categories": [
-        "kasih",
-        "kedatangan"
+        "perjamuan-kudus",
+        "baptisan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -26548,14 +26949,12 @@
       "timeSignature": "3/4",
       "scriptureRef": "Yesaya 1:18",
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Perjamuan Suci & Baptisan"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "perjamuan-kudus",
+        "baptisan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -26727,14 +27126,12 @@
       "timeSignature": "3/2",
       "scriptureRef": "Yesaya 61:10",
       "themes": [
-        "doa",
-        "iman",
-        "kedatangan"
+        "Perjamuan Suci & Baptisan"
       ],
       "categories": [
-        "doa",
-        "iman",
-        "kedatangan"
+        "perjamuan-kudus",
+        "baptisan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -26843,10 +27240,12 @@
       "timeSignature": "3/4",
       "scriptureRef": "Yohanes 19:17",
       "themes": [
-        "kasih"
+        "Perjamuan Suci & Baptisan"
       ],
       "categories": [
-        "kasih"
+        "perjamuan-kudus",
+        "baptisan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -27011,12 +27410,12 @@
       "timeSignature": "6/4",
       "scriptureRef": "Yohanes 6:35",
       "themes": [
-        "kasih",
-        "iman"
+        "Perjamuan Suci & Baptisan"
       ],
       "categories": [
-        "kasih",
-        "iman"
+        "perjamuan-kudus",
+        "baptisan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -27211,10 +27610,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Perjamuan Suci & Baptisan"
       ],
       "categories": [
-        "pujian"
+        "perjamuan-kudus",
+        "baptisan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -27294,14 +27694,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Lukas 15:10",
       "themes": [
-        "kedatangan",
-        "keluarga",
-        "pujian"
+        "Perjamuan Suci & Baptisan"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga",
-        "pujian"
+        "perjamuan-kudus",
+        "baptisan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -27402,12 +27799,12 @@
       "timeSignature": "3/4",
       "scriptureRef": "Ibrani 9:13",
       "themes": [
-        "kasih",
-        "kedatangan"
+        "Perjamuan Suci & Baptisan"
       ],
       "categories": [
-        "kasih",
-        "kedatangan"
+        "perjamuan-kudus",
+        "baptisan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -27596,10 +27993,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Wahyu 22:1",
       "themes": [
-        "iman"
+        "Perjamuan Suci & Baptisan"
       ],
       "categories": [
-        "iman"
+        "perjamuan-kudus",
+        "baptisan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -27766,12 +28165,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "kedatangan"
+        "Kedatangan Kedua Kali"
       ],
       "categories": [
-        "iman",
-        "kedatangan"
+        "kedatangan-kedua",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -27864,14 +28262,10 @@
       "timeSignature": "3/4",
       "scriptureRef": "Yohanes 14:3",
       "themes": [
-        "sabat",
-        "kedatangan",
-        "pujian"
+        "Kedatangan Kedua Kali"
       ],
       "categories": [
-        "sabat",
-        "kedatangan",
-        "pujian"
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -28024,12 +28418,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "pujian"
+        "Kedatangan Kedua Kali"
       ],
       "categories": [
-        "kedatangan",
-        "pujian"
+        "kedatangan-kedua",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -28192,10 +28585,10 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Kedatangan Kedua Kali"
       ],
       "categories": [
-        "pujian"
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -28358,14 +28751,10 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "kasih",
-        "kedatangan"
+        "Kedatangan Kedua Kali"
       ],
       "categories": [
-        "sabat",
-        "kasih",
-        "kedatangan"
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -28454,12 +28843,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan"
+        "Kedatangan Kedua Kali"
       ],
       "categories": [
-        "kasih",
-        "kedatangan"
+        "kedatangan-kedua",
+        "kebangkitan-kemuliaan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -28546,12 +28934,10 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "pujian"
+        "Kedatangan Kedua Kali"
       ],
       "categories": [
-        "kedatangan",
-        "pujian"
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -28700,12 +29086,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "misi"
+        "Kedatangan Kedua Kali"
       ],
       "categories": [
-        "sabat",
-        "misi"
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -28803,14 +29187,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 34:7",
       "themes": [
-        "kedatangan",
-        "keluarga",
-        "pujian"
+        "Kedatangan Kedua Kali"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga",
-        "pujian"
+        "kedatangan-kedua",
+        "kebangkitan-kemuliaan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -28986,12 +29367,10 @@
       "timeSignature": "2/2",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian"
+        "Kedatangan Kedua Kali"
       ],
       "categories": [
-        "kasih",
-        "pujian"
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -29078,12 +29457,10 @@
       "timeSignature": "2/4",
       "scriptureRef": "Lukas 2:10",
       "themes": [
-        "kasih",
-        "pujian"
+        "Kedatangan Kedua Kali"
       ],
       "categories": [
-        "kasih",
-        "pujian"
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -29244,12 +29621,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "pujian"
+        "Kedatangan Kedua Kali"
       ],
       "categories": [
-        "iman",
-        "pujian"
+        "kedatangan-kedua",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -29346,10 +29722,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Kedatangan Kedua Kali"
       ],
       "categories": [
-        "pujian"
+        "kedatangan-kedua",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -29425,12 +29802,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman"
+        "Kedatangan Kedua Kali"
       ],
       "categories": [
-        "kasih",
-        "iman"
+        "kedatangan-kedua",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -29589,14 +29965,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kedatangan",
-        "pujian"
+        "Kedatangan Kedua Kali"
       ],
       "categories": [
-        "doa",
-        "kedatangan",
-        "pujian"
+        "kedatangan-kedua",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -29738,10 +30111,10 @@
       "timeSignature": "4/4",
       "scriptureRef": "Yohanes 14:3",
       "themes": [
-        "pujian"
+        "Kedatangan Kedua Kali"
       ],
       "categories": [
-        "pujian"
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -29930,10 +30303,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Kedatangan Kedua Kali"
       ],
       "categories": [
-        "pujian"
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -30061,14 +30434,11 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "kedatangan",
-        "misi"
+        "Kedatangan Kedua Kali"
       ],
       "categories": [
-        "iman",
-        "kedatangan",
-        "misi"
+        "kedatangan-kedua",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -30169,14 +30539,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga",
-        "pujian"
+        "Surga"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga",
-        "pujian"
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -30332,14 +30698,10 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "Surga"
       ],
       "categories": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -30436,14 +30798,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kedatangan",
-        "keluarga"
+        "Surga"
       ],
       "categories": [
-        "doa",
-        "kedatangan",
-        "keluarga"
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -30536,12 +30894,10 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Surga"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -30628,10 +30984,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman"
+        "Surga"
       ],
       "categories": [
-        "iman"
+        "surga-kekekalan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -30724,12 +31081,10 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Surga"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -30818,14 +31173,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Surga"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "surga-kekekalan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -30918,10 +31270,10 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Surga"
       ],
       "categories": [
-        "pujian"
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -31085,12 +31437,10 @@
       "timeSignature": "2/2",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Surga"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -31187,14 +31537,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Yesaya 21:11–12",
       "themes": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "Nyanyian Pionir Advent"
       ],
       "categories": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "warisan-advent",
+        "kedatangan-kedua",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -31351,10 +31699,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan"
+        "Nyanyian Pionir Advent"
       ],
       "categories": [
-        "kedatangan"
+        "warisan-advent",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -31448,14 +31797,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Lukas 2:4",
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Nyanyian Pionir Advent"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "warisan-advent",
+        "kedatangan-kedua",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -31616,14 +31963,12 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mikha 5:1",
       "themes": [
-        "iman",
-        "kedatangan",
-        "pujian"
+        "Nyanyian Pionir Advent"
       ],
       "categories": [
-        "iman",
-        "kedatangan",
-        "pujian"
+        "warisan-advent",
+        "kedatangan-kedua",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -31777,14 +32122,12 @@
       "timeSignature": "6/8",
       "scriptureRef": "Lukas 2:11",
       "themes": [
-        "iman",
-        "keluarga",
-        "pujian"
+        "Nyanyian Pionir Advent"
       ],
       "categories": [
-        "iman",
-        "keluarga",
-        "pujian"
+        "warisan-advent",
+        "kedatangan-kedua",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -31932,14 +32275,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "iman",
-        "kedatangan"
+        "Hari Sabat"
       ],
       "categories": [
-        "doa",
-        "iman",
-        "kedatangan"
+        "hari-sabat",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -32022,14 +32362,12 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "kasih",
-        "iman"
+        "Hari Sabat"
       ],
       "categories": [
-        "sabat",
-        "kasih",
-        "iman"
+        "hari-sabat",
+        "iman-penghiburan",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -32175,12 +32513,10 @@
       "timeSignature": "4/4",
       "scriptureRef": "Ibrani 4:9-11",
       "themes": [
-        "sabat",
-        "kedatangan"
+        "Hari Sabat"
       ],
       "categories": [
-        "sabat",
-        "kedatangan"
+        "hari-sabat"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -32324,14 +32660,10 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "kedatangan",
-        "misi"
+        "Hari Sabat"
       ],
       "categories": [
-        "sabat",
-        "kedatangan",
-        "misi"
+        "hari-sabat"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -32483,14 +32815,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "kasih",
-        "kedatangan"
+        "Hari Sabat"
       ],
       "categories": [
-        "sabat",
-        "kasih",
-        "kedatangan"
+        "hari-sabat",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -32574,12 +32904,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "doa"
+        "Hari Sabat"
       ],
       "categories": [
-        "sabat",
-        "doa"
+        "hari-sabat"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -32746,14 +33074,11 @@
       "timeSignature": "3/2",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "kedatangan",
-        "pujian"
+        "Hari Sabat"
       ],
       "categories": [
-        "sabat",
-        "kedatangan",
-        "pujian"
+        "hari-sabat",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -32840,14 +33165,12 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "doa",
-        "iman"
+        "Hari Sabat"
       ],
       "categories": [
-        "sabat",
-        "doa",
-        "iman"
+        "hari-sabat",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -32941,12 +33264,10 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "pujian"
+        "Hari Sabat"
       ],
       "categories": [
-        "sabat",
-        "pujian"
+        "hari-sabat"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -33047,14 +33368,10 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "Roh Suci"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "roh-kudus"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -33147,10 +33464,11 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Roh Suci"
       ],
       "categories": [
-        "pujian"
+        "roh-kudus",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -33314,14 +33632,11 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "iman"
+        "Roh Suci"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "iman"
+        "roh-kudus",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -33418,12 +33733,11 @@
       "timeSignature": "3/4",
       "scriptureRef": "Matius 3:16",
       "themes": [
-        "kedatangan",
-        "pujian"
+        "Roh Suci"
       ],
       "categories": [
-        "kedatangan",
-        "pujian"
+        "roh-kudus",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -33583,12 +33897,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Roh Suci"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "roh-kudus",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -33761,14 +34074,12 @@
       "timeSignature": "3/4",
       "scriptureRef": "Yohanes 14:18",
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Roh Suci"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "roh-kudus",
+        "salib-pengorbanan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -33853,12 +34164,11 @@
       "timeSignature": "3/4",
       "scriptureRef": "Mazmur 5:4",
       "themes": [
-        "doa",
-        "kasih"
+        "Pagi & Petang"
       ],
       "categories": [
-        "doa",
-        "kasih"
+        "pagi-petang",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -34019,10 +34329,10 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 4:9",
       "themes": [
-        "pujian"
+        "Pagi & Petang"
       ],
       "categories": [
-        "pujian"
+        "pagi-petang"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -34166,10 +34476,10 @@
       "timeSignature": "4/4",
       "scriptureRef": "Lukas 24:29",
       "themes": [
-        "pujian"
+        "Pagi & Petang"
       ],
       "categories": [
-        "pujian"
+        "pagi-petang"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -34330,14 +34640,10 @@
       "timeSignature": "6/4",
       "scriptureRef": "Yesaya 30:29",
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Pagi & Petang"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "pagi-petang"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -34509,12 +34815,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kedatangan"
+        "Pagi & Petang"
       ],
       "categories": [
-        "doa",
-        "kedatangan"
+        "pagi-petang"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -34603,14 +34907,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "Rumah Tangga & Pernikahan"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "rumah-tangga",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -34719,14 +35020,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Rumah Tangga & Pernikahan"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "rumah-tangga",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -34815,14 +35113,11 @@
       "timeSignature": "2/2",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Rumah Tangga & Pernikahan"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "rumah-tangga",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -34967,10 +35262,10 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Rumah Tangga & Pernikahan"
       ],
       "categories": [
-        "keluarga"
+        "rumah-tangga"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -35060,14 +35355,12 @@
       "timeSignature": "3/4",
       "scriptureRef": "Yosua 24:15",
       "themes": [
-        "doa",
-        "kasih",
-        "iman"
+        "Rumah Tangga & Pernikahan"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "iman"
+        "rumah-tangga",
+        "alkitab-firman",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -35227,14 +35520,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Efesus 5:31",
       "themes": [
-        "doa",
-        "kasih",
-        "iman"
+        "Rumah Tangga & Pernikahan"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "iman"
+        "rumah-tangga",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -35378,10 +35668,12 @@
       "timeSignature": "3/4",
       "scriptureRef": "1 Tesalonika 4:14",
       "themes": [
-        "pujian"
+        "Pemakaman"
       ],
       "categories": [
-        "pujian"
+        "pemakaman-pengharapan",
+        "kebangkitan-kemuliaan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -35476,14 +35768,10 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Pemakaman"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "pemakaman-pengharapan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -35559,12 +35847,11 @@
       "timeSignature": "6/4",
       "scriptureRef": "Amos 4:12",
       "themes": [
-        "kasih",
-        "iman"
+        "Pemakaman"
       ],
       "categories": [
-        "kasih",
-        "iman"
+        "pemakaman-pengharapan",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -35669,12 +35956,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan"
+        "Pemakaman"
       ],
       "categories": [
-        "kasih",
-        "kedatangan"
+        "pemakaman-pengharapan",
+        "kebangkitan-kemuliaan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -35761,10 +36048,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan"
+        "Pemakaman"
       ],
       "categories": [
-        "kedatangan"
+        "pemakaman-pengharapan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -35844,10 +36131,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Pemakaman"
       ],
       "categories": [
-        "pujian"
+        "pemakaman-pengharapan",
+        "kebangkitan-kemuliaan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -35930,12 +36218,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan"
+        "Nyanyian Biduan"
       ],
       "categories": [
-        "kasih",
-        "kedatangan"
+        "pemuda-koor",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -36015,10 +36302,10 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Nyanyian Biduan"
       ],
       "categories": [
-        "pujian"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -36105,10 +36392,10 @@
       "timeSignature": "6/8",
       "scriptureRef": "Lukas 15:7",
       "themes": [
-        "kedatangan"
+        "Nyanyian Biduan"
       ],
       "categories": [
-        "kedatangan"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -36203,14 +36490,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 23",
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Nyanyian Biduan"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "pemuda-koor",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -36354,10 +36638,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan"
+        "Nyanyian Biduan"
       ],
       "categories": [
-        "kedatangan"
+        "pemuda-koor",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -36423,10 +36708,11 @@
       "timeSignature": "4/4",
       "scriptureRef": "Roma 16:20",
       "themes": [
-        "kasih"
+        "Perpisahan"
       ],
       "categories": [
-        "kasih"
+        "penutup-respon",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -36598,12 +36884,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "misi",
-        "keluarga"
+        "Perpisahan"
       ],
       "categories": [
-        "misi",
-        "keluarga"
+        "penutup-respon"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -36700,10 +36984,10 @@
       "timeSignature": "4/4",
       "scriptureRef": "Roma 12:1",
       "themes": [
-        "kasih"
+        "Orang Muda"
       ],
       "categories": [
-        "kasih"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -36801,10 +37085,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman"
+        "Orang Muda"
       ],
       "categories": [
-        "iman"
+        "pemuda-koor",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -36870,14 +37155,12 @@
       "timeSignature": "3/4",
       "scriptureRef": "Zefanya 3:17",
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Orang Muda"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "pemuda-koor",
+        "salib-pengorbanan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -36975,12 +37258,12 @@
       "timeSignature": "2/2",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "pujian"
+        "Orang Muda"
       ],
       "categories": [
-        "doa",
-        "pujian"
+        "pemuda-koor",
+        "kebangkitan-kemuliaan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -37067,12 +37350,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Orang Muda"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -37235,12 +37516,10 @@
       "timeSignature": "4/4",
       "scriptureRef": "Matius 24:35",
       "themes": [
-        "kasih",
-        "keluarga"
+        "Orang Muda"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -37337,12 +37616,10 @@
       "timeSignature": "2/2",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Orang Muda"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -37431,14 +37708,10 @@
       "timeSignature": "4/4",
       "scriptureRef": "1 Korintus 13:12",
       "themes": [
-        "sabat",
-        "kedatangan",
-        "pujian"
+        "Orang Muda"
       ],
       "categories": [
-        "sabat",
-        "kedatangan",
-        "pujian"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -37533,12 +37806,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Orang Muda"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -37627,10 +37898,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih"
+        "Orang Muda"
       ],
       "categories": [
-        "kasih"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -37719,10 +37990,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih"
+        "Orang Muda"
       ],
       "categories": [
-        "kasih"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -37886,10 +38157,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Orang Muda"
       ],
       "categories": [
-        "pujian"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -37978,10 +38249,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Orang Muda"
       ],
       "categories": [
-        "pujian"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -38070,10 +38341,10 @@
       "timeSignature": "6/8",
       "scriptureRef": "Mazmur 119:18",
       "themes": [
-        "kasih"
+        "Orang Muda"
       ],
       "categories": [
-        "kasih"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -38161,12 +38432,10 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Orang Muda"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -38267,12 +38536,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "pujian"
+        "Orang Muda"
       ],
       "categories": [
-        "kedatangan",
-        "pujian"
+        "pemuda-koor",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -38421,10 +38689,10 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Orang Muda"
       ],
       "categories": [
-        "pujian"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -38591,14 +38859,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "Orang Muda"
       ],
       "categories": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "pemuda-koor",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -38691,10 +38956,10 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih"
+        "Orang Muda"
       ],
       "categories": [
-        "kasih"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -38760,12 +39025,11 @@
       "timeSignature": "6/8",
       "scriptureRef": "Matius 28:6",
       "themes": [
-        "kasih",
-        "pujian"
+        "Orang Muda"
       ],
       "categories": [
-        "kasih",
-        "pujian"
+        "pemuda-koor",
+        "kebangkitan-kemuliaan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -38919,14 +39183,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Orang Muda"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -38999,12 +39259,10 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "misi"
+        "Orang Muda"
       ],
       "categories": [
-        "kedatangan",
-        "misi"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -39101,10 +39359,10 @@
       "timeSignature": "2/4",
       "scriptureRef": "Wahyu 2:25",
       "themes": [
-        "kedatangan"
+        "Orang Muda"
       ],
       "categories": [
-        "kedatangan"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -39209,10 +39467,10 @@
       "timeSignature": "4/4",
       "scriptureRef": "Yohanes 15:15",
       "themes": [
-        "keluarga"
+        "Orang Muda"
       ],
       "categories": [
-        "keluarga"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -39317,14 +39575,11 @@
       "timeSignature": "3/4",
       "scriptureRef": "Ibrani 12:2",
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Orang Muda"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "pemuda-koor",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -39478,12 +39733,10 @@
       "timeSignature": "3/8",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "misi"
+        "Orang Muda"
       ],
       "categories": [
-        "kedatangan",
-        "misi"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -39576,14 +39829,11 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "Orang Muda"
       ],
       "categories": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "pemuda-koor",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -39736,10 +39986,10 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 98:1",
       "themes": [
-        "kedatangan"
+        "Orang Muda"
       ],
       "categories": [
-        "kedatangan"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -39836,10 +40086,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman"
+        "Orang Muda"
       ],
       "categories": [
-        "iman"
+        "pemuda-koor",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -39905,10 +40156,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Orang Muda"
       ],
       "categories": [
-        "pujian"
+        "pemuda-koor",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -40005,12 +40257,10 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Orang Muda"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -40090,12 +40340,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Orang Muda"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "pemuda-koor",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -40231,14 +40480,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "kedatangan",
-        "misi"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "sabat",
-        "kedatangan",
-        "misi"
+        "penutup-respon",
+        "kebaktian-pujian",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -40307,14 +40554,12 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "penutup-respon",
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -40387,10 +40632,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "pujian"
+        "penutup-respon",
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -40456,12 +40703,11 @@
       "timeSignature": "9/8",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "pujian"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "kedatangan",
-        "pujian"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -40534,10 +40780,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "doa"
+        "penutup-respon",
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -40610,10 +40858,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "kasih"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -40686,10 +40935,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "pujian"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -40762,14 +41012,12 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "penutup-respon",
+        "kebaktian-pujian",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -40842,10 +41090,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "iman"
+        "penutup-respon",
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -40922,12 +41172,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "kasih",
-        "pujian"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -40996,10 +41245,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "sabat"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -41072,10 +41322,11 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "pujian"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -41163,12 +41414,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "kasih",
-        "kedatangan"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -41245,10 +41495,12 @@
       "timeSignature": "9/4",
       "scriptureRef": null,
       "themes": [
-        "iman"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "iman"
+        "penutup-respon",
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -41321,12 +41573,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -41392,10 +41643,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "pujian"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -41468,12 +41720,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga",
-        "pujian"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "keluarga",
-        "pujian"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -41550,10 +41801,11 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "pujian"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -41626,10 +41878,11 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "pujian"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -41706,10 +41959,11 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "pujian"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -41778,12 +42032,12 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "kasih",
-        "kedatangan"
+        "penutup-respon",
+        "kebaktian-pujian",
+        "salib-pengorbanan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -41872,12 +42126,12 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "kedatangan"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "iman",
-        "kedatangan"
+        "penutup-respon",
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -41966,14 +42220,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "doa",
-        "kasih"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "sabat",
-        "doa",
-        "kasih"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -42078,10 +42329,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "kasih"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -42143,10 +42395,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "doa"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -42247,12 +42500,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "iman"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "doa",
-        "iman"
+        "penutup-respon",
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -42349,12 +42602,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga",
-        "pujian"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "keluarga",
-        "pujian"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -42451,10 +42703,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "pujian"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -42552,12 +42805,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "kasih",
-        "iman"
+        "penutup-respon",
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -42659,10 +42912,12 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "pujian"
+        "penutup-respon",
+        "kebaktian-pujian",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -42764,10 +43019,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "kedatangan"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -42830,12 +43086,11 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga",
-        "pujian"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "keluarga",
-        "pujian"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -42933,10 +43188,11 @@
       "timeSignature": "2/2",
       "scriptureRef": null,
       "themes": [
-        "pujian"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "pujian"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -43038,10 +43294,11 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "keluarga"
+        "penutup-respon",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -43114,10 +43371,12 @@
       "timeSignature": "3/4",
       "scriptureRef": "Mazmur 34:7",
       "themes": [
-        "pujian"
+        "Nyanyian Pendek"
       ],
       "categories": [
-        "pujian"
+        "penutup-respon",
+        "kebaktian-pujian",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -43187,12 +43446,10 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "pujian"
+        "Persembahan"
       ],
       "categories": [
-        "doa",
-        "pujian"
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",

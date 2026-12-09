@@ -9,8 +9,8 @@
     "publisher": "Review and Herald Publishing Association · GC Youth Ministries",
     "copyrightNotice": "© Review and Herald Publishing Association",
     "attribution": "Advent Youth Sing — Review and Herald Publishing Association & General Conference Youth Ministries. Used with official permission.",
-    "revision": "2026.12.08-r2",
-    "updatedAt": "2026-12-08T19:30:00Z",
+    "revision": "2026.12.09-r6",
+    "updatedAt": "2026-12-09T09:30:00Z",
     "license": {
       "status": "LICENSED",
       "holder": "Review and Herald Publishing Association",
@@ -21,73 +21,866 @@
   },
   "categories": [
     {
-      "id": "pujian",
-      "nameId": "Pujian & Penyembahan",
-      "nameEn": "Praise & Worship",
+      "id": "kebaktian-pujian",
+      "nameId": "Kebaktian & Pujian",
+      "nameEn": "Worship & Praise",
       "sortOrder": 1
     },
     {
-      "id": "sabat",
-      "nameId": "Hari Sabat",
-      "nameEn": "Sabbath",
+      "id": "pagi-petang",
+      "nameId": "Pagi & Petang",
+      "nameEn": "Morning & Evening",
       "sortOrder": 2
     },
     {
-      "id": "doa",
-      "nameId": "Doa & Penyerahan",
-      "nameEn": "Prayer & Consecration",
+      "id": "allah-bapa",
+      "nameId": "Allah Bapa & Tritunggal",
+      "nameEn": "God the Father & Trinity",
       "sortOrder": 3
     },
     {
-      "id": "kasih",
-      "nameId": "Kasih & Pengorbanan",
-      "nameEn": "Love & Cross",
+      "id": "penciptaan-alam",
+      "nameId": "Penciptaan & Alam",
+      "nameEn": "Creation & Nature",
       "sortOrder": 4
     },
     {
-      "id": "iman",
-      "nameId": "Iman & Penghiburan",
-      "nameEn": "Faith & Comfort",
+      "id": "yesus-kelahiran",
+      "nameId": "Yesus Kristus & Kelahiran",
+      "nameEn": "Jesus Christ & Birth",
       "sortOrder": 5
     },
     {
-      "id": "kedatangan",
-      "nameId": "Kedatangan Yesus",
-      "nameEn": "Second Coming",
+      "id": "salib-pengorbanan",
+      "nameId": "Salib & Pengorbanan",
+      "nameEn": "Cross & Atonement",
       "sortOrder": 6
     },
     {
-      "id": "misi",
-      "nameId": "Pelayanan & Misi",
-      "nameEn": "Mission & Service",
+      "id": "kebangkitan-kemuliaan",
+      "nameId": "Kebangkitan & Kemuliaan",
+      "nameEn": "Resurrection & Glory",
       "sortOrder": 7
     },
     {
-      "id": "keluarga",
-      "nameId": "Keluarga & Pemuda",
-      "nameEn": "Home & Youth",
+      "id": "roh-kudus",
+      "nameId": "Roh Kudus",
+      "nameEn": "Holy Spirit",
       "sortOrder": 8
+    },
+    {
+      "id": "alkitab-firman",
+      "nameId": "Alkitab & Firman Tuhan",
+      "nameEn": "Holy Scriptures",
+      "sortOrder": 9
+    },
+    {
+      "id": "injil-panggilan",
+      "nameId": "Injil, Panggilan & Keselamatan",
+      "nameEn": "Gospel & Salvation",
+      "sortOrder": 10
+    },
+    {
+      "id": "doa-penyerahan",
+      "nameId": "Doa & Penyerahan",
+      "nameEn": "Prayer & Consecration",
+      "sortOrder": 11
+    },
+    {
+      "id": "hari-sabat",
+      "nameId": "Hari Sabat",
+      "nameEn": "The Sabbath",
+      "sortOrder": 12
+    },
+    {
+      "id": "perjamuan-kudus",
+      "nameId": "Perjamuan Kudus",
+      "nameEn": "Lord's Supper",
+      "sortOrder": 13
+    },
+    {
+      "id": "baptisan",
+      "nameId": "Baptisan & Komitmen",
+      "nameEn": "Baptism & Commitment",
+      "sortOrder": 14
+    },
+    {
+      "id": "kedatangan-kedua",
+      "nameId": "Kedatangan Yesus",
+      "nameEn": "Second Advent",
+      "sortOrder": 15
+    },
+    {
+      "id": "surga-kekekalan",
+      "nameId": "Surga & Kekekalan",
+      "nameEn": "Heaven & Eternal Life",
+      "sortOrder": 16
+    },
+    {
+      "id": "warisan-advent",
+      "nameId": "Nyanyian Pionir Advent",
+      "nameEn": "Early Advent Heritage",
+      "sortOrder": 17
+    },
+    {
+      "id": "iman-penghiburan",
+      "nameId": "Iman, Damai & Penghiburan",
+      "nameEn": "Faith, Peace & Comfort",
+      "sortOrder": 18
+    },
+    {
+      "id": "syukur-persembahan",
+      "nameId": "Syukur & Persembahan",
+      "nameEn": "Thanksgiving & Stewardship",
+      "sortOrder": 19
+    },
+    {
+      "id": "pelayanan-misi",
+      "nameId": "Pelayanan, Misi & Gereja",
+      "nameEn": "Mission, Service & Church",
+      "sortOrder": 20
+    },
+    {
+      "id": "rumah-tangga",
+      "nameId": "Rumah Tangga & Pernikahan",
+      "nameEn": "Christian Home & Marriage",
+      "sortOrder": 21
+    },
+    {
+      "id": "pemakaman-pengharapan",
+      "nameId": "Pemakaman & Pengharapan",
+      "nameEn": "Funeral & Resurrection Hope",
+      "sortOrder": 22
+    },
+    {
+      "id": "sekolah-sabat-anak",
+      "nameId": "Sekolah Sabat & Anak",
+      "nameEn": "Sabbath School & Children",
+      "sortOrder": 23
+    },
+    {
+      "id": "pemuda-koor",
+      "nameId": "Pemuda Advent & Koor",
+      "nameEn": "Youth, Choir & Fellowship",
+      "sortOrder": 24
+    },
+    {
+      "id": "penutup-respon",
+      "nameId": "Penutup Ibadah & Respon Doa",
+      "nameEn": "Closing & Prayer Responses",
+      "sortOrder": 25
     }
   ],
   "curatedCollections": [
     {
       "slug": "en-advent-youth-sing",
-      "titleId": "Advent Youth Sing · Pemuda Advent",
-      "titleEn": "Advent Youth Sing · Youth Fellowship",
-      "descriptionId": "Pujian persekutuan, Pathfinder, dan kebaktian Pemuda Advent dari buku Advent Youth Sing.",
-      "descriptionEn": "Classic Adventist Youth and Pathfinder fellowship songs from Advent Youth Sing.",
-      "worshipContext": "family-worship",
+      "titleId": "Pilihan Pemuda Advent & Pathfinder",
+      "titleEn": "Adventist Youth & Pathfinder Favorites",
+      "descriptionId": "Lagu favorit kebaktian PA, perkemahan Pathfinder, dan kelas remaja.",
+      "descriptionEn": "Top youth worship, campfire, Pathfinder, and teen Sabbath School songs.",
+      "worshipContext": "YOUTH_PATHFINDER",
+      "hymnIds": [
+        "ays:002",
+        "ays:005",
+        "ays:006",
+        "ays:009",
+        "ays:012",
+        "ays:013",
+        "ays:015",
+        "ays:017",
+        "ays:020",
+        "ays:023",
+        "ays:025",
+        "ays:026",
+        "ays:007",
+        "ays:008",
+        "ays:010",
+        "ays:011",
+        "ays:014",
+        "ays:016",
+        "ays:019",
+        "ays:034",
+        "ays:036",
+        "ays:039",
+        "ays:003"
+      ],
+      "sortOrder": 401
+    },
+    {
+      "slug": "en-ays-worship-praise",
+      "titleId": "Pujian & Penyembahan Pemuda (AYS)",
+      "titleEn": "Youth Praise & Adoration (AYS)",
+      "descriptionId": "Lagu pujian ceria dan penyembahan dari Advent Youth Sing.",
+      "descriptionEn": "Uplifting praise and worship choruses from Advent Youth Sing.",
+      "worshipContext": "sabbath-worship",
       "hymnIds": [
         "ays:003",
         "ays:005",
+        "ays:007",
         "ays:008",
+        "ays:009",
         "ays:011",
+        "ays:012",
+        "ays:013",
+        "ays:014",
+        "ays:015",
+        "ays:016",
+        "ays:019",
+        "ays:021",
+        "ays:025",
+        "ays:026",
+        "ays:027",
+        "ays:028",
+        "ays:033",
+        "ays:034",
+        "ays:040",
+        "ays:041",
+        "ays:042",
+        "ays:043",
+        "ays:044",
+        "ays:047",
+        "ays:048",
+        "ays:053",
+        "ays:055",
+        "ays:056",
+        "ays:063",
+        "ays:069",
+        "ays:073",
+        "ays:074",
+        "ays:077",
+        "ays:080",
+        "ays:084",
+        "ays:086",
+        "ays:095",
+        "ays:096",
+        "ays:097",
+        "ays:100",
+        "ays:102",
+        "ays:103",
+        "ays:109",
+        "ays:111",
+        "ays:112",
+        "ays:113",
+        "ays:114",
+        "ays:115",
+        "ays:117",
+        "ays:118",
+        "ays:119",
+        "ays:121",
+        "ays:122",
+        "ays:124",
+        "ays:125",
+        "ays:131",
+        "ays:132",
+        "ays:135",
+        "ays:136",
+        "ays:139",
+        "ays:143",
+        "ays:144",
+        "ays:149",
+        "ays:150",
+        "ays:152",
+        "ays:155",
+        "ays:158",
+        "ays:161",
+        "ays:162",
+        "ays:164",
+        "ays:165",
+        "ays:166",
+        "ays:168",
+        "ays:169",
+        "ays:170",
+        "ays:172",
+        "ays:175",
+        "ays:176",
+        "ays:178",
+        "ays:180",
+        "ays:181",
+        "ays:183",
+        "ays:188",
+        "ays:189",
+        "ays:190",
+        "ays:193",
+        "ays:194",
+        "ays:195",
+        "ays:196",
+        "ays:199",
+        "ays:205",
+        "ays:207",
+        "ays:212",
+        "ays:214"
+      ],
+      "sortOrder": 402
+    },
+    {
+      "slug": "en-ays-prayer-devotion",
+      "titleId": "Doa, Saat Teduh & Penyerahan (AYS)",
+      "titleEn": "Prayer, Devotion & Consecration (AYS)",
+      "descriptionId": "Lagu saat teduh, doa pribadi, dan penyerahan kaum muda.",
+      "descriptionEn": "Quiet devotion, prayer, and personal commitment for youth.",
+      "worshipContext": "prayer-777",
+      "hymnIds": [
+        "ays:001",
+        "ays:002",
+        "ays:004",
+        "ays:014",
+        "ays:015",
+        "ays:016",
+        "ays:017",
+        "ays:020",
+        "ays:031",
+        "ays:032",
+        "ays:038",
+        "ays:039",
+        "ays:045",
+        "ays:052",
+        "ays:054",
+        "ays:060",
+        "ays:067",
+        "ays:070",
+        "ays:074",
+        "ays:080",
+        "ays:088",
+        "ays:089",
+        "ays:090",
+        "ays:101",
+        "ays:102",
+        "ays:104",
+        "ays:121",
+        "ays:131",
+        "ays:142",
+        "ays:145",
+        "ays:146",
+        "ays:147",
+        "ays:148",
+        "ays:150",
+        "ays:153",
+        "ays:155",
+        "ays:161",
+        "ays:166",
+        "ays:171",
+        "ays:172",
+        "ays:175",
+        "ays:179",
+        "ays:192",
+        "ays:194",
+        "ays:198",
+        "ays:202",
+        "ays:203"
+      ],
+      "sortOrder": 403
+    },
+    {
+      "slug": "en-ays-jesus-friend",
+      "titleId": "Yesus Sahabat, Salib & Kebangkitan (AYS)",
+      "titleEn": "Jesus Our Friend, Cross & Risen Lord (AYS)",
+      "descriptionId": "Mengenal Yesus sebagai Sahabat sejati, Penebus, dan Raja yang hidup.",
+      "descriptionEn": "Songs about Jesus our Friend, His cross, and living victory.",
+      "worshipContext": "YESUS_KRISTUS",
+      "hymnIds": [
+        "ays:003",
+        "ays:004",
+        "ays:006",
+        "ays:008",
         "ays:009",
         "ays:010",
         "ays:011",
-        "ays:016"
+        "ays:012",
+        "ays:013",
+        "ays:014",
+        "ays:015",
+        "ays:016",
+        "ays:019",
+        "ays:022",
+        "ays:023",
+        "ays:024",
+        "ays:026",
+        "ays:029",
+        "ays:030",
+        "ays:032",
+        "ays:033",
+        "ays:034",
+        "ays:036",
+        "ays:037",
+        "ays:038",
+        "ays:040",
+        "ays:041",
+        "ays:046",
+        "ays:048",
+        "ays:049",
+        "ays:050",
+        "ays:051",
+        "ays:052",
+        "ays:053",
+        "ays:054",
+        "ays:055",
+        "ays:056",
+        "ays:058",
+        "ays:059",
+        "ays:060",
+        "ays:063",
+        "ays:064",
+        "ays:065",
+        "ays:067",
+        "ays:069",
+        "ays:070",
+        "ays:071",
+        "ays:072",
+        "ays:074",
+        "ays:075",
+        "ays:076",
+        "ays:077",
+        "ays:078",
+        "ays:080",
+        "ays:082",
+        "ays:083",
+        "ays:084",
+        "ays:086",
+        "ays:088",
+        "ays:090",
+        "ays:091",
+        "ays:092",
+        "ays:093",
+        "ays:094",
+        "ays:095",
+        "ays:096",
+        "ays:098",
+        "ays:099",
+        "ays:100",
+        "ays:102",
+        "ays:103",
+        "ays:105",
+        "ays:106",
+        "ays:107",
+        "ays:108",
+        "ays:109",
+        "ays:111",
+        "ays:113",
+        "ays:114",
+        "ays:115",
+        "ays:116",
+        "ays:117",
+        "ays:118",
+        "ays:121",
+        "ays:122",
+        "ays:123",
+        "ays:124",
+        "ays:125",
+        "ays:126",
+        "ays:128",
+        "ays:130",
+        "ays:132",
+        "ays:133",
+        "ays:134",
+        "ays:135",
+        "ays:136",
+        "ays:137",
+        "ays:138",
+        "ays:140",
+        "ays:142",
+        "ays:143",
+        "ays:144",
+        "ays:145",
+        "ays:148",
+        "ays:149",
+        "ays:151",
+        "ays:153",
+        "ays:154",
+        "ays:156",
+        "ays:159",
+        "ays:160",
+        "ays:162",
+        "ays:163",
+        "ays:164",
+        "ays:165",
+        "ays:166",
+        "ays:167",
+        "ays:169",
+        "ays:171",
+        "ays:173",
+        "ays:175",
+        "ays:176",
+        "ays:177",
+        "ays:178",
+        "ays:179",
+        "ays:180",
+        "ays:181",
+        "ays:182",
+        "ays:183",
+        "ays:184",
+        "ays:185",
+        "ays:186",
+        "ays:187",
+        "ays:188",
+        "ays:189",
+        "ays:190",
+        "ays:191",
+        "ays:192",
+        "ays:193",
+        "ays:195",
+        "ays:196",
+        "ays:197",
+        "ays:200",
+        "ays:202",
+        "ays:203",
+        "ays:205",
+        "ays:207",
+        "ays:208",
+        "ays:211",
+        "ays:212",
+        "ays:213",
+        "ays:214"
       ],
-      "sortOrder": 10
+      "sortOrder": 404
+    },
+    {
+      "slug": "en-ays-sabbath-creation",
+      "titleId": "Sabat & Ciptaan Alam (AYS)",
+      "titleEn": "Sabbath, Nature & Campfire (AYS)",
+      "descriptionId": "Lagu Sabat, perkemahan alam, dan keagungan penciptaan Allah.",
+      "descriptionEn": "Sabbath rest, outdoor creation, and vespers songs.",
+      "worshipContext": "sabbath-opening",
+      "hymnIds": [
+        "ays:002",
+        "ays:006",
+        "ays:008",
+        "ays:013",
+        "ays:015",
+        "ays:016",
+        "ays:021",
+        "ays:026",
+        "ays:032",
+        "ays:033",
+        "ays:041",
+        "ays:043",
+        "ays:044",
+        "ays:046",
+        "ays:049",
+        "ays:051",
+        "ays:060",
+        "ays:062",
+        "ays:065",
+        "ays:069",
+        "ays:071",
+        "ays:072",
+        "ays:073",
+        "ays:078",
+        "ays:080",
+        "ays:082",
+        "ays:094",
+        "ays:096",
+        "ays:108",
+        "ays:109",
+        "ays:114",
+        "ays:115",
+        "ays:124",
+        "ays:125",
+        "ays:133",
+        "ays:139",
+        "ays:142",
+        "ays:152",
+        "ays:164",
+        "ays:165",
+        "ays:175",
+        "ays:177",
+        "ays:181",
+        "ays:188",
+        "ays:190",
+        "ays:192",
+        "ays:196",
+        "ays:200"
+      ],
+      "sortOrder": 405
+    },
+    {
+      "slug": "en-ays-witness-mission",
+      "titleId": "Kesaksian, Pelayanan & Misi (AYS)",
+      "titleEn": "Witnessing, Service & Mission (AYS)",
+      "descriptionId": "Semangat bersaksi, melayani sesama, dan mengabarkan Injil.",
+      "descriptionEn": "Sharing Christ, loving service, and active youth mission.",
+      "worshipContext": "KALENDER_GEREJA",
+      "hymnIds": [
+        "ays:007",
+        "ays:008",
+        "ays:009",
+        "ays:010",
+        "ays:011",
+        "ays:014",
+        "ays:016",
+        "ays:019",
+        "ays:026",
+        "ays:034",
+        "ays:036",
+        "ays:039",
+        "ays:040",
+        "ays:041",
+        "ays:043",
+        "ays:044",
+        "ays:050",
+        "ays:051",
+        "ays:053",
+        "ays:055",
+        "ays:060",
+        "ays:066",
+        "ays:067",
+        "ays:072",
+        "ays:078",
+        "ays:085",
+        "ays:088",
+        "ays:114",
+        "ays:115",
+        "ays:119",
+        "ays:120",
+        "ays:121",
+        "ays:129",
+        "ays:130",
+        "ays:134",
+        "ays:135",
+        "ays:142",
+        "ays:148",
+        "ays:152",
+        "ays:162",
+        "ays:166",
+        "ays:167",
+        "ays:170",
+        "ays:171",
+        "ays:172",
+        "ays:173",
+        "ays:181",
+        "ays:182",
+        "ays:188",
+        "ays:193",
+        "ays:196",
+        "ays:208",
+        "ays:214"
+      ],
+      "sortOrder": 406
+    },
+    {
+      "slug": "en-ays-fellowship-joy",
+      "titleId": "Sukacita, Iman & Persahabatan (AYS)",
+      "titleEn": "Joy, Faith & Youth Fellowship (AYS)",
+      "descriptionId": "Lagu sukacita, iman, dan persekutuan hangat remaja serta pemuda.",
+      "descriptionEn": "Joyful fellowship, assurance, and group singing favorites.",
+      "worshipContext": "YOUTH_FELLOWSHIP",
+      "hymnIds": [
+        "ays:002",
+        "ays:005",
+        "ays:006",
+        "ays:009",
+        "ays:012",
+        "ays:013",
+        "ays:015",
+        "ays:017",
+        "ays:020",
+        "ays:023",
+        "ays:025",
+        "ays:026",
+        "ays:027",
+        "ays:030",
+        "ays:034",
+        "ays:036",
+        "ays:039",
+        "ays:043",
+        "ays:048",
+        "ays:049",
+        "ays:050",
+        "ays:055",
+        "ays:056",
+        "ays:058",
+        "ays:063",
+        "ays:064",
+        "ays:065",
+        "ays:067",
+        "ays:069",
+        "ays:070",
+        "ays:071",
+        "ays:073",
+        "ays:075",
+        "ays:079",
+        "ays:080",
+        "ays:087",
+        "ays:091",
+        "ays:097",
+        "ays:100",
+        "ays:102",
+        "ays:103",
+        "ays:105",
+        "ays:106",
+        "ays:108",
+        "ays:110",
+        "ays:111",
+        "ays:113",
+        "ays:117",
+        "ays:118",
+        "ays:121",
+        "ays:123",
+        "ays:124",
+        "ays:130",
+        "ays:131",
+        "ays:132",
+        "ays:134",
+        "ays:137",
+        "ays:138",
+        "ays:139",
+        "ays:140",
+        "ays:142",
+        "ays:143",
+        "ays:144",
+        "ays:148",
+        "ays:149",
+        "ays:151",
+        "ays:152",
+        "ays:153",
+        "ays:154",
+        "ays:160",
+        "ays:161",
+        "ays:163",
+        "ays:164",
+        "ays:166",
+        "ays:167",
+        "ays:170",
+        "ays:172",
+        "ays:175",
+        "ays:180",
+        "ays:181",
+        "ays:184",
+        "ays:185",
+        "ays:187",
+        "ays:189",
+        "ays:191",
+        "ays:195",
+        "ays:199",
+        "ays:200",
+        "ays:201",
+        "ays:202",
+        "ays:205",
+        "ays:206",
+        "ays:211",
+        "ays:212",
+        "ays:213",
+        "ays:214"
+      ],
+      "sortOrder": 407
+    },
+    {
+      "slug": "en-ays-second-coming",
+      "titleId": "Kedatangan Yesus & Surga (AYS)",
+      "titleEn": "Second Coming & Heaven (AYS)",
+      "descriptionId": "Pengharapan Advent dan kerinduan berjumpa Yesus di surga.",
+      "descriptionEn": "Blessed hope of Jesus' soon return and our heavenly home.",
+      "worshipContext": "KEDATANGAN_KEDUA",
+      "hymnIds": [
+        "ays:004",
+        "ays:006",
+        "ays:007",
+        "ays:008",
+        "ays:009",
+        "ays:013",
+        "ays:015",
+        "ays:020",
+        "ays:021",
+        "ays:026",
+        "ays:029",
+        "ays:032",
+        "ays:033",
+        "ays:035",
+        "ays:041",
+        "ays:045",
+        "ays:046",
+        "ays:048",
+        "ays:049",
+        "ays:050",
+        "ays:052",
+        "ays:053",
+        "ays:055",
+        "ays:056",
+        "ays:065",
+        "ays:066",
+        "ays:067",
+        "ays:069",
+        "ays:071",
+        "ays:073",
+        "ays:074",
+        "ays:075",
+        "ays:078",
+        "ays:079",
+        "ays:080",
+        "ays:087",
+        "ays:089",
+        "ays:094",
+        "ays:095",
+        "ays:096",
+        "ays:102",
+        "ays:103",
+        "ays:105",
+        "ays:106",
+        "ays:109",
+        "ays:110",
+        "ays:111",
+        "ays:121",
+        "ays:122",
+        "ays:123",
+        "ays:125",
+        "ays:129",
+        "ays:131",
+        "ays:136",
+        "ays:139",
+        "ays:140",
+        "ays:141",
+        "ays:142",
+        "ays:143",
+        "ays:144",
+        "ays:145",
+        "ays:150",
+        "ays:151",
+        "ays:152",
+        "ays:154",
+        "ays:156",
+        "ays:161",
+        "ays:166",
+        "ays:167",
+        "ays:169",
+        "ays:170",
+        "ays:171",
+        "ays:172",
+        "ays:174",
+        "ays:176",
+        "ays:182",
+        "ays:183",
+        "ays:188",
+        "ays:189",
+        "ays:193",
+        "ays:196",
+        "ays:197",
+        "ays:199",
+        "ays:203",
+        "ays:205",
+        "ays:210",
+        "ays:214"
+      ],
+      "sortOrder": 408
+    },
+    {
+      "slug": "en-ays-scripture",
+      "titleId": "Firman & Lagu Alkitab (AYS)",
+      "titleEn": "Scripture & Bible Choruses (AYS)",
+      "descriptionId": "Lagu yang diangkat langsung dari ayat-ayat Alkitab.",
+      "descriptionEn": "Songs drawn directly from Scripture passages for youth & teens.",
+      "worshipContext": "sabbath-school",
+      "hymnIds": [
+        "ays:005",
+        "ays:006",
+        "ays:010",
+        "ays:014",
+        "ays:060",
+        "ays:098",
+        "ays:121",
+        "ays:145",
+        "ays:156",
+        "ays:169"
+      ],
+      "sortOrder": 409
     }
   ],
   "songs": [
@@ -104,14 +897,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "doa-penyerahan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -158,14 +949,14 @@
       "timeSignature": null,
       "scriptureRef": "Mark 6:31",
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "penciptaan-alam",
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -215,14 +1006,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Advent Youth Sing",
+        "Resurrection & Glory",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "kebangkitan-kemuliaan",
+        "yesus-kelahiran",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -276,12 +1067,14 @@
       "timeSignature": null,
       "scriptureRef": "1 Chronicles 17:16–17",
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Second Advent"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "salib-pengorbanan",
+        "kedatangan-kedua",
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -346,14 +1139,14 @@
       "timeSignature": null,
       "scriptureRef": "Matthew 14:19",
       "themes": [
-        "kasih",
-        "iman",
-        "pujian"
+        "Advent Youth Sing",
+        "Holy Scriptures",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "pujian"
+        "alkitab-firman",
+        "iman-penghiburan",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -418,14 +1211,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Holy Scriptures"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "penciptaan-alam",
+        "alkitab-firman",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -473,14 +1266,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "surga-kekekalan",
+        "pelayanan-misi",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -537,14 +1330,14 @@
       "timeSignature": null,
       "scriptureRef": "Proverbs 14:26",
       "themes": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Cross & Atonement"
       ],
       "categories": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "penciptaan-alam",
+        "salib-pengorbanan",
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -609,14 +1402,14 @@
       "timeSignature": null,
       "scriptureRef": "John 3:2",
       "themes": [
-        "kasih",
-        "kedatangan",
-        "misi"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Second Advent"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "misi"
+        "salib-pengorbanan",
+        "kedatangan-kedua",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -690,14 +1483,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "kasih",
-        "misi"
+        "Advent Youth Sing",
+        "Holy Scriptures",
+        "Cross & Atonement"
       ],
       "categories": [
-        "sabat",
-        "kasih",
-        "misi"
+        "alkitab-firman",
+        "salib-pengorbanan",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -753,14 +1546,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "misi",
-        "pujian"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "kasih",
-        "misi",
-        "pujian"
+        "salib-pengorbanan",
+        "pelayanan-misi",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -816,14 +1609,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -856,14 +1649,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Second Advent"
       ],
       "categories": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "penciptaan-alam",
+        "kedatangan-kedua",
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -911,14 +1704,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "Advent Youth Sing",
+        "Holy Scriptures",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "alkitab-firman",
+        "doa-penyerahan",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -972,14 +1765,14 @@
       "timeSignature": null,
       "scriptureRef": "Matthew 3:16",
       "themes": [
-        "doa",
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Cross & Atonement"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "keluarga"
+        "penciptaan-alam",
+        "salib-pengorbanan",
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1052,14 +1845,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "misi"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Resurrection & Glory"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "misi"
+        "penciptaan-alam",
+        "kebangkitan-kemuliaan",
+        "roh-kudus"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1116,12 +1909,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Prayer & Consecration",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "iman",
-        "keluarga"
+        "doa-penyerahan",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1154,12 +1949,10 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1192,14 +1985,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "pujian"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Thanksgiving & Stewardship"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "pujian"
+        "salib-pengorbanan",
+        "syukur-persembahan",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1265,12 +2058,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Advent Youth Sing",
+        "Second Advent",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "kedatangan-kedua",
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1303,14 +2098,14 @@
       "timeSignature": null,
       "scriptureRef": "Isaiah 6:3",
       "themes": [
-        "sabat",
-        "kedatangan",
-        "misi"
+        "Advent Youth Sing",
+        "The Sabbath",
+        "Creation & Nature"
       ],
       "categories": [
-        "sabat",
-        "kedatangan",
-        "misi"
+        "hari-sabat",
+        "penciptaan-alam",
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1384,12 +2179,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1422,14 +2217,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "misi"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "misi"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1485,12 +2280,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1538,14 +2333,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "pujian"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Worship & Praise"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "pujian"
+        "iman-penghiburan",
+        "kebaktian-pujian",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1578,14 +2373,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "misi",
-        "pujian"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "kedatangan",
-        "misi",
-        "pujian"
+        "penciptaan-alam",
+        "surga-kekekalan",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1642,14 +2437,14 @@
       "timeSignature": null,
       "scriptureRef": "Hebrews 11:33–36",
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Worship & Praise"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "iman-penghiburan",
+        "kebaktian-pujian",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1723,14 +2518,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Advent Youth Sing",
+        "Worship & Praise"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "kebaktian-pujian",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1763,10 +2556,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Advent Youth Sing",
+        "Second Advent",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "keluarga"
+        "kedatangan-kedua",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1799,12 +2596,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1837,12 +2636,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "doa-penyerahan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1899,14 +2698,14 @@
       "timeSignature": null,
       "scriptureRef": "John 4",
       "themes": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "penciptaan-alam",
+        "surga-kekekalan",
+        "roh-kudus"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1979,14 +2778,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga",
-        "pujian"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Cross & Atonement"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga",
-        "pujian"
+        "penciptaan-alam",
+        "salib-pengorbanan",
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2034,14 +2833,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "kasih",
-        "iman"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "sabat",
-        "kasih",
-        "iman"
+        "salib-pengorbanan",
+        "pelayanan-misi",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2088,12 +2887,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "surga-kekekalan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2126,14 +2925,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Mission, Service & Church",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "pelayanan-misi",
+        "iman-penghiburan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2166,12 +2965,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2219,14 +3018,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "misi"
+        "Advent Youth Sing",
+        "Prayer & Consecration",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "misi"
+        "doa-penyerahan",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2274,14 +3073,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "Advent Youth Sing",
+        "Prayer & Consecration",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "doa-penyerahan",
+        "pelayanan-misi",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2337,14 +3136,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "misi"
+        "Advent Youth Sing",
+        "Resurrection & Glory",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "misi"
+        "kebangkitan-kemuliaan",
+        "pelayanan-misi",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2410,14 +3209,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "misi"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Second Advent"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "misi"
+        "penciptaan-alam",
+        "kedatangan-kedua",
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2473,12 +3272,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Worship & Praise"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "kebaktian-pujian",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2511,14 +3310,14 @@
       "timeSignature": null,
       "scriptureRef": "Lamentations 3:22-23",
       "themes": [
-        "sabat",
-        "kasih",
-        "iman"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "sabat",
-        "kasih",
-        "iman"
+        "penciptaan-alam",
+        "pelayanan-misi",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2592,14 +3391,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "misi",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Thanksgiving & Stewardship"
       ],
       "categories": [
-        "kasih",
-        "misi",
-        "keluarga"
+        "penciptaan-alam",
+        "syukur-persembahan",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2646,12 +3445,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Advent Youth Sing",
+        "Second Advent",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "kedatangan-kedua",
+        "doa-penyerahan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2684,10 +3485,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Second Advent"
       ],
       "categories": [
-        "keluarga"
+        "penciptaan-alam",
+        "kedatangan-kedua",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2720,12 +3525,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Worship & Praise"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "kebaktian-pujian",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2758,14 +3563,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "misi",
-        "keluarga"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kedatangan",
-        "misi",
-        "keluarga"
+        "surga-kekekalan",
+        "iman-penghiburan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2821,14 +3626,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "penciptaan-alam",
+        "surga-kekekalan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2871,14 +3676,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Second Advent",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "kedatangan-kedua",
+        "pelayanan-misi",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2925,12 +3730,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Cross & Atonement"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "penciptaan-alam",
+        "salib-pengorbanan",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2986,14 +3793,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Second Advent",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "keluarga"
+        "kedatangan-kedua",
+        "doa-penyerahan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3026,14 +3833,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "pujian"
+        "Advent Youth Sing",
+        "Resurrection & Glory",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "pujian"
+        "kebangkitan-kemuliaan",
+        "surga-kekekalan",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3099,10 +3906,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Advent Youth Sing",
+        "Prayer & Consecration",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "keluarga"
+        "doa-penyerahan",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3159,14 +3970,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "salib-pengorbanan",
+        "surga-kekekalan",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3222,14 +4033,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Advent Youth Sing",
+        "Second Advent",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "kedatangan-kedua",
+        "iman-penghiburan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3285,10 +4096,10 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Advent Youth Sing"
       ],
       "categories": [
-        "keluarga"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3321,14 +4132,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3368,10 +4179,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Advent Youth Sing",
+        "Resurrection & Glory",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "keluarga"
+        "kebangkitan-kemuliaan",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3404,14 +4219,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "iman"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Holy Scriptures"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "iman"
+        "penciptaan-alam",
+        "alkitab-firman",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3467,10 +4282,10 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Advent Youth Sing"
       ],
       "categories": [
-        "keluarga"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3513,12 +4328,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Advent Youth Sing",
+        "The Sabbath",
+        "Creation & Nature"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "hari-sabat",
+        "penciptaan-alam",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3551,14 +4368,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3591,12 +4408,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "iman",
-        "keluarga"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3629,14 +4448,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Second Advent"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "penciptaan-alam",
+        "kedatangan-kedua",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3692,14 +4511,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "misi",
-        "keluarga"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "kedatangan",
-        "misi",
-        "keluarga"
+        "surga-kekekalan",
+        "pelayanan-misi",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3732,14 +4551,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "iman"
+        "Advent Youth Sing",
+        "Second Advent",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "iman"
+        "kedatangan-kedua",
+        "doa-penyerahan",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3779,10 +4598,10 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Advent Youth Sing"
       ],
       "categories": [
-        "keluarga"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3815,14 +4634,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Second Advent"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "penciptaan-alam",
+        "kedatangan-kedua",
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3888,14 +4707,14 @@
       "timeSignature": null,
       "scriptureRef": "2 Timothy 1:12",
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Resurrection & Glory"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "salib-pengorbanan",
+        "kebangkitan-kemuliaan",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3969,14 +4788,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Second Advent"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "penciptaan-alam",
+        "kedatangan-kedua",
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4016,10 +4835,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "keluarga"
+        "penciptaan-alam",
+        "pelayanan-misi",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4052,14 +4875,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Second Advent"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "penciptaan-alam",
+        "kedatangan-kedua",
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4106,14 +4929,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "iman"
+        "Advent Youth Sing",
+        "Second Advent",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "iman"
+        "kedatangan-kedua",
+        "doa-penyerahan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4169,14 +4992,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "misi",
-        "keluarga"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "kasih",
-        "misi",
-        "keluarga"
+        "salib-pengorbanan",
+        "surga-kekekalan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4232,10 +5055,12 @@
       "timeSignature": null,
       "scriptureRef": "Isaiah 63:3",
       "themes": [
-        "keluarga"
+        "Advent Youth Sing",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "keluarga"
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4299,10 +5124,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Advent Youth Sing",
+        "Jesus Christ & Birth",
+        "Worship & Praise"
       ],
       "categories": [
-        "keluarga"
+        "yesus-kelahiran",
+        "kebaktian-pujian",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4335,12 +5164,14 @@
       "timeSignature": null,
       "scriptureRef": "1 Peter 2:21",
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "penciptaan-alam",
+        "surga-kekekalan",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4414,14 +5245,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "surga-kekekalan",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4454,14 +5285,14 @@
       "timeSignature": null,
       "scriptureRef": "1 Peter 2:7",
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Cross & Atonement"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "penciptaan-alam",
+        "salib-pengorbanan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4526,10 +5357,10 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Advent Youth Sing"
       ],
       "categories": [
-        "keluarga"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4585,12 +5416,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Advent Youth Sing",
+        "The Sabbath",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "hari-sabat",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4623,12 +5456,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4684,14 +5517,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "misi",
-        "pujian"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "misi",
-        "pujian"
+        "salib-pengorbanan",
+        "yesus-kelahiran",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4756,12 +5589,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "pelayanan-misi",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4794,14 +5627,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Worship & Praise"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "salib-pengorbanan",
+        "kebaktian-pujian",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4874,14 +5707,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "surga-kekekalan",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4928,14 +5761,14 @@
       "timeSignature": null,
       "scriptureRef": "Hebrews 10:22",
       "themes": [
-        "doa",
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Prayer & Consecration",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "keluarga"
+        "doa-penyerahan",
+        "pelayanan-misi",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5008,14 +5841,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "misi",
-        "keluarga"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "doa",
-        "misi",
-        "keluarga"
+        "surga-kekekalan",
+        "doa-penyerahan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5048,12 +5881,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "salib-pengorbanan",
+        "doa-penyerahan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5086,10 +5921,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "keluarga"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5122,10 +5961,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Advent Youth Sing",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "keluarga"
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5165,12 +6006,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "salib-pengorbanan",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5227,12 +6070,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "misi",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Cross & Atonement"
       ],
       "categories": [
-        "misi",
-        "keluarga"
+        "penciptaan-alam",
+        "salib-pengorbanan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5297,14 +6142,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "surga-kekekalan",
+        "yesus-kelahiran",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5360,14 +6205,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Second Advent"
       ],
       "categories": [
-        "kedatangan",
-        "pujian",
-        "keluarga"
+        "penciptaan-alam",
+        "kedatangan-kedua",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5415,12 +6260,14 @@
       "timeSignature": null,
       "scriptureRef": "John 20",
       "themes": [
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Worship & Praise"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "iman-penghiburan",
+        "kebaktian-pujian",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5494,12 +6341,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Holy Scriptures",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "alkitab-firman",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5565,12 +6414,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5603,14 +6452,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5658,12 +6507,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Advent Youth Sing",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "doa-penyerahan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5696,14 +6545,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "iman"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "iman"
+        "surga-kekekalan",
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5743,14 +6592,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "salib-pengorbanan",
+        "surga-kekekalan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5798,14 +6647,12 @@
       "timeSignature": null,
       "scriptureRef": "Psalm 5",
       "themes": [
-        "sabat",
-        "doa",
-        "kasih"
+        "Advent Youth Sing",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "sabat",
-        "doa",
-        "kasih"
+        "doa-penyerahan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5870,12 +6717,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "salib-pengorbanan",
+        "surga-kekekalan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5931,12 +6780,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Second Advent",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "iman",
-        "keluarga"
+        "kedatangan-kedua",
+        "surga-kekekalan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5993,12 +6844,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6031,14 +6882,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "penciptaan-alam",
+        "iman-penghiburan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6085,14 +6936,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "kedatangan",
-        "pujian"
+        "Advent Youth Sing",
+        "The Sabbath",
+        "Creation & Nature"
       ],
       "categories": [
-        "sabat",
-        "kedatangan",
-        "pujian"
+        "hari-sabat",
+        "penciptaan-alam",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6157,12 +7008,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "surga-kekekalan",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6195,14 +7048,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "kasih",
-        "kedatangan"
+        "Advent Youth Sing",
+        "Second Advent",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "sabat",
-        "kasih",
-        "kedatangan"
+        "kedatangan-kedua",
+        "surga-kekekalan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6258,12 +7111,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Worship & Praise"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "kebaktian-pujian",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6319,14 +7172,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "misi"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "misi"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6382,14 +7235,14 @@
       "timeSignature": null,
       "scriptureRef": "Exodus 40:35",
       "themes": [
-        "kedatangan",
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Resurrection & Glory"
       ],
       "categories": [
-        "kedatangan",
-        "pujian",
-        "keluarga"
+        "penciptaan-alam",
+        "kebangkitan-kemuliaan",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6454,14 +7307,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Thanksgiving & Stewardship"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "penciptaan-alam",
+        "syukur-persembahan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6517,12 +7370,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6578,14 +7431,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "pujian"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "pujian"
+        "salib-pengorbanan",
+        "iman-penghiburan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6641,14 +7494,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6695,12 +7548,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Mission, Service & Church",
+        "Worship & Praise"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "pelayanan-misi",
+        "kebaktian-pujian",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6747,14 +7602,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "misi",
-        "keluarga"
+        "Advent Youth Sing",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "doa",
-        "misi",
-        "keluarga"
+        "pelayanan-misi",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6801,14 +7654,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Holy Scriptures",
+        "Second Advent"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "alkitab-firman",
+        "kedatangan-kedua",
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6855,14 +7708,14 @@
       "timeSignature": null,
       "scriptureRef": "Revelation 12:11",
       "themes": [
-        "kasih",
-        "kedatangan",
-        "misi"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "misi"
+        "salib-pengorbanan",
+        "surga-kekekalan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6927,14 +7780,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "misi",
-        "keluarga"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kedatangan",
-        "misi",
-        "keluarga"
+        "surga-kekekalan",
+        "iman-penghiburan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6967,14 +7820,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "misi",
-        "pujian"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Cross & Atonement"
       ],
       "categories": [
-        "kasih",
-        "misi",
-        "pujian"
+        "penciptaan-alam",
+        "salib-pengorbanan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7040,14 +7893,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "The Sabbath",
+        "Cross & Atonement"
       ],
       "categories": [
-        "sabat",
-        "kasih",
-        "keluarga"
+        "hari-sabat",
+        "salib-pengorbanan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7104,10 +7957,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Advent Youth Sing",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "keluarga"
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7163,10 +8018,10 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Advent Youth Sing"
       ],
       "categories": [
-        "keluarga"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7214,12 +8069,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7259,14 +8114,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "kedatangan",
-        "pujian",
-        "keluarga"
+        "surga-kekekalan",
+        "pelayanan-misi",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7322,14 +8177,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "pujian"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "pujian"
+        "salib-pengorbanan",
+        "pelayanan-misi",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7377,14 +8232,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "iman"
+        "Advent Youth Sing",
+        "Second Advent",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "iman"
+        "kedatangan-kedua",
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7417,14 +8272,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7489,10 +8344,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Resurrection & Glory"
       ],
       "categories": [
-        "keluarga"
+        "penciptaan-alam",
+        "kebangkitan-kemuliaan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7546,14 +8405,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Advent Youth Sing",
+        "Mission, Service & Church",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "pelayanan-misi",
+        "iman-penghiburan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7609,14 +8468,14 @@
       "timeSignature": null,
       "scriptureRef": "Isaiah 27:3",
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Mission, Service & Church",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "pelayanan-misi",
+        "yesus-kelahiran",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7690,14 +8549,14 @@
       "timeSignature": null,
       "scriptureRef": "Revelation 12:11",
       "themes": [
-        "kasih",
-        "kedatangan",
-        "misi"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "misi"
+        "salib-pengorbanan",
+        "surga-kekekalan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7762,14 +8621,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "salib-pengorbanan",
+        "iman-penghiburan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7826,12 +8685,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "salib-pengorbanan",
+        "iman-penghiburan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7887,14 +8748,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "misi"
+        "Advent Youth Sing",
+        "The Sabbath",
+        "Creation & Nature"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "misi"
+        "hari-sabat",
+        "penciptaan-alam",
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7951,14 +8812,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Second Advent"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "salib-pengorbanan",
+        "kedatangan-kedua",
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8015,12 +8876,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Second Advent"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "kedatangan-kedua",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8076,14 +8937,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Second Advent"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "penciptaan-alam",
+        "kedatangan-kedua",
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8139,14 +9000,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "surga-kekekalan",
+        "iman-penghiburan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8202,14 +9063,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Second Advent"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "salib-pengorbanan",
+        "kedatangan-kedua",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8265,14 +9126,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "misi"
+        "Advent Youth Sing",
+        "Holy Scriptures",
+        "Second Advent"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "misi"
+        "alkitab-firman",
+        "kedatangan-kedua",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8319,14 +9180,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "misi",
-        "keluarga"
+        "Advent Youth Sing",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "doa",
-        "misi",
-        "keluarga"
+        "doa-penyerahan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8366,10 +9225,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Advent Youth Sing",
+        "Holy Spirit"
       ],
       "categories": [
-        "keluarga"
+        "roh-kudus",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8412,14 +9273,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "doa",
-        "kasih"
+        "Advent Youth Sing",
+        "Prayer & Consecration",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "sabat",
-        "doa",
-        "kasih"
+        "doa-penyerahan",
+        "pelayanan-misi",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8452,14 +9313,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "pujian"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "pujian"
+        "salib-pengorbanan",
+        "iman-penghiburan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8525,14 +9386,14 @@
       "timeSignature": null,
       "scriptureRef": "Psalm 119:18",
       "themes": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "Advent Youth Sing",
+        "Second Advent",
+        "Holy Spirit"
       ],
       "categories": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "kedatangan-kedua",
+        "roh-kudus",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8606,14 +9467,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "surga-kekekalan",
+        "iman-penghiburan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8661,14 +9522,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Second Advent"
       ],
       "categories": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "penciptaan-alam",
+        "kedatangan-kedua",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8725,14 +9586,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "iman"
+        "Advent Youth Sing",
+        "Prayer & Consecration",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "iman"
+        "doa-penyerahan",
+        "iman-penghiburan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8780,14 +9641,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Second Advent"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "salib-pengorbanan",
+        "kedatangan-kedua",
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8820,14 +9681,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "pujian"
+        "Advent Youth Sing",
+        "Prayer & Consecration",
+        "Worship & Praise"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "pujian"
+        "doa-penyerahan",
+        "kebaktian-pujian",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8884,14 +9745,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Holy Scriptures",
+        "Cross & Atonement"
       ],
       "categories": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "alkitab-firman",
+        "salib-pengorbanan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8939,10 +9800,10 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Advent Youth Sing"
       ],
       "categories": [
-        "keluarga"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8985,12 +9846,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Worship & Praise"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "kebaktian-pujian",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9023,12 +9884,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9084,12 +9945,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9145,14 +10008,14 @@
       "timeSignature": null,
       "scriptureRef": "Revelation 22:1",
       "themes": [
-        "doa",
-        "iman",
-        "pujian"
+        "Advent Youth Sing",
+        "Second Advent",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "doa",
-        "iman",
-        "pujian"
+        "kedatangan-kedua",
+        "doa-penyerahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9225,14 +10088,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "misi",
-        "pujian"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "kasih",
-        "misi",
-        "pujian"
+        "salib-pengorbanan",
+        "pelayanan-misi",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9288,12 +10151,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "iman",
-        "keluarga"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9326,14 +10191,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Cross & Atonement"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "penciptaan-alam",
+        "salib-pengorbanan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9389,14 +10254,14 @@
       "timeSignature": null,
       "scriptureRef": "Ezekiel 34:26",
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "penciptaan-alam",
+        "yesus-kelahiran",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9470,14 +10335,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "iman"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "iman"
+        "surga-kekekalan",
+        "doa-penyerahan",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9535,12 +10400,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "salib-pengorbanan",
+        "surga-kekekalan",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9596,12 +10463,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Worship & Praise"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "kebaktian-pujian",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9648,14 +10515,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Holy Scriptures",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "alkitab-firman",
+        "surga-kekekalan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9721,14 +10588,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Thanksgiving & Stewardship"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "surga-kekekalan",
+        "syukur-persembahan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9794,14 +10661,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "surga-kekekalan",
+        "doa-penyerahan",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9857,14 +10724,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Holy Spirit"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "surga-kekekalan",
+        "roh-kudus",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9897,12 +10764,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "salib-pengorbanan",
+        "pelayanan-misi",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9949,12 +10818,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "surga-kekekalan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9987,14 +10856,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Resurrection & Glory"
       ],
       "categories": [
-        "doa",
-        "iman",
-        "keluarga"
+        "penciptaan-alam",
+        "kebangkitan-kemuliaan",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10060,14 +10929,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Advent Youth Sing",
+        "Second Advent",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "kedatangan-kedua",
+        "yesus-kelahiran",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10100,12 +10969,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "penciptaan-alam",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10138,12 +11009,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Jesus Christ & Birth",
+        "Worship & Praise"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "yesus-kelahiran",
+        "kebaktian-pujian",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10199,10 +11072,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Advent Youth Sing",
+        "Prayer & Consecration",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "keluarga"
+        "doa-penyerahan",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10250,14 +11127,14 @@
       "timeSignature": null,
       "scriptureRef": "Zechariah 13:1",
       "themes": [
-        "kasih",
-        "iman",
-        "pujian"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "pujian"
+        "salib-pengorbanan",
+        "iman-penghiburan",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10329,14 +11206,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "penciptaan-alam",
+        "pelayanan-misi",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10369,14 +11246,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "surga-kekekalan",
+        "pelayanan-misi",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10424,14 +11301,14 @@
       "timeSignature": null,
       "scriptureRef": "John 3:16",
       "themes": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "salib-pengorbanan",
+        "surga-kekekalan",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10505,12 +11382,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10558,14 +11437,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "salib-pengorbanan",
+        "iman-penghiburan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10605,12 +11484,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10643,14 +11522,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "misi",
-        "keluarga"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "iman",
-        "misi",
-        "keluarga"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10715,14 +11594,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "kedatangan",
-        "misi"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "sabat",
-        "kedatangan",
-        "misi"
+        "penciptaan-alam",
+        "surga-kekekalan",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10779,14 +11658,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga",
-        "pujian"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga",
-        "pujian"
+        "surga-kekekalan",
+        "iman-penghiburan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10842,14 +11721,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "misi",
-        "pujian"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "misi",
-        "pujian"
+        "penciptaan-alam",
+        "yesus-kelahiran",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10915,14 +11794,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10955,14 +11834,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "doa",
-        "keluarga"
+        "Advent Youth Sing",
+        "The Sabbath",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "sabat",
-        "doa",
-        "keluarga"
+        "hari-sabat",
+        "doa-penyerahan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11019,14 +11898,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "surga-kekekalan",
+        "pelayanan-misi",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11074,14 +11953,14 @@
       "timeSignature": null,
       "scriptureRef": "Hebrews 13:6",
       "themes": [
-        "doa",
-        "kedatangan",
-        "pujian"
+        "Advent Youth Sing",
+        "Prayer & Consecration",
+        "Worship & Praise"
       ],
       "categories": [
-        "doa",
-        "kedatangan",
-        "pujian"
+        "doa-penyerahan",
+        "kebaktian-pujian",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11146,14 +12025,14 @@
       "timeSignature": null,
       "scriptureRef": "Titus 2:13",
       "themes": [
-        "iman",
-        "kedatangan",
-        "pujian"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "iman",
-        "kedatangan",
-        "pujian"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11204,14 +12083,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "kasih",
-        "kedatangan"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Cross & Atonement"
       ],
       "categories": [
-        "sabat",
-        "kasih",
-        "kedatangan"
+        "penciptaan-alam",
+        "salib-pengorbanan",
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11267,14 +12146,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Resurrection & Glory",
+        "Second Advent"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "kebangkitan-kemuliaan",
+        "kedatangan-kedua",
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11330,12 +12209,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Advent Youth Sing",
+        "Prayer & Consecration"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "doa-penyerahan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11368,14 +12247,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "surga-kekekalan",
+        "iman-penghiburan",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11439,14 +12318,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Advent Youth Sing",
+        "Creation & Nature",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "penciptaan-alam",
+        "iman-penghiburan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11502,12 +12381,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "iman",
-        "keluarga"
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11563,14 +12442,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "iman"
+        "Advent Youth Sing",
+        "Prayer & Consecration",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "iman"
+        "doa-penyerahan",
+        "iman-penghiburan",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11627,14 +12506,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Cross & Atonement",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "keluarga"
+        "salib-pengorbanan",
+        "surga-kekekalan",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11690,12 +12569,10 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11728,14 +12605,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Advent Youth Sing",
+        "Second Advent",
+        "Heaven & Eternal Life"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "kedatangan-kedua",
+        "surga-kekekalan",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11809,14 +12686,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "misi"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "misi"
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11849,14 +12724,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Advent Youth Sing",
+        "Jesus Christ & Birth",
+        "Worship & Praise"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "yesus-kelahiran",
+        "kebaktian-pujian",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11912,14 +12787,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Thanksgiving & Stewardship",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "syukur-persembahan",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11967,12 +12842,10 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12005,12 +12878,12 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Advent Youth Sing",
+        "Second Advent"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "kedatangan-kedua",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12075,14 +12948,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12115,14 +12988,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "keluarga",
-        "pujian"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12169,12 +13042,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Advent Youth Sing",
+        "Faith, Peace & Comfort",
+        "Jesus Christ & Birth"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "iman-penghiburan",
+        "yesus-kelahiran",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12207,14 +13082,14 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Advent Youth Sing",
+        "Heaven & Eternal Life",
+        "Mission, Service & Church"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "surga-kekekalan",
+        "pelayanan-misi",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",

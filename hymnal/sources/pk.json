@@ -9,8 +9,8 @@
     "publisher": "Indonesia Publishing House (IPH)",
     "copyrightNotice": "© Indonesia Publishing House (IPH)",
     "attribution": "Pelangi Kasih — Hak cipta milik Indonesia Publishing House (IPH). Digunakan dengan izin resmi.",
-    "revision": "2026.12.08-r2",
-    "updatedAt": "2026-12-08T19:30:00Z",
+    "revision": "2026.12.09-r6",
+    "updatedAt": "2026-12-09T09:30:00Z",
     "license": {
       "status": "LICENSED",
       "holder": "Indonesia Publishing House (IPH)",
@@ -21,73 +21,660 @@
   },
   "categories": [
     {
-      "id": "pujian",
-      "nameId": "Pujian & Penyembahan",
-      "nameEn": "Praise & Worship",
+      "id": "kebaktian-pujian",
+      "nameId": "Kebaktian & Pujian",
+      "nameEn": "Worship & Praise",
       "sortOrder": 1
     },
     {
-      "id": "sabat",
-      "nameId": "Hari Sabat",
-      "nameEn": "Sabbath",
+      "id": "pagi-petang",
+      "nameId": "Pagi & Petang",
+      "nameEn": "Morning & Evening",
       "sortOrder": 2
     },
     {
-      "id": "doa",
-      "nameId": "Doa & Penyerahan",
-      "nameEn": "Prayer & Consecration",
+      "id": "allah-bapa",
+      "nameId": "Allah Bapa & Tritunggal",
+      "nameEn": "God the Father & Trinity",
       "sortOrder": 3
     },
     {
-      "id": "kasih",
-      "nameId": "Kasih & Pengorbanan",
-      "nameEn": "Love & Cross",
+      "id": "penciptaan-alam",
+      "nameId": "Penciptaan & Alam",
+      "nameEn": "Creation & Nature",
       "sortOrder": 4
     },
     {
-      "id": "iman",
-      "nameId": "Iman & Penghiburan",
-      "nameEn": "Faith & Comfort",
+      "id": "yesus-kelahiran",
+      "nameId": "Yesus Kristus & Kelahiran",
+      "nameEn": "Jesus Christ & Birth",
       "sortOrder": 5
     },
     {
-      "id": "kedatangan",
-      "nameId": "Kedatangan Yesus",
-      "nameEn": "Second Coming",
+      "id": "salib-pengorbanan",
+      "nameId": "Salib & Pengorbanan",
+      "nameEn": "Cross & Atonement",
       "sortOrder": 6
     },
     {
-      "id": "misi",
-      "nameId": "Pelayanan & Misi",
-      "nameEn": "Mission & Service",
+      "id": "kebangkitan-kemuliaan",
+      "nameId": "Kebangkitan & Kemuliaan",
+      "nameEn": "Resurrection & Glory",
       "sortOrder": 7
     },
     {
-      "id": "keluarga",
-      "nameId": "Keluarga & Pemuda",
-      "nameEn": "Home & Youth",
+      "id": "roh-kudus",
+      "nameId": "Roh Kudus",
+      "nameEn": "Holy Spirit",
       "sortOrder": 8
+    },
+    {
+      "id": "alkitab-firman",
+      "nameId": "Alkitab & Firman Tuhan",
+      "nameEn": "Holy Scriptures",
+      "sortOrder": 9
+    },
+    {
+      "id": "injil-panggilan",
+      "nameId": "Injil, Panggilan & Keselamatan",
+      "nameEn": "Gospel & Salvation",
+      "sortOrder": 10
+    },
+    {
+      "id": "doa-penyerahan",
+      "nameId": "Doa & Penyerahan",
+      "nameEn": "Prayer & Consecration",
+      "sortOrder": 11
+    },
+    {
+      "id": "hari-sabat",
+      "nameId": "Hari Sabat",
+      "nameEn": "The Sabbath",
+      "sortOrder": 12
+    },
+    {
+      "id": "perjamuan-kudus",
+      "nameId": "Perjamuan Kudus",
+      "nameEn": "Lord's Supper",
+      "sortOrder": 13
+    },
+    {
+      "id": "baptisan",
+      "nameId": "Baptisan & Komitmen",
+      "nameEn": "Baptism & Commitment",
+      "sortOrder": 14
+    },
+    {
+      "id": "kedatangan-kedua",
+      "nameId": "Kedatangan Yesus",
+      "nameEn": "Second Advent",
+      "sortOrder": 15
+    },
+    {
+      "id": "surga-kekekalan",
+      "nameId": "Surga & Kekekalan",
+      "nameEn": "Heaven & Eternal Life",
+      "sortOrder": 16
+    },
+    {
+      "id": "warisan-advent",
+      "nameId": "Nyanyian Pionir Advent",
+      "nameEn": "Early Advent Heritage",
+      "sortOrder": 17
+    },
+    {
+      "id": "iman-penghiburan",
+      "nameId": "Iman, Damai & Penghiburan",
+      "nameEn": "Faith, Peace & Comfort",
+      "sortOrder": 18
+    },
+    {
+      "id": "syukur-persembahan",
+      "nameId": "Syukur & Persembahan",
+      "nameEn": "Thanksgiving & Stewardship",
+      "sortOrder": 19
+    },
+    {
+      "id": "pelayanan-misi",
+      "nameId": "Pelayanan, Misi & Gereja",
+      "nameEn": "Mission, Service & Church",
+      "sortOrder": 20
+    },
+    {
+      "id": "rumah-tangga",
+      "nameId": "Rumah Tangga & Pernikahan",
+      "nameEn": "Christian Home & Marriage",
+      "sortOrder": 21
+    },
+    {
+      "id": "pemakaman-pengharapan",
+      "nameId": "Pemakaman & Pengharapan",
+      "nameEn": "Funeral & Resurrection Hope",
+      "sortOrder": 22
+    },
+    {
+      "id": "sekolah-sabat-anak",
+      "nameId": "Sekolah Sabat & Anak",
+      "nameEn": "Sabbath School & Children",
+      "sortOrder": 23
+    },
+    {
+      "id": "pemuda-koor",
+      "nameId": "Pemuda Advent & Koor",
+      "nameEn": "Youth, Choir & Fellowship",
+      "sortOrder": 24
+    },
+    {
+      "id": "penutup-respon",
+      "nameId": "Penutup Ibadah & Respon Doa",
+      "nameEn": "Closing & Prayer Responses",
+      "sortOrder": 25
     }
   ],
   "curatedCollections": [
     {
-      "slug": "pk-pelangi-kasih",
-      "titleId": "Pelangi Kasih · Anak & Pemuda",
-      "titleEn": "Pelangi Kasih · Children & Youth",
-      "descriptionId": "Pilihan pujian ceria dan penuh kasih dari buku lagu Pelangi Kasih untuk Sekolah Sabat anak, keluarga, dan pemuda.",
-      "descriptionEn": "Joyful Indonesian praise songs from Pelangi Kasih for Sabbath School, family, and youth.",
-      "worshipContext": "family-worship",
+      "slug": "pk-selamat-datang",
+      "titleId": "Selamat Datang & Sabat Anak (#1–41)",
+      "titleEn": "Welcome & Sabbath Opening (#1–41)",
+      "descriptionId": "Lagu pembukaan Sekolah Sabat anak, lonceng Sabat, tamu, dan perpisahan.",
+      "descriptionEn": "Welcome, Sabbath bells, visitor greeting, and goodbye songs for children's Sabbath School.",
+      "worshipContext": "ALIVE_IN_JESUS_WELCOME",
       "hymnIds": [
         "pk:001",
         "pk:002",
+        "pk:003",
         "pk:004",
+        "pk:005",
         "pk:006",
+        "pk:007",
+        "pk:008",
+        "pk:009",
+        "pk:010",
+        "pk:011",
+        "pk:012",
+        "pk:013",
+        "pk:014",
+        "pk:015",
+        "pk:016",
+        "pk:017",
+        "pk:018",
+        "pk:019",
+        "pk:020",
+        "pk:021",
+        "pk:022",
+        "pk:023",
+        "pk:024",
+        "pk:025",
+        "pk:026",
+        "pk:027",
+        "pk:028",
+        "pk:029",
+        "pk:030",
+        "pk:031",
+        "pk:032",
+        "pk:033",
+        "pk:034",
         "pk:035",
+        "pk:036",
+        "pk:037",
+        "pk:038",
+        "pk:039",
+        "pk:040",
+        "pk:041"
+      ],
+      "sortOrder": 201
+    },
+    {
+      "slug": "pk-doa",
+      "titleId": "Lagu Doa Anak (#42–65)",
+      "titleEn": "Children's Prayer Songs (#42–65)",
+      "descriptionId": "Lagu sikap berdoa, bercakap dengan Yesus, dan doa harian anak.",
+      "descriptionEn": "Prayer posture, talking with Jesus, and children's devotion songs.",
+      "worshipContext": "ALIVE_IN_JESUS_PRAYER",
+      "hymnIds": [
+        "pk:042",
+        "pk:043",
+        "pk:044",
         "pk:045",
         "pk:046",
-        "pk:047"
+        "pk:047",
+        "pk:048",
+        "pk:049",
+        "pk:050",
+        "pk:051",
+        "pk:052",
+        "pk:053",
+        "pk:054",
+        "pk:055",
+        "pk:056",
+        "pk:057",
+        "pk:058",
+        "pk:059",
+        "pk:060",
+        "pk:061",
+        "pk:062",
+        "pk:063",
+        "pk:064",
+        "pk:065"
       ],
-      "sortOrder": 9
+      "sortOrder": 202
+    },
+    {
+      "slug": "pk-persembahan",
+      "titleId": "Persembahan & Misi Anak (#66–75)",
+      "titleEn": "Children's Offering Songs (#66–75)",
+      "descriptionId": "Lagu membawa persembahan misi dan persepuluhan di Sekolah Sabat.",
+      "descriptionEn": "Bringing mission offerings and tithes with a cheerful heart.",
+      "worshipContext": "ALIVE_IN_JESUS_OFFERING",
+      "hymnIds": [
+        "pk:066",
+        "pk:067",
+        "pk:068",
+        "pk:069",
+        "pk:070",
+        "pk:071",
+        "pk:072",
+        "pk:073",
+        "pk:074",
+        "pk:075"
+      ],
+      "sortOrder": 203
+    },
+    {
+      "slug": "pk-alkitab",
+      "titleId": "Alkitab & Ayat Hafalan (#76–87)",
+      "titleEn": "Bible & Memory Verse Songs (#76–87)",
+      "descriptionId": "Lagu membuka Alkitab, menghafal Firman Tuhan, dan mencintai Kitab Suci.",
+      "descriptionEn": "Opening the Bible, memorizing Scripture, and loving God's Word.",
+      "worshipContext": "ALIVE_IN_JESUS_BIBLE",
+      "hymnIds": [
+        "pk:076",
+        "pk:077",
+        "pk:078",
+        "pk:079",
+        "pk:080",
+        "pk:081",
+        "pk:082",
+        "pk:083",
+        "pk:084",
+        "pk:085",
+        "pk:086",
+        "pk:087"
+      ],
+      "sortOrder": 204
+    },
+    {
+      "slug": "pk-penciptaan",
+      "titleId": "Penciptaan Allah (#88–101)",
+      "titleEn": "Creation Songs (#88–101)",
+      "descriptionId": "Lagu ciptaan Allah, bintang, bunga, dan satwa bagi kelas Babies & Beginner.",
+      "descriptionEn": "Songs celebrating God's creation for Babies, Beginner, and Kindergarten.",
+      "worshipContext": "ALIVE_IN_JESUS_CREATION",
+      "hymnIds": [
+        "pk:088",
+        "pk:089",
+        "pk:090",
+        "pk:091",
+        "pk:092",
+        "pk:093",
+        "pk:094",
+        "pk:095",
+        "pk:096",
+        "pk:097",
+        "pk:098",
+        "pk:099",
+        "pk:100",
+        "pk:101"
+      ],
+      "sortOrder": 205
+    },
+    {
+      "slug": "pk-pujian",
+      "titleId": "Pujian Riang Anak (#102–118)",
+      "titleEn": "Joyful Praise (#102–118)",
+      "descriptionId": "Lagu pujian ceria dan haleluya untuk kelas anak-anak.",
+      "descriptionEn": "Joyful praise and hallelujah songs for children's worship.",
+      "worshipContext": "ALIVE_IN_JESUS_PRAISE",
+      "hymnIds": [
+        "pk:102",
+        "pk:103",
+        "pk:104",
+        "pk:105",
+        "pk:106",
+        "pk:107",
+        "pk:108",
+        "pk:109",
+        "pk:110",
+        "pk:111",
+        "pk:112",
+        "pk:113",
+        "pk:114",
+        "pk:115",
+        "pk:116",
+        "pk:117",
+        "pk:118"
+      ],
+      "sortOrder": 206
+    },
+    {
+      "slug": "pk-kelahiran-yesus",
+      "titleId": "Kelahiran & Masa Kecil Yesus (#119–126)",
+      "titleEn": "Birth & Childhood of Jesus (#119–126)",
+      "descriptionId": "Lagu tentang bayi Yesus di Betlehem dan Yesus Sahabat anak.",
+      "descriptionEn": "Songs about Baby Jesus in Bethlehem and Jesus our Friend.",
+      "worshipContext": "ALIVE_IN_JESUS_JESUS",
+      "hymnIds": [
+        "pk:119",
+        "pk:120",
+        "pk:121",
+        "pk:122",
+        "pk:123",
+        "pk:124",
+        "pk:125",
+        "pk:126"
+      ],
+      "sortOrder": 207
+    },
+    {
+      "slug": "pk-pemeliharaan",
+      "titleId": "Pemeliharaan & Perlindungan Allah (#127–152)",
+      "titleEn": "God's Care & Protection (#127–152)",
+      "descriptionId": "Lagu pemeliharaan Yesus, malaikat penjaga, dan gembala yang baik.",
+      "descriptionEn": "God's loving care, guardian angels, and the Good Shepherd.",
+      "worshipContext": "ALIVE_IN_JESUS_CARE",
+      "hymnIds": [
+        "pk:127",
+        "pk:128",
+        "pk:129",
+        "pk:130",
+        "pk:131",
+        "pk:132",
+        "pk:133",
+        "pk:134",
+        "pk:135",
+        "pk:136",
+        "pk:137",
+        "pk:138",
+        "pk:139",
+        "pk:140",
+        "pk:141",
+        "pk:142",
+        "pk:143",
+        "pk:144",
+        "pk:145",
+        "pk:146",
+        "pk:147",
+        "pk:148",
+        "pk:149",
+        "pk:150",
+        "pk:151",
+        "pk:152"
+      ],
+      "sortOrder": 208
+    },
+    {
+      "slug": "pk-kasih-allah",
+      "titleId": "Kasih Allah & Yesus Cinta Anak (#153–170)",
+      "titleEn": "God's Love & Jesus Loves Me (#153–170)",
+      "descriptionId": "Lagu kasih Yesus kepada anak-anak di seluruh dunia.",
+      "descriptionEn": "Jesus loves the little children of the world.",
+      "worshipContext": "ALIVE_IN_JESUS_LOVE",
+      "hymnIds": [
+        "pk:153",
+        "pk:154",
+        "pk:155",
+        "pk:156",
+        "pk:157",
+        "pk:158",
+        "pk:159",
+        "pk:160",
+        "pk:161",
+        "pk:162",
+        "pk:163",
+        "pk:164",
+        "pk:165",
+        "pk:166",
+        "pk:167",
+        "pk:168",
+        "pk:169",
+        "pk:170"
+      ],
+      "sortOrder": 209
+    },
+    {
+      "slug": "pk-keselamatan",
+      "titleId": "Keselamatan (#171–180)",
+      "titleEn": "Salvation (#171–180)",
+      "descriptionId": "Kabar baik kasih karunia dan keselamatan di dalam Yesus.",
+      "descriptionEn": "Good news of grace and salvation in Jesus.",
+      "worshipContext": "INJIL",
+      "hymnIds": [
+        "pk:171",
+        "pk:172",
+        "pk:173",
+        "pk:174",
+        "pk:175",
+        "pk:176",
+        "pk:177",
+        "pk:178",
+        "pk:179",
+        "pk:180"
+      ],
+      "sortOrder": 210
+    },
+    {
+      "slug": "pk-penyerahan",
+      "titleId": "Penyerahan & Mengikut Yesus (#181–192)",
+      "titleEn": "Following Jesus (#181–192)",
+      "descriptionId": "Keputusan anak dan remaja untuk mengikut serta taat kepada Yesus.",
+      "descriptionEn": "Choosing to follow and obey Jesus every day.",
+      "worshipContext": "DOA_777",
+      "hymnIds": [
+        "pk:181",
+        "pk:182",
+        "pk:183",
+        "pk:184",
+        "pk:185",
+        "pk:186",
+        "pk:187",
+        "pk:188",
+        "pk:189",
+        "pk:190",
+        "pk:191",
+        "pk:192"
+      ],
+      "sortOrder": 211
+    },
+    {
+      "slug": "pk-alam-ciptaan",
+      "titleId": "Alam Ciptaan & Petualangan (#193–205)",
+      "titleEn": "Nature & Outdoor Praise (#193–205)",
+      "descriptionId": "Lagu alam semesta, gunung, burung, dan kegiatan Adventurer/Pathfinder.",
+      "descriptionEn": "Nature songs for outdoor worship, Adventurers, and Pathfinders.",
+      "worshipContext": "ALIVE_IN_JESUS_NATURE",
+      "hymnIds": [
+        "pk:193",
+        "pk:194",
+        "pk:195",
+        "pk:196",
+        "pk:197",
+        "pk:198",
+        "pk:199",
+        "pk:200",
+        "pk:201",
+        "pk:202",
+        "pk:203",
+        "pk:204",
+        "pk:205",
+        "pk:261"
+      ],
+      "sortOrder": 212
+    },
+    {
+      "slug": "pk-keluarga",
+      "titleId": "Keluarga & Persaudaraan (#206–219)",
+      "titleEn": "Family & Fellowship (#206–219)",
+      "descriptionId": "Doa ibu, kasih dalam keluarga, dan sahabat seiman.",
+      "descriptionEn": "Mother's prayer, happy Christian home, and church family.",
+      "worshipContext": "KELUARGA",
+      "hymnIds": [
+        "pk:206",
+        "pk:207",
+        "pk:208",
+        "pk:209",
+        "pk:210",
+        "pk:211",
+        "pk:212",
+        "pk:213",
+        "pk:214",
+        "pk:215",
+        "pk:216",
+        "pk:217",
+        "pk:218",
+        "pk:219"
+      ],
+      "sortOrder": 213
+    },
+    {
+      "slug": "pk-cerita-alkitab",
+      "titleId": "Cerita Tokoh Alkitab (#220–233)",
+      "titleEn": "Bible Story Songs (#220–233)",
+      "descriptionId": "Zakeus, Ester, Daniel, Daud, Nuh, dan mukjizat Yesus dalam nyanyian.",
+      "descriptionEn": "Zacchaeus, Esther, Daniel, David, Noah, and Bible heroes in song.",
+      "worshipContext": "ALIVE_IN_JESUS_STORIES",
+      "hymnIds": [
+        "pk:220",
+        "pk:221",
+        "pk:222",
+        "pk:223",
+        "pk:224",
+        "pk:225",
+        "pk:226",
+        "pk:227",
+        "pk:228",
+        "pk:229",
+        "pk:230",
+        "pk:231",
+        "pk:232",
+        "pk:233"
+      ],
+      "sortOrder": 214
+    },
+    {
+      "slug": "pk-bersaksi",
+      "titleId": "Bersaksi & Misi Kecil (#234–253)",
+      "titleEn": "Witnessing & Little Missionaries (#234–253)",
+      "descriptionId": "Menjadi terang kecil dan membagikan iman sejak dini.",
+      "descriptionEn": "Shining as little lights and sharing faith with friends.",
+      "worshipContext": "ALIVE_IN_JESUS_MISSION",
+      "hymnIds": [
+        "pk:234",
+        "pk:235",
+        "pk:236",
+        "pk:237",
+        "pk:238",
+        "pk:239",
+        "pk:240",
+        "pk:241",
+        "pk:242",
+        "pk:243",
+        "pk:244",
+        "pk:245",
+        "pk:246",
+        "pk:247",
+        "pk:248",
+        "pk:249",
+        "pk:250",
+        "pk:251",
+        "pk:252",
+        "pk:253"
+      ],
+      "sortOrder": 215
+    },
+    {
+      "slug": "pk-surga",
+      "titleId": "Surga & Kedatangan Yesus (#254–272)",
+      "titleEn": "Heaven & Jesus Is Coming (#254–272)",
+      "descriptionId": "Kerinduan pulang ke surga dan menyambut kedatangan Yesus.",
+      "descriptionEn": "Looking forward to heaven and Jesus' soon return.",
+      "worshipContext": "KEDATANGAN_KEDUA",
+      "hymnIds": [
+        "pk:254",
+        "pk:255",
+        "pk:256",
+        "pk:257",
+        "pk:258",
+        "pk:259",
+        "pk:260",
+        "pk:261",
+        "pk:262",
+        "pk:263",
+        "pk:264",
+        "pk:265",
+        "pk:266",
+        "pk:267",
+        "pk:268",
+        "pk:269",
+        "pk:270",
+        "pk:271",
+        "pk:272"
+      ],
+      "sortOrder": 216
+    },
+    {
+      "slug": "pk-komitmen",
+      "titleId": "Komitmen, Kesehatan & Adventurer (#273–285)",
+      "titleEn": "Commitment & Adventurer/Pathfinder (#273–285)",
+      "descriptionId": "Menjaga tubuh, bersahabat, dan berjanji setia bagi Yesus.",
+      "descriptionEn": "Health, friendship, character, and Adventurer/Pathfinder commitment.",
+      "worshipContext": "PEMUDA_KOOR",
+      "hymnIds": [
+        "pk:273",
+        "pk:274",
+        "pk:275",
+        "pk:276",
+        "pk:277",
+        "pk:278",
+        "pk:279",
+        "pk:280",
+        "pk:281",
+        "pk:282",
+        "pk:283",
+        "pk:284",
+        "pk:285"
+      ],
+      "sortOrder": 217
+    },
+    {
+      "slug": "pk-sukacita",
+      "titleId": "Sukacita & Lagu Gembira (#286–305)",
+      "titleEn": "Joy & Happy Choruses (#286–305)",
+      "descriptionId": "Lagu gembira, senyum, dan sukacita di dalam hati bersama Yesus.",
+      "descriptionEn": "Happy, joyful action choruses for children and youth.",
+      "worshipContext": "ALIVE_IN_JESUS_JOY",
+      "hymnIds": [
+        "pk:286",
+        "pk:287",
+        "pk:288",
+        "pk:289",
+        "pk:290",
+        "pk:291",
+        "pk:292",
+        "pk:293",
+        "pk:294",
+        "pk:295",
+        "pk:296",
+        "pk:297",
+        "pk:298",
+        "pk:299",
+        "pk:300",
+        "pk:301",
+        "pk:302",
+        "pk:303",
+        "pk:304",
+        "pk:305"
+      ],
+      "sortOrder": 218
     }
   ],
   "songs": [
@@ -104,12 +691,14 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -142,12 +731,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -194,10 +785,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -251,12 +846,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -289,12 +886,14 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -341,14 +940,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -420,12 +1019,14 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -483,14 +1084,14 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -555,12 +1156,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -618,10 +1221,14 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -682,12 +1289,14 @@
       "timeSignature": "2/2",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -741,12 +1350,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -800,10 +1411,14 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -836,14 +1451,14 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -909,14 +1524,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -982,14 +1597,14 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1064,14 +1679,14 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "doa",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "doa",
-        "pujian"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1118,12 +1733,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1181,10 +1798,14 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1217,10 +1838,14 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1271,14 +1896,14 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1343,12 +1968,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1381,10 +2008,14 @@
       "timeSignature": "3/8",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1435,10 +2066,14 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1492,12 +2127,14 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1555,12 +2192,14 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1625,14 +2264,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1679,14 +2318,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1768,10 +2407,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1819,10 +2462,14 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1880,12 +2527,14 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1943,10 +2592,14 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -1993,12 +2646,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2122,14 +2777,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2194,12 +2849,14 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2257,12 +2914,14 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2313,12 +2972,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2351,12 +3012,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2389,12 +3052,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2441,12 +3106,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2497,12 +3164,14 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Selamat Datang & Sabat Anak"
       ],
       "categories": [
-        "keluarga",
-        "pujian"
+        "sekolah-sabat-anak",
+        "hari-sabat",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2550,14 +3219,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "iman",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "doa",
-        "iman",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2597,12 +3265,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2660,12 +3329,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2716,12 +3386,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2786,14 +3457,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2849,12 +3519,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -2954,12 +3625,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3013,14 +3685,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3067,14 +3738,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3132,14 +3802,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "doa",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "sabat",
-        "doa",
-        "pujian"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3200,14 +3869,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "iman",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "doa",
-        "iman",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3262,12 +3930,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3335,14 +4004,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "misi",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "doa",
-        "misi",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3375,14 +4043,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3438,12 +4105,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3508,12 +4176,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3558,10 +4227,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3594,14 +4266,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "doa",
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3659,14 +4330,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3720,14 +4390,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "iman",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "doa",
-        "iman",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3774,14 +4443,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "doa",
-        "kasih"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "sabat",
-        "doa",
-        "kasih"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3832,12 +4500,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3888,12 +4557,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3940,10 +4610,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Lagu Doa Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -3995,12 +4668,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Persembahan & Misi Anak"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4052,10 +4726,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Persembahan & Misi Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4120,14 +4797,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "misi",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Persembahan & Misi Anak"
       ],
       "categories": [
-        "sabat",
-        "misi",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4185,12 +4861,13 @@
       "timeSignature": "2/2",
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Persembahan & Misi Anak"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4248,14 +4925,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Persembahan & Misi Anak"
       ],
       "categories": [
-        "sabat",
-        "keluarga",
-        "pujian"
+        "sekolah-sabat-anak",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4313,12 +4989,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Persembahan & Misi Anak"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4358,12 +5035,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Persembahan & Misi Anak"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4414,12 +5092,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Persembahan & Misi Anak"
       ],
       "categories": [
-        "keluarga",
-        "pujian"
+        "sekolah-sabat-anak",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4457,12 +5136,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Persembahan & Misi Anak"
       ],
       "categories": [
-        "keluarga",
-        "pujian"
+        "sekolah-sabat-anak",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4516,14 +5196,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "misi",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Persembahan & Misi Anak"
       ],
       "categories": [
-        "kasih",
-        "misi",
-        "pujian"
+        "sekolah-sabat-anak",
+        "syukur-persembahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4588,12 +5267,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alkitab & Ayat Hafalan"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4661,14 +5341,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alkitab & Ayat Hafalan"
       ],
       "categories": [
-        "sabat",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4782,10 +5461,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alkitab & Ayat Hafalan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4853,10 +5535,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alkitab & Ayat Hafalan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4928,14 +5613,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alkitab & Ayat Hafalan"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -4996,10 +5680,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alkitab & Ayat Hafalan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5060,10 +5747,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alkitab & Ayat Hafalan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5124,12 +5814,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alkitab & Ayat Hafalan"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5176,10 +5867,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alkitab & Ayat Hafalan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5237,10 +5931,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alkitab & Ayat Hafalan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5287,10 +5984,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alkitab & Ayat Hafalan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5323,10 +6023,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alkitab & Ayat Hafalan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5405,10 +6108,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penciptaan Allah"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5483,12 +6189,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penciptaan Allah"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5595,12 +6302,13 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penciptaan Allah"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5686,12 +6394,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penciptaan Allah"
       ],
       "categories": [
-        "keluarga",
-        "pujian"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5752,10 +6461,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penciptaan Allah"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5802,14 +6514,13 @@
       "timeSignature": "3/2",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penciptaan Allah"
       ],
       "categories": [
-        "sabat",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5860,12 +6571,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penciptaan Allah"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -5951,10 +6663,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penciptaan Allah"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6019,10 +6734,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penciptaan Allah"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6087,12 +6805,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penciptaan Allah"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6181,10 +6900,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penciptaan Allah"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6263,10 +6985,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penciptaan Allah"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6313,10 +7038,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penciptaan Allah"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6374,10 +7102,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penciptaan Allah"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6425,14 +7156,13 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 98",
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pujian Riang Anak"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6506,12 +7236,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pujian Riang Anak"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6551,14 +7282,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pujian Riang Anak"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6616,14 +7346,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pujian Riang Anak"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga",
-        "pujian"
+        "sekolah-sabat-anak",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6705,12 +7434,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pujian Riang Anak"
       ],
       "categories": [
-        "keluarga",
-        "pujian"
+        "sekolah-sabat-anak",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6792,12 +7522,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pujian Riang Anak"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6837,14 +7568,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pujian Riang Anak"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6895,14 +7625,13 @@
       "timeSignature": "2/2",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pujian Riang Anak"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "pujian"
+        "sekolah-sabat-anak",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -6960,10 +7689,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pujian Riang Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7013,14 +7745,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pujian Riang Anak"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "pujian"
+        "sekolah-sabat-anak",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7078,10 +7809,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pujian Riang Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7135,14 +7869,13 @@
       "timeSignature": "4/4",
       "scriptureRef": "Mazmur 103",
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pujian Riang Anak"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "sekolah-sabat-anak",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7223,14 +7956,13 @@
       "timeSignature": "9/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pujian Riang Anak"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "sekolah-sabat-anak",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7291,12 +8023,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pujian Riang Anak"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7350,10 +8083,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pujian Riang Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7407,12 +8143,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pujian Riang Anak"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7471,10 +8208,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pujian Riang Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "kebaktian-pujian"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7535,10 +8275,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kelahiran & Masa Kecil Yesus"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7620,10 +8363,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kelahiran & Masa Kecil Yesus"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7695,12 +8441,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kelahiran & Masa Kecil Yesus"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7758,12 +8505,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kelahiran & Masa Kecil Yesus"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7828,12 +8576,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kelahiran & Masa Kecil Yesus"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7889,14 +8638,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kelahiran & Masa Kecil Yesus"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga",
-        "pujian"
+        "sekolah-sabat-anak",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -7970,12 +8718,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kelahiran & Masa Kecil Yesus"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8049,10 +8798,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kelahiran & Masa Kecil Yesus"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "yesus-kelahiran"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8124,10 +8876,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8181,12 +8936,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8260,10 +9016,13 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8310,14 +9069,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8382,14 +9140,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8447,14 +9204,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "iman",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "doa",
-        "iman",
-        "pujian"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8529,12 +9285,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8599,10 +9356,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8663,10 +9423,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8717,12 +9480,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8773,12 +9537,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8832,14 +9597,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "misi",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "kasih",
-        "misi",
-        "pujian"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8898,12 +9662,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -8961,14 +9726,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9022,14 +9786,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9083,14 +9846,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "misi",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "doa",
-        "misi",
-        "pujian"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9151,14 +9913,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "misi",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "doa",
-        "misi",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9240,12 +10001,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9310,12 +10072,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9376,10 +10139,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9458,12 +10224,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9545,10 +10312,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9602,12 +10372,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9693,14 +10464,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9765,12 +10535,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9835,12 +10606,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Pemeliharaan & Perlindungan Allah"
       ],
       "categories": [
-        "iman",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9888,12 +10660,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kasih Allah & Yesus Cinta Anak"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "allah-bapa"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -9968,12 +10741,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kasih Allah & Yesus Cinta Anak"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "allah-bapa"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10020,14 +10794,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kasih Allah & Yesus Cinta Anak"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "allah-bapa"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10085,10 +10858,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kasih Allah & Yesus Cinta Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "allah-bapa"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10139,10 +10915,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kasih Allah & Yesus Cinta Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "allah-bapa"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10216,10 +10995,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kasih Allah & Yesus Cinta Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "allah-bapa"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10277,10 +11059,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kasih Allah & Yesus Cinta Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "allah-bapa"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10313,12 +11098,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kasih Allah & Yesus Cinta Anak"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "allah-bapa"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10390,10 +11176,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kasih Allah & Yesus Cinta Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "allah-bapa"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10451,12 +11240,13 @@
       "timeSignature": "6/9",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kasih Allah & Yesus Cinta Anak"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "allah-bapa"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10496,10 +11286,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kasih Allah & Yesus Cinta Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "allah-bapa"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10550,10 +11343,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kasih Allah & Yesus Cinta Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "allah-bapa"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10604,12 +11400,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kasih Allah & Yesus Cinta Anak"
       ],
       "categories": [
-        "keluarga",
-        "pujian"
+        "sekolah-sabat-anak",
+        "allah-bapa"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10683,10 +11480,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kasih Allah & Yesus Cinta Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "allah-bapa"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10772,10 +11572,13 @@
       "timeSignature": "3/8",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kasih Allah & Yesus Cinta Anak"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "allah-bapa"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10849,12 +11652,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kasih Allah & Yesus Cinta Anak"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "allah-bapa"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10887,14 +11691,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kasih Allah & Yesus Cinta Anak"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "allah-bapa"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -10969,14 +11772,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "keluarga",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Kasih Allah & Yesus Cinta Anak"
       ],
       "categories": [
-        "iman",
-        "keluarga",
-        "pujian"
+        "sekolah-sabat-anak",
+        "allah-bapa"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11090,12 +11892,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keselamatan"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "injil-panggilan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11156,14 +11959,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keselamatan"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "injil-panggilan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11221,14 +12023,13 @@
       "timeSignature": null,
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keselamatan"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "injil-panggilan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11268,10 +12069,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keselamatan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "injil-panggilan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11304,10 +12108,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keselamatan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "injil-panggilan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11347,12 +12154,13 @@
       "timeSignature": "4/2",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keselamatan"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "injil-panggilan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11406,12 +12214,13 @@
       "timeSignature": "6/8",
       "scriptureRef": "Yohanes 21:15–17",
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keselamatan"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "injil-panggilan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11474,12 +12283,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keselamatan"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "injil-panggilan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11537,12 +12347,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keselamatan"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "injil-panggilan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11582,14 +12393,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "misi",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keselamatan"
       ],
       "categories": [
-        "kasih",
-        "misi",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "injil-panggilan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11643,12 +12453,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penyerahan & Mengikut Yesus"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11720,12 +12531,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penyerahan & Mengikut Yesus"
       ],
       "categories": [
-        "iman",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11807,12 +12619,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penyerahan & Mengikut Yesus"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11859,10 +12672,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penyerahan & Mengikut Yesus"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11920,12 +12736,13 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penyerahan & Mengikut Yesus"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -11958,10 +12775,13 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penyerahan & Mengikut Yesus"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12008,12 +12828,13 @@
       "timeSignature": "4/2",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penyerahan & Mengikut Yesus"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12064,10 +12885,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penyerahan & Mengikut Yesus"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12118,10 +12942,13 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penyerahan & Mengikut Yesus"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12185,12 +13012,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penyerahan & Mengikut Yesus"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12241,10 +13069,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penyerahan & Mengikut Yesus"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12302,14 +13133,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Penyerahan & Mengikut Yesus"
       ],
       "categories": [
-        "iman",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "doa-penyerahan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12367,12 +13197,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alam Ciptaan & Petualangan"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12440,12 +13271,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alam Ciptaan & Petualangan"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12513,12 +13345,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alam Ciptaan & Petualangan"
       ],
       "categories": [
-        "iman",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12551,12 +13384,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alam Ciptaan & Petualangan"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12610,10 +13444,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alam Ciptaan & Petualangan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12685,10 +13522,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alam Ciptaan & Petualangan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12735,14 +13575,13 @@
       "timeSignature": "9/8",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "iman",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alam Ciptaan & Petualangan"
       ],
       "categories": [
-        "sabat",
-        "iman",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12789,10 +13628,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alam Ciptaan & Petualangan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12848,12 +13690,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alam Ciptaan & Petualangan"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12918,12 +13761,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alam Ciptaan & Petualangan"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -12988,10 +13832,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alam Ciptaan & Petualangan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13056,10 +13903,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alam Ciptaan & Petualangan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13131,14 +13981,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alam Ciptaan & Petualangan"
       ],
       "categories": [
-        "sabat",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13178,12 +14027,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keluarga & Persaudaraan"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "rumah-tangga"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13244,14 +14094,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keluarga & Persaudaraan"
       ],
       "categories": [
-        "doa",
-        "kasih",
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "rumah-tangga"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13323,12 +14172,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keluarga & Persaudaraan"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "rumah-tangga"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13386,10 +14236,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keluarga & Persaudaraan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "rumah-tangga"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13457,10 +14310,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keluarga & Persaudaraan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "rumah-tangga"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13519,10 +14375,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keluarga & Persaudaraan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "rumah-tangga"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13583,10 +14442,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keluarga & Persaudaraan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "rumah-tangga"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13658,12 +14520,13 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keluarga & Persaudaraan"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "rumah-tangga"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13717,10 +14580,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keluarga & Persaudaraan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "rumah-tangga"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13774,10 +14640,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keluarga & Persaudaraan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "rumah-tangga"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13824,10 +14693,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keluarga & Persaudaraan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "rumah-tangga"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13874,10 +14746,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keluarga & Persaudaraan"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "rumah-tangga"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -13956,14 +14831,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "misi",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keluarga & Persaudaraan"
       ],
       "categories": [
-        "doa",
-        "misi",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "rumah-tangga"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14038,12 +14912,13 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "misi",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Keluarga & Persaudaraan"
       ],
       "categories": [
-        "misi",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "rumah-tangga"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14104,12 +14979,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Cerita Tokoh Alkitab"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14184,12 +15060,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Cerita Tokoh Alkitab"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14250,10 +15127,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Cerita Tokoh Alkitab"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14300,14 +15180,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "iman",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Cerita Tokoh Alkitab"
       ],
       "categories": [
-        "doa",
-        "iman",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14371,12 +15250,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Cerita Tokoh Alkitab"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14423,10 +15303,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Cerita Tokoh Alkitab"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14466,10 +15349,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Cerita Tokoh Alkitab"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14555,12 +15441,13 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Cerita Tokoh Alkitab"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14642,14 +15529,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Cerita Tokoh Alkitab"
       ],
       "categories": [
-        "doa",
-        "keluarga",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14710,10 +15596,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Cerita Tokoh Alkitab"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14764,10 +15653,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Cerita Tokoh Alkitab"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14825,12 +15717,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Cerita Tokoh Alkitab"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14898,12 +15791,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Cerita Tokoh Alkitab"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -14989,14 +15883,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "iman",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Cerita Tokoh Alkitab"
       ],
       "categories": [
-        "doa",
-        "iman",
-        "pujian"
+        "sekolah-sabat-anak",
+        "alkitab-firman"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15078,14 +15971,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "misi",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "kedatangan",
-        "misi",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15143,12 +16035,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "iman",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15206,12 +16099,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "keluarga",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "keluarga",
-        "pujian"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15301,12 +16195,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "misi",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "misi",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15381,10 +16276,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15445,10 +16343,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15514,10 +16415,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15582,10 +16486,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15667,10 +16574,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15728,14 +16638,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "misi",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "kasih",
-        "misi",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15782,12 +16691,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15838,10 +16748,13 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -15928,14 +16841,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "doa",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16009,14 +16921,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "misi",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "doa",
-        "misi",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16090,12 +17001,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16146,12 +17058,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "misi",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "misi",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16209,12 +17122,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16268,14 +17182,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "kedatangan",
-        "misi"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "sabat",
-        "kedatangan",
-        "misi"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16329,14 +17242,13 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "misi",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "kedatangan",
-        "misi",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16408,12 +17320,13 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Bersaksi & Misi Kecil"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "pelayanan-misi"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16481,14 +17394,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "misi",
-        "keluarga",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "misi",
-        "keluarga",
-        "pujian"
+        "sekolah-sabat-anak",
+        "surga-kekekalan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16546,12 +17459,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "surga-kekekalan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16609,12 +17524,14 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "surga-kekekalan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16696,10 +17613,14 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "surga-kekekalan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16765,10 +17686,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "surga-kekekalan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16833,14 +17758,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "surga-kekekalan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16894,14 +17819,14 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "kedatangan",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "iman",
-        "kedatangan",
-        "pujian"
+        "sekolah-sabat-anak",
+        "surga-kekekalan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -16962,12 +17887,15 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Alam Ciptaan & Petualangan",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "penciptaan-alam",
+        "surga-kekekalan"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17042,14 +17970,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "kedatangan",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "surga-kekekalan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17114,12 +18042,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "surga-kekekalan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17180,14 +18110,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "surga-kekekalan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17273,14 +18203,14 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "surga-kekekalan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17336,14 +18266,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "iman",
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "surga-kekekalan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17405,12 +18335,14 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "surga-kekekalan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17478,14 +18410,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "misi",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "kedatangan",
-        "misi",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "surga-kekekalan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17539,14 +18471,14 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "pujian"
+        "sekolah-sabat-anak",
+        "surga-kekekalan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17600,10 +18532,14 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "surga-kekekalan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17657,12 +18593,14 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "surga-kekekalan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17727,14 +18665,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "misi",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Surga & Kedatangan Yesus"
       ],
       "categories": [
-        "kedatangan",
-        "misi",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "surga-kekekalan",
+        "kedatangan-kedua"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17809,12 +18747,14 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Komitmen, Kesehatan & Adventurer"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "baptisan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17879,14 +18819,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Komitmen, Kesehatan & Adventurer"
       ],
       "categories": [
-        "sabat",
-        "keluarga",
-        "pujian"
+        "sekolah-sabat-anak",
+        "baptisan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -17933,12 +18873,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "misi",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Komitmen, Kesehatan & Adventurer"
       ],
       "categories": [
-        "misi",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "baptisan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18010,12 +18952,14 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Komitmen, Kesehatan & Adventurer"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "baptisan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18071,12 +19015,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Komitmen, Kesehatan & Adventurer"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "baptisan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18116,10 +19062,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Komitmen, Kesehatan & Adventurer"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "baptisan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18181,12 +19131,14 @@
       "timeSignature": "9/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Komitmen, Kesehatan & Adventurer"
       ],
       "categories": [
-        "iman",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "baptisan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18240,14 +19192,14 @@
       "timeSignature": "6/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "iman",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Komitmen, Kesehatan & Adventurer"
       ],
       "categories": [
-        "doa",
-        "iman",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "baptisan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18312,12 +19264,14 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Komitmen, Kesehatan & Adventurer"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "baptisan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18391,10 +19345,14 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Komitmen, Kesehatan & Adventurer"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "baptisan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18466,12 +19424,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Komitmen, Kesehatan & Adventurer"
       ],
       "categories": [
-        "sabat",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "baptisan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18561,14 +19521,14 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Komitmen, Kesehatan & Adventurer"
       ],
       "categories": [
-        "sabat",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "baptisan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18682,10 +19642,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Komitmen, Kesehatan & Adventurer"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "baptisan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18736,14 +19700,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "sabat",
-        "iman",
-        "kedatangan"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "sabat",
-        "iman",
-        "kedatangan"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18811,12 +19775,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18890,12 +19856,14 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "iman",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -18969,14 +19937,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "iman",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "kasih",
-        "iman",
-        "pujian"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19034,14 +20002,14 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kedatangan",
-        "keluarga",
-        "pujian"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "kedatangan",
-        "keluarga",
-        "pujian"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19162,14 +20130,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19223,14 +20191,14 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "doa",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19270,10 +20238,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19306,10 +20278,14 @@
       "timeSignature": "2/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19360,10 +20336,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19410,10 +20390,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19446,10 +20430,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19515,12 +20503,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "kasih",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19574,14 +20564,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "iman",
-        "kedatangan",
-        "misi"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "iman",
-        "kedatangan",
-        "misi"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19671,10 +20661,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19732,12 +20726,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19777,14 +20773,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "kasih",
-        "pujian",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19824,14 +20820,14 @@
       "timeSignature": "6/8",
       "scriptureRef": null,
       "themes": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "kasih",
-        "kedatangan",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19885,12 +20881,14 @@
       "timeSignature": "4/4",
       "scriptureRef": null,
       "themes": [
-        "doa",
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "doa",
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
@@ -19962,10 +20960,14 @@
       "timeSignature": "3/4",
       "scriptureRef": null,
       "themes": [
-        "keluarga"
+        "Pelangi Kasih",
+        "Sekolah Sabat Anak",
+        "Sukacita & Lagu Gembira"
       ],
       "categories": [
-        "keluarga"
+        "sekolah-sabat-anak",
+        "iman-penghiburan",
+        "pemuda-koor"
       ],
       "copyright": null,
       "licenseStatus": "LICENSED",
