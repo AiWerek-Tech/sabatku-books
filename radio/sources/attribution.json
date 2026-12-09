@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-09T09:35:00Z",
+  "notice": {
+    "id": "Seluruh hak atas program, identitas, logo, dan konten siaran radio dimiliki oleh masing-masing pemegang hak dan lembaga penyiaran Advent resmi. SabatKu hanya menyediakan pemutaran langsung dari server resmi penyedia tanpa menyimpan ulang atau memodifikasi aliran audio.",
+    "en": "All rights to radio programs, identities, logos, and broadcast content belong to their respective official Adventist broadcasters and rights holders. SabatKu provides direct native playback from official provider servers without restreaming or modifying audio."
+  },
+  "providers": [
+    {
+      "id": "eden-way-radio",
+      "organization": "Eden Way Radio Indonesia (WASDAC / Eden Way Indonesia)",
+      "website": "https://wasdac.org/edenwayradio",
+      "secondaryWebsite": "https://edenway.id/",
+      "scheduleSource": "https://bit.ly/Jadwal-EWR",
+      "stationIds": ["eden-way-radio"],
+      "rightsStatement": "Hak cipta program, logo, dan konten siaran dimiliki oleh Eden Way Radio Indonesia."
+    },
+    {
+      "id": "ejc-voice-of-seven",
+      "organization": "EJC Voice Of Seven (GMAHK Daerah Jawa Timur / AWR Live Partner)",
+      "website": "https://awr.live/",
+      "secondaryWebsite": "https://a7.siar.us/public/ejcvoice",
+      "stationIds": ["ejc-voice-of-seven"],
+      "rightsStatement": "Hak cipta program, identitas, dan konten siaran dimiliki oleh EJC Voice Of Seven."
+    },
+    {
+      "id": "radio-angkat-nafiri",
+      "organization": "Radio Angkat Nafiri (RAN 90.6 FM Manado · GMAHK UKIKT)",
+      "website": "https://ran906fm.radiostream321.com/",
+      "secondaryWebsite": "https://awr.live/",
+      "stationIds": ["radio-angkat-nafiri"],
+      "rightsStatement": "Hak cipta program, logo, dan konten siaran dimiliki oleh Radio Angkat Nafiri 90.6 FM Manado (GMAHK Uni Konferens Indonesia Kawasan Timur)."
+    },
+    {
+      "id": "awr",
+      "organization": "Adventist World Radio (AWR)",
+      "website": "https://awr.org/",
+      "secondaryWebsite": "https://awr.or.id/",
+      "stationIds": [
+        "awr-indonesia",
+        "awr-javanese",
+        "awr-sundanese",
+        "awr-bataknese",
+        "awr-balinese",
+        "awr-dawan",
+        "awr-toraja",
+        "awr-serawai",
+        "awr-iban",
+        "awr-hakka",
+        "awr-melayu",
+        "awr-timor-leste",
+        "awr-manila",
+        "awr-south-philippines",
+        "awr-sidmedia",
+        "awr-romania",
+        "awr-moldova",
+        "awr-russia",
+        "awr-afrikaans"
+      ],
+      "rightsStatement": "All broadcast content and identities are owned by Adventist World Radio and its regional ministry partners."
+    },
+    {
+      "id": "hope-fm-uk",
+      "organization": "Hope FM UK",
+      "website": "https://www.hopefm.com/",
+      "secondaryWebsite": "https://radio3.hopefm.org.uk/public/hopefmuk",
+      "stationIds": ["hope-fm-uk"],
+      "rightsStatement": "All broadcast content, logos, and identities are owned by Hope FM UK."
+    },
+    {
+      "id": "3abn",
+      "organization": "Three Angels Broadcasting Network (3ABN) & 3ABN Australia",
+      "website": "https://3abn.org/",
+      "secondaryWebsite": "https://www.3abnaustralia.org.au/",
+      "stationIds": ["3abn-radio", "3abn-music", "3abn-latino", "3abn-australia"],
+      "rightsStatement": "All broadcast content and identities are owned by Three Angels Broadcasting Network and 3ABN Australia."
+    },
+    {
+      "id": "lifetalk",
+      "organization": "LifeTalk Radio",
+      "website": "https://lifetalk.net/",
+      "stationIds": ["lifetalk-radio"],
+      "rightsStatement": "All broadcast content and identities are owned by LifeTalk Radio (North American Division of Seventh-day Adventists)."
+    },
+    {
+      "id": "faith-fm",
+      "organization": "Faith FM Australia (Adventist Media)",
+      "website": "https://faithfm.com.au/",
+      "stationIds": ["faith-fm-australia"],
+      "rightsStatement": "All broadcast content and identities are owned by Adventist Media / Faith FM Australia."
+    },
+    {
+      "id": "nuevo-tiempo",
+      "organization": "Red Nuevo Tiempo / Rede Novo Tempo de Comunicação",
+      "website": "https://www.nuevotiempo.org/",
+      "secondaryWebsite": "https://www.novotempo.com/",
+      "stationIds": ["radio-nuevo-tiempo", "radio-novo-tempo"],
+      "rightsStatement": "All broadcast content and identities are owned by Rede Novo Tempo / Red Nuevo Tiempo (South American Division IASD)."
+    }
+  ]
+}

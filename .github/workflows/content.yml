@@ -12,6 +12,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      radio_version: ${{ steps.radio.outputs.version }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -20,7 +22,14 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run validate
+      - run: npm run validate:radio
       - run: npm run build:content
+      - name: Build radio catalog
+        id: radio
+        run: |
+          npm run build:radio
+          version=$(jq -er '.contentVersion' public/radio/manifest.json)
+          echo "version=$version" >> "$GITHUB_OUTPUT"
       - run: npm test
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -38,3 +47,13 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
+      - name: Verify published radio manifest
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+          RADIO_VERSION: ${{ needs.build.outputs.radio_version }}
+        run: |
+          set -o pipefail
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' \
+            --max-time 15 --retry 3 --retry-all-errors \
+            "${PAGE_URL%/}/radio/manifest.json?version=$RADIO_VERSION" |
+            jq -e --arg version "$RADIO_VERSION" '.schemaVersion == 1 and .contentVersion == $version'
