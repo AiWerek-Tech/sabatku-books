@@ -23,7 +23,11 @@ jobs:
       - run: npm ci
       - run: npm run validate
       - run: npm run validate:radio
+      - run: npm run validate:hymnal
       - run: npm run build:content
+      - name: Build hymnals for an authorized catalog release
+        if: vars.PUBLISH_HYMNAL == 'true'
+        run: npm run build:hymnal
       - name: Build radio catalog
         id: radio
         run: |
