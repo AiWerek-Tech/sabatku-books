@@ -67,3 +67,21 @@ test('build-hymnal production mode rejects BLOCKED_PENDING_LICENSE editions', ()
     fs.rmSync(tmpOut, { recursive: true, force: true });
   }
 });
+
+test('a licensed song does not authorize media that is marked blocked', () => {
+  const tmpSrc = fs.mkdtempSync(path.join(os.tmpdir(), 'sabatku-hymnal-media-'));
+  try {
+    const doc = JSON.parse(fs.readFileSync('hymnal/sources/lseb.json', 'utf8'));
+    const song = doc.songs.find((song) => song.media.length > 0);
+    doc.songs = [song];
+    doc.curatedCollections = [];
+    song.media[0].licenseStatus = 'BLOCKED_PENDING_LICENSE';
+    fs.writeFileSync(path.join(tmpSrc, 'blocked-media.json'), JSON.stringify(doc));
+    assert.throws(
+      () => buildHymnalPackages({ sourcesDir: tmpSrc, mode: 'production', checkOnly: true }),
+      /LICENSE GATE BLOCKED: media/,
+    );
+  } finally {
+    fs.rmSync(tmpSrc, { recursive: true, force: true });
+  }
+});

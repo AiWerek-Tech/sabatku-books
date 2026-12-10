@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "adventist",
+      "name": { "id": "Radio Umum Advent", "en": "General Adventist" },
+      "description": { "id": "Siaran pelayanan Gereja Masehi Advent Hari Ketujuh 24 jam", "en": "24/7 Seventh-day Adventist ministry broadcasts" },
+      "sortOrder": 1
+    },
+    {
+      "id": "devotional",
+      "name": { "id": "Renungan & Doa", "en": "Devotional & Prayer" },
+      "description": { "id": "Renungan pagi, doa, dan penguatan rohani harian", "en": "Daily morning devotions, prayer, and spiritual encouragement" },
+      "sortOrder": 2
+    },
+    {
+      "id": "sabbath-school",
+      "name": { "id": "Sekolah Sabat & Alkitab", "en": "Sabbath School & Bible" },
+      "description": { "id": "Pembahasan Sekolah Sabat, pelajaran Alkitab, dan Alkitab audio", "en": "Sabbath School studies, Bible teaching, and audio Scripture" },
+      "sortOrder": 3
+    },
+    {
+      "id": "sermon",
+      "name": { "id": "Khotbah & Penginjilan", "en": "Sermons & Evangelism" },
+      "description": { "id": "Khotbah kebangunan rohani, nubuatan, dan pekabaran pengharapan", "en": "Revival sermons, prophecy studies, and messages of hope" },
+      "sortOrder": 4
+    },
+    {
+      "id": "music",
+      "name": { "id": "Musik Rohani", "en": "Sacred Music" },
+      "description": { "id": "Lagu pujian, himne, dan musik instrumental Advent", "en": "Christian hymns, vocal praise, and instrumental music" },
+      "sortOrder": 5
+    },
+    {
+      "id": "family",
+      "name": { "id": "Keluarga & Pendidikan", "en": "Family & Education" },
+      "description": { "id": "Pembinaan rumah tangga, cerita anak, dan pendidikan sejati", "en": "Christian family life, children's stories, and true education" },
+      "sortOrder": 6
+    },
+    {
+      "id": "health",
+      "name": { "id": "Kesehatan", "en": "Health & Lifestyle" },
+      "description": { "id": "Program kesehatan holistik dan pola hidup sehat Advent", "en": "Holistic Adventist health and lifestyle programming" },
+      "sortOrder": 7
+    }
+  ]
+}

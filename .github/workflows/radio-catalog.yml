@@ -1,0 +1,69 @@
+name: Radio Catalog Validation & Health Check
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'radio/**'
+      - 'scripts/build-radio.mjs'
+      - 'tests/radio-pipeline.test.mjs'
+  pull_request:
+    paths:
+      - 'radio/**'
+      - 'scripts/build-radio.mjs'
+  schedule:
+    # Weekly non-aggressive check (Sundays 02:00 UTC)
+    - cron: '0 2 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-radio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run validate:radio
+      - run: node --test tests/radio-pipeline.test.mjs
+      - name: Lightweight bounded stream health report (non-destructive)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          node -e "
+          const fs = require('node:fs');
+          const https = require('node:https');
+          const doc = JSON.parse(fs.readFileSync('radio/stations.json','utf8'));
+          async function check(url) {
+            return new Promise((res) => {
+              const req = https.request(url, { method: 'GET', timeout: 8000, headers: { 'Icy-MetaData': '1', 'User-Agent': 'SabatKuRadioHealth/1.0' } }, (r) => {
+                let bytes = 0;
+                r.on('data', (c) => { bytes += c.length; if (bytes >= 2048) { req.destroy(); res({ ok: r.statusCode === 200, status: r.statusCode, ct: r.headers['content-type'], bytes }); } });
+                r.on('end', () => res({ ok: r.statusCode === 200 && bytes > 0, status: r.statusCode, ct: r.headers['content-type'], bytes }));
+                r.on('error', () => res({ ok: bytes >= 2048, status: r.statusCode, bytes }));
+              });
+              req.on('timeout', () => { req.destroy(); res({ ok: false, err: 'timeout' }); });
+              req.on('error', (e) => res({ ok: false, err: e.message }));
+              req.end();
+            });
+          }
+          (async () => {
+            const report = [];
+            for (const st of doc.stations.filter(s => s.enabled)) {
+              for (const s of st.streams) {
+                const r = await check(s.url);
+                report.push({ station: st.id, stream: s.id, ...r });
+                console.log(r.ok ? 'OK  ' : 'WARN', st.id, s.id, r.status || r.err, r.ct || '');
+              }
+            }
+            const failed = report.filter(x => !x.ok).length;
+            console.log('Summary:', report.length - failed, '/', report.length, 'streams healthy (single transient failures are reported, never auto-deleted).');
+          })();
+          "
+      - name: AWR Live non-destructive candidate discovery report
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        run: npm run discover:radio

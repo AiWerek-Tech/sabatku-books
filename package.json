@@ -11,6 +11,9 @@
     "build:content": "node scripts/build-content.mjs",
     "build:hymnal": "node scripts/build-hymnal.mjs",
     "validate:hymnal": "node scripts/build-hymnal.mjs --check",
+    "build:radio": "node scripts/build-radio.mjs",
+    "validate:radio": "node scripts/build-radio.mjs --check",
+    "discover:radio": "node scripts/discover-awr-candidates.mjs",
     "sync:hymnal:partitur": "node scripts/sync-hymnal-partitur.mjs",
     "test": "node --test --test-concurrency=1 tests/*.test.mjs",
     "manage:books": "node scripts/manage-books.mjs"

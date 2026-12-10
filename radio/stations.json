@@ -1,0 +1,1685 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2026.12.09-6",
+  "generatedAt": "2026-12-09T23:05:34Z",
+  "stations": [
+    {
+      "id": "eden-way-radio",
+      "slug": "eden-way-radio",
+      "name": "Eden Way Radio",
+      "shortName": "EWR",
+      "description": {
+        "id": "Siaran radio rohani Advent 24 jam dari Indonesia yang menghadirkan Renungan Pagi, pembahasan Sekolah Sabat, Alkitab audio, khotbah kebangunan rohani, program keluarga, kesehatan, dan musik pujian.",
+        "en": "24-hour Indonesian Seventh-day Adventist radio featuring Morning Devotionals, Sabbath School studies, audio Bible, revival sermons, family and health programs, and Christian music."
+      },
+      "organization": "Eden Way Radio Indonesia (WASDAC / Eden Way Indonesia)",
+      "country": "ID",
+      "region": "Sulawesi Utara & Indonesia",
+      "worldRegion": "indonesia",
+      "languages": ["id", "en"],
+      "categories": ["adventist", "devotional", "sabbath-school", "sermon", "music", "family", "health"],
+      "logo": "logos/eden-way-radio.png",
+      "website": "https://wasdac.org/edenwayradio",
+      "featuredRank": 1,
+      "streams": [
+        {
+          "id": "ewr-primary-https-mp3",
+          "label": "Standar (128 kbps MP3)",
+          "qualityTier": "standard",
+          "url": "https://edenwayradio.my.id:8443/stream",
+          "protocol": "https-icecast",
+          "codec": "mp3",
+          "mimeType": "audio/mpeg",
+          "bitrateKbps": 128,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": {
+        "available": true,
+        "source": "https://bit.ly/Jadwal-EWR",
+        "path": "schedules/eden-way-radio.json",
+        "timezone": "Asia/Makassar"
+      },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null
+      },
+      "copyright": {
+        "holder": "Eden Way Radio Indonesia",
+        "notice": "Seluruh hak atas program, identitas, dan konten siaran dimiliki oleh Eden Way Radio Indonesia.",
+        "attribution": "Sumber siaran: Eden Way Radio Indonesia · wasdac.org/edenwayradio · edenway.id"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T00:36:16Z",
+        "sources": [
+          "https://wasdac.org/edenwayradio",
+          "https://edenway.id/",
+          "https://bit.ly/Jadwal-EWR"
+        ]
+      },
+      "enabled": true
+    },
+    {
+      "id": "ejc-voice-of-seven",
+      "slug": "ejc-voice-of-seven",
+      "name": "EJC Voice Of Seven",
+      "shortName": "EJC Voice",
+      "description": {
+        "id": "Siaran radio rohani GMAHK Indonesia (East Java Conference) 24 jam menghadirkan pelajaran Alkitab, khotbah, pekabaran nubuatan, pembinaan keluarga, kesehatan, ibadah online, dan lagu pujian Sion.",
+        "en": "24-hour Indonesian Seventh-day Adventist broadcast (East Java Conference) featuring Bible study, sermons, prophecy, family and health counsel, online worship, and praise music."
+      },
+      "organization": "EJC Voice Of Seven (GMAHK Daerah Jawa Timur)",
+      "country": "ID",
+      "region": "Jawa Timur, Indonesia",
+      "worldRegion": "indonesia",
+      "languages": ["id"],
+      "categories": ["adventist", "devotional", "sermon", "music", "family", "health"],
+      "logo": null,
+      "website": "https://a7.siar.us/public/ejcvoice",
+      "featuredRank": 2,
+      "streams": [
+        {
+          "id": "ejc-mp3-128",
+          "label": "Standar (128 kbps MP3)",
+          "qualityTier": "standard",
+          "url": "https://a7.siar.us/listen/ejcvoice/stream",
+          "protocol": "https-icecast",
+          "codec": "mp3",
+          "mimeType": "audio/mpeg",
+          "bitrateKbps": 128,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": {
+        "available": false,
+        "source": null,
+        "path": null,
+        "timezone": "Asia/Jakarta"
+      },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://a7.siar.us/api/nowplaying/ejcvoice",
+        "nowPlayingApiType": "azuracast"
+      },
+      "copyright": {
+        "holder": "EJC Voice Of Seven",
+        "notice": "Seluruh hak atas program, identitas, dan konten siaran dimiliki oleh EJC Voice Of Seven.",
+        "attribution": "Sumber siaran: EJC Voice Of Seven · a7.siar.us/public/ejcvoice · awr.live"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T08:40:29Z",
+        "sources": [
+          "https://stations.awr.live/stations.json",
+          "https://a7.siar.us/api/nowplaying/ejcvoice"
+        ]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-indonesia",
+      "slug": "awr-indonesia",
+      "name": "AWR Indonesia (Suara Pengharapan)",
+      "shortName": "AWR ID",
+      "description": {
+        "id": "Siaran resmi Adventist World Radio (AWR) Indonesia dilengkapi program audio Renungan Harian Bahasa Indonesia (indja_dvo-2), kesehatan, pembinaan keluarga, dan musik rohani.",
+        "en": "Official Adventist World Radio (AWR) Indonesia channel with integrated Indonesian Daily Devotional audio program (indja_dvo-2), health, family ministry, and inspirational music."
+      },
+      "organization": "Adventist World Radio Indonesia",
+      "country": "ID",
+      "region": "Nasional Indonesia",
+      "worldRegion": "indonesia",
+      "languages": ["id"],
+      "categories": ["adventist", "devotional", "sermon", "family", "health"],
+      "logo": "logos/awr-official.png",
+      "website": "https://awr.or.id/",
+      "featuredRank": 3,
+      "streams": [
+        {
+          "id": "awr-id-aac64",
+          "label": "AWR Live (64 kbps AAC · Multi-bahasa)",
+          "qualityTier": "low",
+          "url": "https://stream2.awr.live/listen/adventist_radio_bahasa/radio.mp3",
+          "protocol": "https-icecast",
+          "codec": "aac",
+          "mimeType": "audio/aac",
+          "bitrateKbps": 64,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": {
+        "available": false,
+        "source": null,
+        "path": null,
+        "timezone": "Asia/Jakarta"
+      },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://stream2.awr.live/api/nowplaying/adventist_radio_bahasa",
+        "nowPlayingApiType": "azuracast"
+      },
+      "onDemandPrograms": [
+        {
+          "id": "awr-indja-dvo",
+          "title": {
+            "id": "Renungan Harian AWR Indonesia",
+            "en": "AWR Indonesian Daily Devotional"
+          },
+          "description": {
+            "id": "Renungan Harian berbasis Alkitab, sumber utama dari Pena Inspirasi tulisan Ellen G. White atau penulis Advent lainnya, yang diterbitkan oleh Indonesia Publishing House atau penerbit Advent lainnya. Audio diproduksi oleh AWR Indonesia / Radio Advent Suara Harapan.",
+            "en": "Bible-based daily devotional drawing from Spirit of Prophecy writings by Ellen G. White and Adventist authors, produced by AWR Indonesia / Radio Advent Suara Harapan."
+          },
+          "feedUrl": "https://podcasts.awr.org/xml/INDJAaDVO.xml",
+          "webUrl": "https://awr.org/program/indja_dvo-2/",
+          "logo": "logos/awr-indja-dvo.jpg",
+          "artworkUrl": "https://awr.org/wp-content/uploads/2014/07/INDJAaDVO_Podcast_Graphic_600.jpg",
+          "language": "id",
+          "attribution": "℗ & © Adventist World Radio · awr.org/program/indja_dvo-2"
+        }
+      ],
+      "copyright": {
+        "holder": "Adventist World Radio",
+        "notice": "Seluruh hak atas program, identitas, dan konten siaran dimiliki oleh Adventist World Radio.",
+        "attribution": "Sumber siaran: Adventist World Radio Indonesia · awr.or.id · awr.org/program/indja_dvo-2"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T23:05:34Z",
+        "sources": [
+          "https://awr.or.id/",
+          "https://stream2.awr.live/api/stations",
+          "https://awr.org/program/indja_dvo-2/",
+          "https://podcasts.awr.org/xml/INDJAaDVO.xml"
+        ]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-javanese",
+      "slug": "awr-javanese",
+      "name": "AWR Bahasa Jawa",
+      "shortName": "AWR Jawa",
+      "description": {
+        "id": "Siaran pelayanan Adventist World Radio dalam Bahasa Jawa untuk jemaat dan pendengar di Pulau Jawa serta diaspora Jawa.",
+        "en": "Adventist World Radio ministry broadcast in Javanese serving listeners across Java and the Javanese diaspora."
+      },
+      "organization": "Adventist World Radio Indonesia",
+      "country": "ID",
+      "region": "Jawa, Indonesia",
+      "worldRegion": "indonesia",
+      "languages": ["jv", "id"],
+      "categories": ["adventist", "devotional", "sermon"],
+      "logo": "logos/awr-official.png",
+      "website": "https://awr.or.id/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "awr-jv-aac64",
+          "label": "Hemat Data (64 kbps AAC)",
+          "qualityTier": "low",
+          "url": "https://stream3.awr.live/listen/adventist_radio_javanese/radio.mp3",
+          "protocol": "https-icecast",
+          "codec": "aac",
+          "mimeType": "audio/aac",
+          "bitrateKbps": 64,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": {
+        "available": false,
+        "source": null,
+        "path": null,
+        "timezone": "Asia/Jakarta"
+      },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://stream3.awr.live/api/nowplaying/adventist_radio_javanese",
+        "nowPlayingApiType": "azuracast"
+      },
+      "copyright": {
+        "holder": "Adventist World Radio",
+        "notice": "Seluruh hak atas program, identitas, dan konten siaran dimiliki oleh Adventist World Radio.",
+        "attribution": "Sumber siaran: Adventist World Radio · awr.org"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T00:38:03Z",
+        "sources": ["https://stream3.awr.live/api/stations"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-sundanese",
+      "slug": "awr-sundanese",
+      "name": "AWR Bahasa Sunda",
+      "shortName": "AWR Sunda",
+      "description": {
+        "id": "Siaran radio rohani Adventist World Radio dalam Bahasa Sunda dengan pekabaran pengharapan, kesehatan, dan pembinaan keluarga.",
+        "en": "Adventist World Radio broadcast in Sundanese sharing messages of hope, health, and Christian family guidance."
+      },
+      "organization": "Adventist World Radio Indonesia",
+      "country": "ID",
+      "region": "Jawa Barat, Indonesia",
+      "worldRegion": "indonesia",
+      "languages": ["su", "id"],
+      "categories": ["adventist", "devotional", "sermon"],
+      "logo": "logos/awr-official.png",
+      "website": "https://awr.or.id/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "awr-su-aac64",
+          "label": "Hemat Data (64 kbps AAC)",
+          "qualityTier": "low",
+          "url": "https://stream2.awr.live/listen/adventist_radio_sundanese/radio.mp3",
+          "protocol": "https-icecast",
+          "codec": "aac",
+          "mimeType": "audio/aac",
+          "bitrateKbps": 64,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": null, "path": null, "timezone": "Asia/Jakarta" },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://stream2.awr.live/api/nowplaying/adventist_radio_sundanese",
+        "nowPlayingApiType": "azuracast"
+      },
+      "copyright": {
+        "holder": "Adventist World Radio",
+        "notice": "Seluruh hak atas program, identitas, dan konten siaran dimiliki oleh Adventist World Radio.",
+        "attribution": "Sumber siaran: Adventist World Radio · awr.org"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T00:38:03Z",
+        "sources": ["https://stream2.awr.live/api/stations"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-bataknese",
+      "slug": "awr-bataknese",
+      "name": "AWR Bahasa Batak",
+      "shortName": "AWR Batak",
+      "description": {
+        "id": "Siaran Adventist World Radio berbahasa Batak untuk jemaat dan pendengar di Sumatera Utara serta seluruh Nusantara.",
+        "en": "Adventist World Radio broadcast in Batak serving North Sumatra and Batak-speaking communities worldwide."
+      },
+      "organization": "Adventist World Radio Indonesia",
+      "country": "ID",
+      "region": "Sumatera Utara, Indonesia",
+      "worldRegion": "indonesia",
+      "languages": ["btk", "id"],
+      "categories": ["adventist", "devotional", "sermon"],
+      "logo": "logos/awr-official.png",
+      "website": "https://awr.or.id/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "awr-btk-aac64",
+          "label": "Hemat Data (64 kbps AAC)",
+          "qualityTier": "low",
+          "url": "https://stream3.awr.live/listen/adventist_radio_bataknese/radio.mp3",
+          "protocol": "https-icecast",
+          "codec": "aac",
+          "mimeType": "audio/aac",
+          "bitrateKbps": 64,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": null, "path": null, "timezone": "Asia/Jakarta" },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://stream3.awr.live/api/nowplaying/adventist_radio_bataknese",
+        "nowPlayingApiType": "azuracast"
+      },
+      "copyright": {
+        "holder": "Adventist World Radio",
+        "notice": "Seluruh hak atas program, identitas, dan konten siaran dimiliki oleh Adventist World Radio.",
+        "attribution": "Sumber siaran: Adventist World Radio · awr.org"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T00:38:03Z",
+        "sources": ["https://stream3.awr.live/api/stations"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-balinese",
+      "slug": "awr-balinese",
+      "name": "AWR Bahasa Bali",
+      "shortName": "AWR Bali",
+      "description": {
+        "id": "Siaran pelayanan Adventist World Radio dalam Bahasa Bali dengan program rohani, kesehatan, dan kasih Kristus.",
+        "en": "Adventist World Radio ministry broadcast in Balinese sharing spiritual reflections, health, and Christian hope."
+      },
+      "organization": "Adventist World Radio Indonesia",
+      "country": "ID",
+      "region": "Bali, Indonesia",
+      "worldRegion": "indonesia",
+      "languages": ["ban", "id"],
+      "categories": ["adventist", "devotional", "sermon"],
+      "logo": "logos/awr-official.png",
+      "website": "https://awr.or.id/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "awr-ban-aac64",
+          "label": "Hemat Data (64 kbps AAC)",
+          "qualityTier": "low",
+          "url": "https://stream2.awr.live/listen/adventist_radio_balinese/radio.mp3",
+          "protocol": "https-icecast",
+          "codec": "aac",
+          "mimeType": "audio/aac",
+          "bitrateKbps": 64,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": null, "path": null, "timezone": "Asia/Makassar" },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://stream2.awr.live/api/nowplaying/adventist_radio_balinese",
+        "nowPlayingApiType": "azuracast"
+      },
+      "copyright": {
+        "holder": "Adventist World Radio",
+        "notice": "Seluruh hak atas program, identitas, dan konten siaran dimiliki oleh Adventist World Radio.",
+        "attribution": "Sumber siaran: Adventist World Radio · awr.org"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T00:38:03Z",
+        "sources": ["https://stream2.awr.live/api/stations"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-dawan",
+      "slug": "awr-dawan",
+      "name": "AWR Bahasa Dawan (Timor NTT)",
+      "shortName": "AWR Dawan",
+      "description": {
+        "id": "Siaran Adventist World Radio dalam Bahasa Dawan (Uab Meto) melayani pendengar di Pulau Timor dan Nusa Tenggara Timur.",
+        "en": "Adventist World Radio broadcast in Dawan (Uab Meto) serving Timor and East Nusa Tenggara, Indonesia."
+      },
+      "organization": "Adventist World Radio Indonesia",
+      "country": "ID",
+      "region": "Nusa Tenggara Timur, Indonesia",
+      "worldRegion": "indonesia",
+      "languages": ["aoz", "id"],
+      "categories": ["adventist", "devotional", "sermon"],
+      "logo": "logos/awr-official.png",
+      "website": "https://awr.or.id/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "awr-aoz-aac64",
+          "label": "Hemat Data (64 kbps AAC)",
+          "qualityTier": "low",
+          "url": "https://stream2.awr.live/listen/adventist_radio_dawan/radio.mp3",
+          "protocol": "https-icecast",
+          "codec": "aac",
+          "mimeType": "audio/aac",
+          "bitrateKbps": 64,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": null, "path": null, "timezone": "Asia/Makassar" },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://stream2.awr.live/api/nowplaying/adventist_radio_dawan",
+        "nowPlayingApiType": "azuracast"
+      },
+      "copyright": {
+        "holder": "Adventist World Radio",
+        "notice": "Seluruh hak atas program, identitas, dan konten siaran dimiliki oleh Adventist World Radio.",
+        "attribution": "Sumber siaran: Adventist World Radio · awr.org"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T00:38:03Z",
+        "sources": ["https://stream2.awr.live/api/stations"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-toraja",
+      "slug": "awr-toraja",
+      "name": "AWR Bahasa Toraja",
+      "shortName": "AWR Toraja",
+      "description": {
+        "id": "Siaran resmi Adventist World Radio dalam Bahasa Toraja untuk jemaat dan pendengar di Tana Toraja, Sulawesi Selatan, serta diaspora Toraja.",
+        "en": "Official Adventist World Radio broadcast in Toraja serving Tana Toraja, South Sulawesi, and the Toraja diaspora."
+      },
+      "organization": "Adventist World Radio Indonesia",
+      "country": "ID",
+      "region": "Sulawesi Selatan, Indonesia",
+      "worldRegion": "indonesia",
+      "languages": ["sda", "id"],
+      "categories": ["adventist", "devotional", "sermon"],
+      "logo": "logos/awr-official.png",
+      "website": "https://awr.or.id/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "awr-sda-aac64",
+          "label": "Hemat Data (64 kbps AAC)",
+          "qualityTier": "low",
+          "url": "https://stream.awr.live/listen/adventist_radio_toraja_/radio.mp3",
+          "protocol": "https-icecast",
+          "codec": "aac",
+          "mimeType": "audio/aac",
+          "bitrateKbps": 64,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": null, "path": null, "timezone": "Asia/Makassar" },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://stream.awr.live/api/nowplaying/adventist_radio_toraja_",
+        "nowPlayingApiType": "azuracast"
+      },
+      "copyright": {
+        "holder": "Adventist World Radio",
+        "notice": "Seluruh hak atas program, identitas, dan konten siaran dimiliki oleh Adventist World Radio.",
+        "attribution": "Sumber siaran: Adventist World Radio · awr.org"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T09:24:00Z",
+        "sources": ["https://stream.awr.live/api/stations"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-serawai",
+      "slug": "awr-serawai",
+      "name": "AWR Bahasa Serawai",
+      "shortName": "AWR Serawai",
+      "description": {
+        "id": "Siaran pelayanan Adventist World Radio dalam Bahasa Serawai melayani pendengar di Bengkulu dan wilayah Sumatera bagian selatan.",
+        "en": "Adventist World Radio ministry broadcast in Serawai serving listeners across Bengkulu and southern Sumatra, Indonesia."
+      },
+      "organization": "Adventist World Radio Indonesia",
+      "country": "ID",
+      "region": "Bengkulu, Sumatera, Indonesia",
+      "worldRegion": "indonesia",
+      "languages": ["pse", "id"],
+      "categories": ["adventist", "devotional", "sermon"],
+      "logo": "logos/awr-official.png",
+      "website": "https://awr.or.id/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "awr-pse-aac64",
+          "label": "Hemat Data (64 kbps AAC)",
+          "qualityTier": "low",
+          "url": "https://stream.awr.live/listen/adventist_radio_serawai/radio.mp3",
+          "protocol": "https-icecast",
+          "codec": "aac",
+          "mimeType": "audio/aac",
+          "bitrateKbps": 64,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": null, "path": null, "timezone": "Asia/Jakarta" },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://stream.awr.live/api/nowplaying/adventist_radio_serawai",
+        "nowPlayingApiType": "azuracast"
+      },
+      "copyright": {
+        "holder": "Adventist World Radio",
+        "notice": "Seluruh hak atas program, identitas, dan konten siaran dimiliki oleh Adventist World Radio.",
+        "attribution": "Sumber siaran: Adventist World Radio · awr.org"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T09:24:00Z",
+        "sources": ["https://stream.awr.live/api/stations"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-iban",
+      "slug": "awr-iban",
+      "name": "AWR Bahasa Iban",
+      "shortName": "AWR Iban",
+      "description": {
+        "id": "Siaran pelayanan Adventist World Radio dalam Bahasa Iban (Dayak) untuk pendengar di Kalimantan Barat dan kawasan Borneo.",
+        "en": "Adventist World Radio ministry broadcast in Iban (Dayak) serving West Kalimantan and Borneo communities."
+      },
+      "organization": "Adventist World Radio",
+      "country": "ID",
+      "region": "Kalimantan Barat · Borneo",
+      "worldRegion": "indonesia",
+      "languages": ["iba", "id"],
+      "categories": ["adventist", "devotional", "sermon"],
+      "logo": "logos/awr-official.png",
+      "website": "https://awr.or.id/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "awr-iba-aac64",
+          "label": "Hemat Data (64 kbps AAC)",
+          "qualityTier": "low",
+          "url": "https://stream.awr.live/listen/adventist_radio_iban_/radio.mp3",
+          "protocol": "https-icecast",
+          "codec": "aac",
+          "mimeType": "audio/aac",
+          "bitrateKbps": 64,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": null, "path": null, "timezone": "Asia/Jakarta" },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://stream.awr.live/api/nowplaying/adventist_radio_iban_",
+        "nowPlayingApiType": "azuracast"
+      },
+      "copyright": {
+        "holder": "Adventist World Radio",
+        "notice": "Seluruh hak atas program, identitas, dan konten siaran dimiliki oleh Adventist World Radio.",
+        "attribution": "Sumber siaran: Adventist World Radio · awr.org"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T09:24:00Z",
+        "sources": ["https://stream.awr.live/api/stations"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-hakka",
+      "slug": "awr-hakka",
+      "name": "AWR Bahasa Hakka",
+      "shortName": "AWR Hakka",
+      "description": {
+        "id": "Siaran resmi Adventist World Radio dalam Bahasa Hakka (zona waktu Jakarta) untuk komunitas berbahasa Hakka di Indonesia dan Asia Tenggara.",
+        "en": "Official Adventist World Radio broadcast in Hakka (Jakarta timezone) serving Hakka-speaking communities in Indonesia and Southeast Asia."
+      },
+      "organization": "Adventist World Radio Indonesia",
+      "country": "ID",
+      "region": "Indonesia · Asia Tenggara",
+      "worldRegion": "indonesia",
+      "languages": ["hak", "id"],
+      "categories": ["adventist", "devotional", "sermon"],
+      "logo": "logos/awr-official.png",
+      "website": "https://awr.or.id/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "awr-hak-aac64",
+          "label": "Hemat Data (64 kbps AAC)",
+          "qualityTier": "low",
+          "url": "https://stream2.awr.live/listen/adventist_radio_hakka/radio.mp3",
+          "protocol": "https-icecast",
+          "codec": "aac",
+          "mimeType": "audio/aac",
+          "bitrateKbps": 64,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": null, "path": null, "timezone": "Asia/Jakarta" },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://stream2.awr.live/api/nowplaying/adventist_radio_hakka",
+        "nowPlayingApiType": "azuracast"
+      },
+      "copyright": {
+        "holder": "Adventist World Radio",
+        "notice": "Seluruh hak atas program, identitas, dan konten siaran dimiliki oleh Adventist World Radio.",
+        "attribution": "Sumber siaran: Adventist World Radio · awr.org"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T09:24:00Z",
+        "sources": ["https://stream2.awr.live/api/stations"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-melayu",
+      "slug": "awr-melayu",
+      "name": "AWR Bahasa Melayu",
+      "shortName": "AWR Melayu",
+      "description": {
+        "id": "Siaran pelayanan Adventist World Radio dalam Bahasa Melayu untuk pendengar di Nusantara, Sumatera, Kalimantan, dan Semenanjung Melayu.",
+        "en": "Adventist World Radio ministry broadcast in Malay serving listeners across the Nusantara archipelago, Sumatra, Borneo, and Malaysia."
+      },
+      "organization": "Adventist World Radio",
+      "country": "ID",
+      "region": "Nusantara · Melayu",
+      "worldRegion": "indonesia",
+      "languages": ["ms", "id"],
+      "categories": ["adventist", "devotional", "sermon", "music"],
+      "logo": "logos/awr-official.png",
+      "website": "https://awr.org/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "awr-ms-aac64",
+          "label": "Hemat Data (64 kbps AAC)",
+          "qualityTier": "low",
+          "url": "https://stream.awr.live/listen/awr360melayu/radio.mp3",
+          "protocol": "https-icecast",
+          "codec": "aac",
+          "mimeType": "audio/aac",
+          "bitrateKbps": 64,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": null, "path": null, "timezone": "Asia/Jakarta" },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://stream.awr.live/api/nowplaying/awr360melayu",
+        "nowPlayingApiType": "azuracast"
+      },
+      "copyright": {
+        "holder": "Adventist World Radio",
+        "notice": "Seluruh hak atas program, identitas, dan konten siaran dimiliki oleh Adventist World Radio.",
+        "attribution": "Sumber siaran: Adventist World Radio · awr.org"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T09:24:00Z",
+        "sources": ["https://stream.awr.live/api/stations"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "radio-angkat-nafiri",
+      "slug": "radio-angkat-nafiri",
+      "name": "Radio Angkat Nafiri (RAN 90.6 FM)",
+      "shortName": "RAN 90.6 FM",
+      "description": {
+        "id": "Stasiun radio rohani GMAHK Uni Konferens Indonesia Kawasan Timur (UKIKT) dari Warembungan, Minahasa, melayani Manado, Tomohon, Bitung, dan Minahasa. Mengudara mulai pukul 05.30 WITA; aliran streaming dapat sedang offline di luar jam siaran atau saat server pemeliharaan.",
+        "en": "Seventh-day Adventist radio station supported by the East Indonesia Union Conference (UKIKT) from Warembungan, Minahasa serving Manado, Tomohon, Bitung, and Minahasa. Broadcasts start at 05:30 WITA; online stream may be offline outside broadcast hours or during server maintenance."
+      },
+      "organization": "Radio Angkat Nafiri 90.6 FM Manado (GMAHK UKIKT)",
+      "country": "ID",
+      "region": "Manado · Sulawesi Utara",
+      "worldRegion": "indonesia",
+      "languages": ["id"],
+      "categories": ["adventist", "devotional", "sermon", "music"],
+      "logo": "logos/ran-906-fm.png",
+      "website": "https://ran906fm.radiostream321.com/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "ran906-primary-mp3",
+          "label": "Streaming Resmi RAN 90.6 FM (Terjadwal · 05.30 WITA)",
+          "qualityTier": "standard",
+          "url": "https://freeuk28.listen2myradio.com/live.mp3?typeportmount=s1_14711_stream_607957913",
+          "protocol": "https-icecast",
+          "codec": "mp3",
+          "mimeType": "audio/mpeg",
+          "bitrateKbps": null,
+          "priority": 1,
+          "status": "SCHEDULED_BROADCAST",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": {
+        "available": false,
+        "source": "https://ran906fm.radiostream321.com/",
+        "path": null,
+        "timezone": "Asia/Makassar"
+      },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null
+      },
+      "copyright": {
+        "holder": "Radio Angkat Nafiri (RAN 90.6 FM Manado)",
+        "notice": "Seluruh hak atas program, identitas, logo, dan konten siaran dimiliki oleh Radio Angkat Nafiri 90.6 FM Manado (GMAHK UKIKT).",
+        "attribution": "Sumber siaran: Radio Angkat Nafiri 90.6 FM Manado (GMAHK UKIKT) · ran906fm.radiostream321.com · awr.live"
+      },
+      "verification": {
+        "status": "SCHEDULED_BROADCAST",
+        "checkedAt": "2026-12-09T09:25:00Z",
+        "sources": [
+          "https://ran906fm.radiostream321.com/",
+          "https://stations.awr.live/stations.json"
+        ]
+      },
+      "enabled": true
+    },
+    {
+      "id": "3abn-radio",
+      "slug": "3abn-radio",
+      "name": "3ABN Radio",
+      "shortName": "3ABN",
+      "description": {
+        "id": "Jaringan radio internasional Three Angels Broadcasting Network dengan studi Alkitab, Sekolah Sabat, kesehatan, dan pekabaran Tiga Malaikat 24 jam.",
+        "en": "Three Angels Broadcasting Network flagship English radio featuring Bible study, Sabbath School panels, health talks, and sacred music 24/7."
+      },
+      "organization": "Three Angels Broadcasting Network",
+      "country": "US",
+      "region": "Amerika Serikat · Global",
+      "worldRegion": "americas",
+      "languages": ["en"],
+      "categories": ["adventist", "sabbath-school", "sermon", "health", "family"],
+      "logo": "logos/3abn-radio.png",
+      "website": "https://3abn.org/",
+      "featuredRank": 3,
+      "streams": [
+        {
+          "id": "3abn-main-mp3-128",
+          "label": "Standar (128 kbps MP3)",
+          "qualityTier": "standard",
+          "url": "https://war.streamguys1.com:7185/live",
+          "protocol": "https-icecast",
+          "codec": "mp3",
+          "mimeType": "audio/mpeg",
+          "bitrateKbps": 128,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": "https://3abn.org/", "path": null, "timezone": "America/Chicago" },
+      "metadata": { "icy": true, "nowPlaying": null },
+      "copyright": {
+        "holder": "Three Angels Broadcasting Network",
+        "notice": "All broadcast content and trademarks belong to Three Angels Broadcasting Network (3ABN).",
+        "attribution": "Broadcast source: 3ABN Radio · 3abn.org"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T00:36:16Z",
+        "sources": ["https://3abn.org/"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "3abn-music",
+      "slug": "3abn-music",
+      "name": "3ABN Radio Music Channel",
+      "shortName": "3ABN Music",
+      "description": {
+        "id": "Saluran khusus musik rohani Advent 24 jam dari 3ABN berisi lagu pujian, himne klasik, dan musik instrumental yang menenangkan.",
+        "en": "24/7 dedicated Christian music channel from 3ABN featuring inspiring hymns, vocal praise, and peaceful instrumental music."
+      },
+      "organization": "Three Angels Broadcasting Network",
+      "country": "US",
+      "region": "Amerika Serikat · Global",
+      "worldRegion": "americas",
+      "languages": ["en"],
+      "categories": ["music", "devotional"],
+      "logo": "logos/3abn-music.png",
+      "website": "https://3abn.org/",
+      "featuredRank": 4,
+      "streams": [
+        {
+          "id": "3abn-music-mp3-128",
+          "label": "Standar (128 kbps MP3)",
+          "qualityTier": "standard",
+          "url": "https://war.streamguys1.com:7185/MC01",
+          "protocol": "https-icecast",
+          "codec": "mp3",
+          "mimeType": "audio/mpeg",
+          "bitrateKbps": 128,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": "https://3abn.org/", "path": null, "timezone": "America/Chicago" },
+      "metadata": { "icy": true, "nowPlaying": null },
+      "copyright": {
+        "holder": "Three Angels Broadcasting Network",
+        "notice": "All broadcast content and trademarks belong to Three Angels Broadcasting Network (3ABN).",
+        "attribution": "Broadcast source: 3ABN Radio Music Channel · 3abn.org"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T00:36:16Z",
+        "sources": ["https://3abn.org/"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "lifetalk-radio",
+      "slug": "lifetalk-radio",
+      "name": "LifeTalk Radio",
+      "shortName": "LifeTalk",
+      "description": {
+        "id": "Pelayanan radio Advent internasional yang menghadirkan program keluarga Kristen, renungan, cerita Alkitab, dan musik pujian pilihan.",
+        "en": "International Seventh-day Adventist radio ministry offering uplifting Christian talk, family programs, Bible studies, and inspiring music."
+      },
+      "organization": "LifeTalk Radio (NAD SDA)",
+      "country": "US",
+      "region": "Amerika Utara · Global",
+      "worldRegion": "americas",
+      "languages": ["en"],
+      "categories": ["adventist", "family", "devotional", "music"],
+      "logo": "logos/lifetalk-radio.png",
+      "website": "https://lifetalk.net/",
+      "featuredRank": 5,
+      "streams": [
+        {
+          "id": "lifetalk-aac-96",
+          "label": "Standar (96 kbps AAC)",
+          "qualityTier": "standard",
+          "url": "https://ais-sa1.streamon.fm/7013_64k.aac",
+          "protocol": "https-direct",
+          "codec": "aac",
+          "mimeType": "audio/aac",
+          "bitrateKbps": 96,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        },
+        {
+          "id": "lifetalk-hls-backup",
+          "label": "Cadangan HLS (96 kbps AAC)",
+          "qualityTier": "backup",
+          "url": "https://ais-sa1.streamon.fm/7013_64k.aac/playlist.m3u8",
+          "protocol": "https-hls",
+          "codec": "aac",
+          "mimeType": "application/vnd.apple.mpegurl",
+          "bitrateKbps": 96,
+          "priority": 2,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": "https://lifetalk.net/", "path": null, "timezone": "America/Los_Angeles" },
+      "metadata": { "icy": true, "nowPlaying": null },
+      "copyright": {
+        "holder": "LifeTalk Radio",
+        "notice": "All programs, identity, and audio content are owned by LifeTalk Radio.",
+        "attribution": "Broadcast source: LifeTalk Radio · lifetalk.net"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T00:36:16Z",
+        "sources": ["https://lifetalk.net/"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "faith-fm-australia",
+      "slug": "faith-fm-australia",
+      "name": "Faith FM Australia",
+      "shortName": "Faith FM",
+      "description": {
+        "id": "Jaringan radio resmi Gereja Masehi Advent Hari Ketujuh di Australia yang menyajikan pembahasan Alkitab, renungan, keluarga, dan kesehatan.",
+        "en": "Official Seventh-day Adventist radio network in Australia presenting Bible teaching, breakfast devotionals, family life, and health programs."
+      },
+      "organization": "Adventist Media Australia (Faith FM)",
+      "country": "AU",
+      "region": "Australia & Pasifik",
+      "worldRegion": "asia-pacific",
+      "languages": ["en"],
+      "categories": ["adventist", "devotional", "sabbath-school", "family"],
+      "logo": "logos/faith-fm.png",
+      "website": "https://faithfm.com.au/",
+      "featuredRank": 6,
+      "streams": [
+        {
+          "id": "faithfm-mp3-96",
+          "label": "Standar (96 kbps MP3)",
+          "qualityTier": "standard",
+          "url": "https://stream1.faithfm.com.au/FaithFM.mp3",
+          "protocol": "https-icecast",
+          "codec": "mp3",
+          "mimeType": "audio/mpeg",
+          "bitrateKbps": 96,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": "https://faithfm.com.au/", "path": null, "timezone": "Australia/Sydney" },
+      "metadata": { "icy": true, "nowPlaying": null },
+      "copyright": {
+        "holder": "Adventist Media Australia",
+        "notice": "All broadcast content and identities are owned by Adventist Media / Faith FM Australia.",
+        "attribution": "Broadcast source: Faith FM Australia · faithfm.com.au"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T00:35:36Z",
+        "sources": ["https://faithfm.com.au/listen/"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "3abn-australia",
+      "slug": "3abn-australia",
+      "name": "3ABN Australia Radio",
+      "shortName": "3ABN AU",
+      "description": {
+        "id": "Siaran radio 3ABN Australia dengan aliran hemat data AAC+ 56 kbps berisi studi Alkitab, kesaksian, kesehatan, dan musik rohani.",
+        "en": "3ABN Australia Radio featuring low-bandwidth 56 kbps AAC+ streaming of Bible studies, testimonies, health talks, and Christian music."
+      },
+      "organization": "3ABN Australia",
+      "country": "AU",
+      "region": "Australia & Pasifik",
+      "worldRegion": "asia-pacific",
+      "languages": ["en"],
+      "categories": ["adventist", "sermon", "health"],
+      "logo": "logos/3abn-radio.png",
+      "website": "https://www.3abnaustralia.org.au/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "3abn-au-aacp-56",
+          "label": "Hemat Data (56 kbps AAC+)",
+          "qualityTier": "low",
+          "url": "https://stream.3abnaustralia.org.au:8443/stream",
+          "protocol": "https-icecast",
+          "codec": "aac+",
+          "mimeType": "audio/aacp",
+          "bitrateKbps": 56,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": "https://www.3abnaustralia.org.au/", "path": null, "timezone": "Australia/Sydney" },
+      "metadata": { "icy": true, "nowPlaying": null },
+      "copyright": {
+        "holder": "3ABN Australia",
+        "notice": "All broadcast content and trademarks belong to 3ABN Australia.",
+        "attribution": "Broadcast source: 3ABN Australia · 3abnaustralia.org.au"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T00:36:16Z",
+        "sources": ["https://www.3abnaustralia.org.au/"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "3abn-latino",
+      "slug": "3abn-latino",
+      "name": "3ABN Radio Latino",
+      "shortName": "3ABN Latino",
+      "description": {
+        "id": "Siaran radio berbahasa Spanyol dari jaringan Three Angels Broadcasting Network dengan khotbah Alkitab, kesehatan, dan lagu pujian.",
+        "en": "Spanish-language Seventh-day Adventist broadcast from 3ABN featuring sermons, Bible studies, family, and worship music."
+      },
+      "organization": "Three Angels Broadcasting Network",
+      "country": "US",
+      "region": "Amerika Latin & Global",
+      "worldRegion": "americas",
+      "languages": ["es"],
+      "categories": ["adventist", "sermon", "family"],
+      "logo": "logos/3abn-radio.png",
+      "website": "https://3abn.org/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "3abn-latino-mp3-73",
+          "label": "Hemat Data (73 kbps MP3)",
+          "qualityTier": "low",
+          "url": "https://war.streamguys1.com:7185/Latino",
+          "protocol": "https-icecast",
+          "codec": "mp3",
+          "mimeType": "audio/mpeg",
+          "bitrateKbps": 73,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": "https://3abn.org/", "path": null, "timezone": "America/Chicago" },
+      "metadata": { "icy": true, "nowPlaying": null },
+      "copyright": {
+        "holder": "Three Angels Broadcasting Network",
+        "notice": "All broadcast content and trademarks belong to Three Angels Broadcasting Network (3ABN).",
+        "attribution": "Broadcast source: 3ABN Radio Latino · 3abn.org"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T00:36:16Z",
+        "sources": ["https://3abn.org/"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-manila",
+      "slug": "awr-manila",
+      "name": "AWR Manila 89.1 FM",
+      "shortName": "AWR Manila",
+      "description": {
+        "id": "Stasiun resmi Adventist World Radio Manila 89.1 FM (Tagalog & Inggris) untuk wilayah Asia-Pasifik dengan kualitas audio tinggi dan cadangan HLS.",
+        "en": "Official Adventist World Radio Manila 89.1 FM (Tagalog & English) serving Asia-Pacific with high-quality MP3 and adaptive HLS backup."
+      },
+      "organization": "Adventist World Radio Philippines",
+      "country": "PH",
+      "region": "Filipina · Asia Tenggara",
+      "worldRegion": "asia-pacific",
+      "languages": ["tl", "en"],
+      "categories": ["adventist", "devotional", "sermon", "music"],
+      "logo": "logos/awr-official.png",
+      "website": "https://awr.org/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "awr-manila-mp3-192",
+          "label": "Kualitas Tinggi (192 kbps MP3)",
+          "qualityTier": "high",
+          "url": "https://stream3.awr.live/listen/adventist_radio_tagalog/radio.mp3",
+          "protocol": "https-icecast",
+          "codec": "mp3",
+          "mimeType": "audio/mpeg",
+          "bitrateKbps": 192,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        },
+        {
+          "id": "awr-manila-hls-backup",
+          "label": "Cadangan HLS",
+          "qualityTier": "backup",
+          "url": "https://stream3.awr.live/hls/adventist_radio_tagalog/live.m3u8",
+          "protocol": "https-hls",
+          "codec": "aac",
+          "mimeType": "application/x-mpegurl",
+          "bitrateKbps": null,
+          "priority": 2,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": null, "path": null, "timezone": "Asia/Manila" },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://stream3.awr.live/api/nowplaying/adventist_radio_tagalog",
+        "nowPlayingApiType": "azuracast"
+      },
+      "copyright": {
+        "holder": "Adventist World Radio",
+        "notice": "All broadcast content and identities belong to Adventist World Radio Philippines.",
+        "attribution": "Broadcast source: AWR Manila 89.1 FM · awr.org"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T00:38:03Z",
+        "sources": ["https://stream3.awr.live/api/stations"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-south-philippines",
+      "slug": "awr-south-philippines",
+      "name": "Adventist Radio South Philippines",
+      "shortName": "AWR South PH",
+      "description": {
+        "id": "Siaran pelayanan Adventist World Radio dari South Philippine Union Conference dengan renungan, musik pujian, dan pekabaran pengharapan.",
+        "en": "Adventist World Radio broadcast operated by South Philippine Union Conference featuring devotionals, praise music, and Bible messages."
+      },
+      "organization": "South Philippine Union Conference / AWR",
+      "country": "PH",
+      "region": "Filipina Selatan · Asia Tenggara",
+      "worldRegion": "asia-pacific",
+      "languages": ["en", "ceb"],
+      "categories": ["adventist", "devotional", "sermon"],
+      "logo": "logos/awr-official.png",
+      "website": "https://spucadventist.org/awr",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "awr-southph-aac-64",
+          "label": "Hemat Data (64 kbps AAC)",
+          "qualityTier": "low",
+          "url": "https://stream3.awr.live/listen/adventist_radio_southph/radio.mp3",
+          "protocol": "https-icecast",
+          "codec": "aac",
+          "mimeType": "audio/aac",
+          "bitrateKbps": 64,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": null, "path": null, "timezone": "Asia/Manila" },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://stream3.awr.live/api/nowplaying/adventist_radio_southph",
+        "nowPlayingApiType": "azuracast"
+      },
+      "copyright": {
+        "holder": "Adventist World Radio & SPUC",
+        "notice": "All broadcast content belongs to Adventist World Radio and South Philippine Union Conference.",
+        "attribution": "Broadcast source: Adventist Radio South Philippines · spucadventist.org/awr"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T00:36:16Z",
+        "sources": ["https://stream3.awr.live/api/stations"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-timor-leste",
+      "slug": "awr-timor-leste",
+      "name": "AWR Timor-Leste",
+      "shortName": "AWR TL",
+      "description": {
+        "id": "Siaran radio resmi Adventist World Radio Timor-Leste melayani pendengar di Timor-Leste dan kawasan sekitar dengan aliran HLS.",
+        "en": "Official Adventist World Radio Timor-Leste live HLS broadcast serving listeners across Timor-Leste and neighboring islands."
+      },
+      "organization": "Adventist World Radio Timor-Leste",
+      "country": "TL",
+      "region": "Timor-Leste · Asia Tenggara",
+      "worldRegion": "asia-pacific",
+      "languages": ["tet", "id", "pt"],
+      "categories": ["adventist", "devotional", "sermon"],
+      "logo": "logos/awr-official.png",
+      "website": "https://awrtimorleste.org/on-air-radio/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "awr-tl-hls",
+          "label": "Standar (HLS)",
+          "qualityTier": "standard",
+          "url": "https://stream3.awr.live/hls/adventist_radio_timor_leste/live.m3u8",
+          "protocol": "https-hls",
+          "codec": "aac",
+          "mimeType": "application/x-mpegurl",
+          "bitrateKbps": null,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        },
+        {
+          "id": "awr-tl-mp3-32",
+          "label": "Hemat Data (32 kbps MP3 · 92.3 FM)",
+          "qualityTier": "low",
+          "url": "https://mediacp-id1.arenastreaming.com:2020/stream/awrtimorleste",
+          "protocol": "https-icecast",
+          "codec": "mp3",
+          "mimeType": "audio/mpeg",
+          "bitrateKbps": 32,
+          "priority": 2,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": null, "path": null, "timezone": "Asia/Dili" },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://stream3.awr.live/api/nowplaying/adventist_radio_timor_leste",
+        "nowPlayingApiType": "azuracast"
+      },
+      "copyright": {
+        "holder": "Adventist World Radio Timor-Leste",
+        "notice": "All broadcast content belongs to Adventist World Radio Timor-Leste.",
+        "attribution": "Broadcast source: AWR Timor-Leste · awrtimorleste.org"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T00:38:03Z",
+        "sources": ["https://stream3.awr.live/api/stations"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-sidmedia",
+      "slug": "awr-sidmedia",
+      "name": "AWR SIDMedia (Southern Africa)",
+      "shortName": "AWR SID",
+      "description": {
+        "id": "Siaran berbahasa Inggris dari Adventist World Radio Divisi Afrika Selatan–Samudra Hindia (SID) 24 jam.",
+        "en": "24-hour English broadcast from Adventist World Radio Southern Africa-Indian Ocean Division (SIDMedia)."
+      },
+      "organization": "Adventist World Radio SIDMedia",
+      "country": "ZA",
+      "region": "Afrika Selatan · Afrika",
+      "worldRegion": "africa",
+      "languages": ["en"],
+      "categories": ["adventist", "sermon", "devotional"],
+      "logo": "logos/awr-sidmedia.png",
+      "website": "https://awr.org/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "awr-sid-mp3-128",
+          "label": "Standar (128 kbps MP3)",
+          "qualityTier": "standard",
+          "url": "https://stream4.awr.live/listen/sid_media/radio.mp3",
+          "protocol": "https-icecast",
+          "codec": "mp3",
+          "mimeType": "audio/mpeg",
+          "bitrateKbps": 128,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        },
+        {
+          "id": "awr-sid-aac-low",
+          "label": "Hemat Data (AAC Cadangan)",
+          "qualityTier": "low",
+          "url": "https://edge.iono.fm/xice/187_medium.aac",
+          "protocol": "https-icecast",
+          "codec": "aac",
+          "mimeType": "audio/aac",
+          "bitrateKbps": null,
+          "priority": 2,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": null, "path": null, "timezone": "Africa/Johannesburg" },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://stream4.awr.live/api/nowplaying/sid_media",
+        "nowPlayingApiType": "azuracast"
+      },
+      "copyright": {
+        "holder": "Adventist World Radio SIDMedia",
+        "notice": "All broadcast content belongs to Adventist World Radio / SIDMedia.",
+        "attribution": "Broadcast source: AWR SIDMedia · awr.org"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T00:38:03Z",
+        "sources": ["https://stream4.awr.live/api/stations"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "radio-nuevo-tiempo",
+      "slug": "radio-nuevo-tiempo",
+      "name": "Radio Nuevo Tiempo (Español)",
+      "shortName": "Nuevo Tiempo",
+      "description": {
+        "id": "Jaringan radio resmi Gereja Masehi Advent Hari Ketujuh berbahasa Spanyol di Amerika Selatan (Red Nuevo Tiempo).",
+        "en": "Official Spanish-language Seventh-day Adventist radio network of the South American Division (Red Nuevo Tiempo)."
+      },
+      "organization": "Red Nuevo Tiempo (IASD)",
+      "country": "BR",
+      "region": "Amerika Selatan",
+      "worldRegion": "americas",
+      "languages": ["es"],
+      "categories": ["adventist", "devotional", "music", "family"],
+      "logo": "logos/nuevo-tiempo.jpg",
+      "website": "https://www.nuevotiempo.org/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "nuevo-tiempo-es-hls-96",
+          "label": "Standar (96 kbps HLS)",
+          "qualityTier": "standard",
+          "url": "https://streamradio.novotempo.com/CDN-RADIO-ES/smil:radionuevotiempo.smil/playlist.m3u8",
+          "protocol": "https-hls",
+          "codec": "aac",
+          "mimeType": "application/vnd.apple.mpegurl",
+          "bitrateKbps": 96,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": "https://www.nuevotiempo.org/", "path": null, "timezone": "America/Sao_Paulo" },
+      "metadata": { "icy": false, "nowPlaying": null },
+      "copyright": {
+        "holder": "Red Nuevo Tiempo de Comunicación",
+        "notice": "Todos los derechos sobre la programación e identidad pertenecen a Red Nuevo Tiempo.",
+        "attribution": "Broadcast source: Red Nuevo Tiempo · nuevotiempo.org"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T00:36:16Z",
+        "sources": ["https://www.nuevotiempo.org/"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "radio-novo-tempo",
+      "slug": "radio-novo-tempo",
+      "name": "Rádio Novo Tempo (Português)",
+      "shortName": "Novo Tempo",
+      "description": {
+        "id": "Jaringan radio resmi Gereja Masehi Advent Hari Ketujuh berbahasa Portugis di Brasil (Rede Novo Tempo de Comunicação).",
+        "en": "Official Portuguese-language Seventh-day Adventist radio network in Brazil (Rede Novo Tempo de Comunicação)."
+      },
+      "organization": "Rede Novo Tempo de Comunicação (IASD)",
+      "country": "BR",
+      "region": "Brasil · Amerika Selatan",
+      "worldRegion": "americas",
+      "languages": ["pt"],
+      "categories": ["adventist", "devotional", "music", "family"],
+      "logo": "logos/nuevo-tiempo.jpg",
+      "website": "https://www.novotempo.com/radio/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "novo-tempo-pt-hls-96",
+          "label": "Standar (96 kbps HLS)",
+          "qualityTier": "standard",
+          "url": "https://streamradio.novotempo.com/CDN-RADIO-PT/smil:radionovotempo.smil/playlist.m3u8",
+          "protocol": "https-hls",
+          "codec": "aac",
+          "mimeType": "application/vnd.apple.mpegurl",
+          "bitrateKbps": 96,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": "https://www.novotempo.com/radio/", "path": null, "timezone": "America/Sao_Paulo" },
+      "metadata": { "icy": false, "nowPlaying": null },
+      "copyright": {
+        "holder": "Rede Novo Tempo de Comunicação",
+        "notice": "Todos os direitos sobre a programação e identidade pertencem à Rede Novo Tempo de Comunicação.",
+        "attribution": "Broadcast source: Rede Novo Tempo · novotempo.com/radio"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T00:36:16Z",
+        "sources": ["https://www.novotempo.com/radio/"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "hope-fm-uk",
+      "slug": "hope-fm-uk",
+      "name": "Hope FM UK",
+      "shortName": "Hope FM UK",
+      "description": {
+        "id": "Stasiun radio Kristen 24 jam dari Inggris (DAB & online global) bagian dari jaringan AWR Live yang menyajikan musik pujian, renungan, dan pesan pengharapan.",
+        "en": "24/7 Christian radio station broadcasting on DAB across the UK and online worldwide (AWR Live partner) featuring praise music, devotionals, and messages of hope."
+      },
+      "organization": "Hope FM UK",
+      "country": "GB",
+      "region": "Inggris · Eropa",
+      "worldRegion": "europe",
+      "languages": ["en"],
+      "categories": ["adventist", "music", "devotional", "family"],
+      "logo": "logos/hope-fm-uk.png",
+      "website": "https://www.hopefm.com/",
+      "featuredRank": 4,
+      "streams": [
+        {
+          "id": "hopefmuk-mp3-192",
+          "label": "Kualitas Tinggi (192 kbps MP3)",
+          "qualityTier": "high",
+          "url": "https://radio3.hopefm.org.uk/listen/hopefmuk/live",
+          "protocol": "https-icecast",
+          "codec": "mp3",
+          "mimeType": "audio/mpeg",
+          "bitrateKbps": 192,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": "https://www.hopefm.com/", "path": null, "timezone": "Europe/London" },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://radio3.hopefm.org.uk/api/nowplaying/hopefmuk",
+        "nowPlayingApiType": "azuracast"
+      },
+      "copyright": {
+        "holder": "Hope FM UK",
+        "notice": "All broadcast content, logos, and identities are owned by Hope FM UK.",
+        "attribution": "Broadcast source: Hope FM UK · hopefm.com · awr.live"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T08:40:29Z",
+        "sources": [
+          "https://stations.awr.live/stations.json",
+          "https://radio3.hopefm.org.uk/api/nowplaying/hopefmuk"
+        ]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-romania",
+      "slug": "awr-romania",
+      "name": "Radio Vocea Speranței (AWR Romania)",
+      "shortName": "RVS Romania",
+      "description": {
+        "id": "Jaringan radio resmi Gereja Masehi Advent Hari Ketujuh di Rumania (Radio Vocea Speranței / AWR Romania) dengan program Alkitab, keluarga, kesehatan, dan musik rohani.",
+        "en": "Official Seventh-day Adventist radio network in Romania (Radio Vocea Speranței / AWR Romania) presenting Bible study, family, health, and Christian music."
+      },
+      "organization": "Radio Vocea Speranței / AWR Romania",
+      "country": "RO",
+      "region": "Rumania · Eropa",
+      "worldRegion": "europe",
+      "languages": ["ro"],
+      "categories": ["adventist", "devotional", "sermon", "family", "health"],
+      "logo": "logos/awr-romania.png",
+      "website": "https://www.rvs.ro/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "awr-ro-mp3-128",
+          "label": "Standar (128 kbps MP3)",
+          "qualityTier": "standard",
+          "url": "https://live.rvs.ro/play",
+          "protocol": "https-icecast",
+          "codec": "mp3",
+          "mimeType": "audio/mpeg",
+          "bitrateKbps": 128,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": "https://www.rvs.ro/", "path": null, "timezone": "Europe/Bucharest" },
+      "metadata": { "icy": true, "nowPlaying": null },
+      "copyright": {
+        "holder": "Radio Vocea Speranței Romania",
+        "notice": "All broadcast content and identities belong to Radio Vocea Speranței (AWR Romania).",
+        "attribution": "Broadcast source: Radio Vocea Speranței · rvs.ro · awr.live"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T08:40:29Z",
+        "sources": ["https://stations.awr.live/stations.json", "https://www.rvs.ro/"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-moldova",
+      "slug": "awr-moldova",
+      "name": "Radio Vocea Speranței Moldova",
+      "shortName": "RVS Moldova",
+      "description": {
+        "id": "Siaran pelayanan Voice of Hope Chisinau (AWR Moldova) dalam bahasa Rumania untuk pendengar di Moldova dan Eropa Timur.",
+        "en": "Voice of Hope Chisinau (AWR Moldova) Romanian-language broadcast serving listeners across Moldova and Eastern Europe."
+      },
+      "organization": "Voice of Hope Chisinau / AWR Moldova",
+      "country": "MD",
+      "region": "Moldova · Eropa",
+      "worldRegion": "europe",
+      "languages": ["ro"],
+      "categories": ["adventist", "devotional", "sermon"],
+      "logo": "logos/awr-moldova.png",
+      "website": "https://awr.org/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "awr-md-mp3-192",
+          "label": "Kualitas Tinggi (192 kbps MP3)",
+          "qualityTier": "high",
+          "url": "https://stream10.awr.live/listen/awrmoldova/radio.mp3",
+          "protocol": "https-icecast",
+          "codec": "mp3",
+          "mimeType": "audio/mpeg",
+          "bitrateKbps": 192,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": null, "path": null, "timezone": "Europe/Chisinau" },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://stream10.awr.live/api/nowplaying/awrmoldova",
+        "nowPlayingApiType": "azuracast"
+      },
+      "copyright": {
+        "holder": "Adventist World Radio Moldova",
+        "notice": "All broadcast content belongs to Voice of Hope Chisinau / Adventist World Radio.",
+        "attribution": "Broadcast source: Voice of Hope Moldova · awr.org · awr.live"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T08:40:29Z",
+        "sources": [
+          "https://stations.awr.live/stations.json",
+          "https://stream10.awr.live/api/nowplaying/awrmoldova"
+        ]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-russia",
+      "slug": "awr-russia",
+      "name": "Golos Nadezhdy (AWR Russia)",
+      "shortName": "AWR Russia",
+      "description": {
+        "id": "Siaran resmi Voice of Hope / Golos Nadezhdy (AWR Russia) dalam bahasa Rusia menghadirkan pekabaran pengharapan, keluarga, dan musik rohani.",
+        "en": "Official Voice of Hope (Golos Nadezhdy / AWR Russia) broadcast in Russian offering Bible messages, family programming, and Christian music."
+      },
+      "organization": "Adventist World Radio Russia (Golos Nadezhdy)",
+      "country": "RU",
+      "region": "Rusia · Eropa",
+      "worldRegion": "europe",
+      "languages": ["ru"],
+      "categories": ["adventist", "devotional", "sermon", "music"],
+      "logo": "logos/awr-russia.png",
+      "website": "https://awr.org/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "awr-ru-mp3-128",
+          "label": "Standar (128 kbps MP3)",
+          "qualityTier": "standard",
+          "url": "https://golosn.hostingradio.ru/golosn128.mp3",
+          "protocol": "https-icecast",
+          "codec": "mp3",
+          "mimeType": "audio/mpeg",
+          "bitrateKbps": 128,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": null, "path": null, "timezone": "Europe/Moscow" },
+      "metadata": { "icy": true, "nowPlaying": null },
+      "copyright": {
+        "holder": "Adventist World Radio Russia",
+        "notice": "All broadcast content belongs to Golos Nadezhdy / Adventist World Radio.",
+        "attribution": "Broadcast source: Golos Nadezhdy (AWR Russia) · awr.org · awr.live"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T08:40:29Z",
+        "sources": ["https://stations.awr.live/stations.json"]
+      },
+      "enabled": true
+    },
+    {
+      "id": "awr-afrikaans",
+      "slug": "awr-afrikaans",
+      "name": "AWR Afrikaans",
+      "shortName": "AWR AF",
+      "description": {
+        "id": "Siaran Adventist World Radio dalam bahasa Afrikaans dari Pretoria, Afrika Selatan, menyajikan pembacaan buku rohani, studi Alkitab, dan lagu pujian.",
+        "en": "Adventist World Radio Afrikaans broadcast from Pretoria, South Africa featuring spiritual audiobooks, Bible study, and sacred music."
+      },
+      "organization": "Adventist World Radio Afrikaans",
+      "country": "ZA",
+      "region": "Pretoria · Afrika Selatan",
+      "worldRegion": "africa",
+      "languages": ["af"],
+      "categories": ["adventist", "devotional", "sermon", "music"],
+      "logo": "logos/awr-official.png",
+      "website": "https://awr.org/",
+      "featuredRank": null,
+      "streams": [
+        {
+          "id": "awr-af-mp3",
+          "label": "Standar (MP3)",
+          "qualityTier": "standard",
+          "url": "https://stream.awr.live/listen/awr_afrikaans/radio.mp3",
+          "protocol": "https-icecast",
+          "codec": "mp3",
+          "mimeType": "audio/mpeg",
+          "bitrateKbps": null,
+          "priority": 1,
+          "status": "VERIFIED_WORKING",
+          "supportedPlatforms": ["android", "web"]
+        }
+      ],
+      "schedule": { "available": false, "source": null, "path": null, "timezone": "Africa/Johannesburg" },
+      "metadata": {
+        "icy": true,
+        "nowPlaying": null,
+        "nowPlayingApiUrl": "https://stream.awr.live/api/nowplaying/awr_afrikaans",
+        "nowPlayingApiType": "azuracast"
+      },
+      "copyright": {
+        "holder": "Adventist World Radio",
+        "notice": "All broadcast content belongs to Adventist World Radio Afrikaans.",
+        "attribution": "Broadcast source: AWR Afrikaans · awr.org · awr.live"
+      },
+      "verification": {
+        "status": "VERIFIED_WORKING",
+        "checkedAt": "2026-12-09T08:40:29Z",
+        "sources": [
+          "https://stations.awr.live/stations.json",
+          "https://stream.awr.live/api/nowplaying/awr_afrikaans"
+        ]
+      },
+      "enabled": true
+    }
+  ]
+}

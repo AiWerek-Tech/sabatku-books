@@ -1,0 +1,2075 @@
+{
+  "schemaVersion": 1,
+  "stationId": "eden-way-radio",
+  "stationName": "Eden Way Radio",
+  "timezone": "Asia/Makassar",
+  "sourceUrl": "https://bit.ly/Jadwal-EWR",
+  "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1R-vvM1yCnbHxIYCs1hFLy4RlDWkassdqnnQCjV_T1tE/edit?usp=sharing",
+  "updatedAt": "2026-12-09T00:39:34.480Z",
+  "note": {
+    "id": "Jadwal resmi Eden Way Radio Indonesia dalam zona waktu WITA (Asia/Makassar, UTC+8). Konversi otomatis ke waktu perangkat Anda tersedia.",
+    "en": "Official Eden Way Radio Indonesia schedule in WITA (Asia/Makassar, UTC+8). Automatically converted to your device time zone."
+  },
+  "programs": [
+    {
+      "id": "ewr-sun-001",
+      "dayOfWeek": "SUN",
+      "startTime": "00:00",
+      "endTime": "02:30",
+      "title": "Lagu, Instrumen, Pelajaran Alkitab, Kesehatan, Pendidikan, Rumah Tangga dalam Bahasa Inggris",
+      "category": "music",
+      "language": "en",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-002",
+      "dayOfWeek": "SUN",
+      "startTime": "02:30",
+      "endTime": "03:00",
+      "title": "Musik",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-003",
+      "dayOfWeek": "SUN",
+      "startTime": "03:00",
+      "endTime": "07:15",
+      "title": "Renungan Pagi, Sekolah Sabat, Ayat Hafalan, Musik",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-004",
+      "dayOfWeek": "SUN",
+      "startTime": "07:15",
+      "endTime": "08:00",
+      "title": "Cerita Alkitab Anak",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-005",
+      "dayOfWeek": "SUN",
+      "startTime": "08:00",
+      "endTime": "09:00",
+      "title": "Pendidikan Sejati",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-006",
+      "dayOfWeek": "SUN",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "title": "Instrumen, Lagu Pujian, Khotbah",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-007",
+      "dayOfWeek": "SUN",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "title": "Family",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-008",
+      "dayOfWeek": "SUN",
+      "startTime": "10:30",
+      "endTime": "11:00",
+      "title": "BMA-BMD",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-009",
+      "dayOfWeek": "SUN",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "title": "Sekolah Sabat",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-010",
+      "dayOfWeek": "SUN",
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "title": "PP - Pers.",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-011",
+      "dayOfWeek": "SUN",
+      "startTime": "13:00",
+      "endTime": "13:30",
+      "title": "Khotbah",
+      "category": "sermon",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-012",
+      "dayOfWeek": "SUN",
+      "startTime": "13:30",
+      "endTime": "14:00",
+      "title": "We Have This Hope",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-013",
+      "dayOfWeek": "SUN",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "title": "Alkitab Audio dan Sekolah Sabat",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-014",
+      "dayOfWeek": "SUN",
+      "startTime": "16:00",
+      "endTime": "18:00",
+      "title": "Seminar",
+      "category": "sermon",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-015",
+      "dayOfWeek": "SUN",
+      "startTime": "18:00",
+      "endTime": "18:30",
+      "title": "Renungan",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-016",
+      "dayOfWeek": "SUN",
+      "startTime": "18:30",
+      "endTime": "19:00",
+      "title": "Pelajaran Sekolah Sabat",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-017",
+      "dayOfWeek": "SUN",
+      "startTime": "19:00",
+      "endTime": "20:00",
+      "title": "Khotbah Revival",
+      "category": "sermon",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-018",
+      "dayOfWeek": "SUN",
+      "startTime": "20:00",
+      "endTime": "20:45",
+      "title": "Health Program",
+      "category": "health",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-019",
+      "dayOfWeek": "SUN",
+      "startTime": "20:45",
+      "endTime": "21:00",
+      "title": "Renungan Penatalayanan",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-020",
+      "dayOfWeek": "SUN",
+      "startTime": "21:00",
+      "endTime": "21:30",
+      "title": "Devotion",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-021",
+      "dayOfWeek": "SUN",
+      "startTime": "21:30",
+      "endTime": "22:00",
+      "title": "Pelajaran Sekolah Sabat",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-022",
+      "dayOfWeek": "SUN",
+      "startTime": "22:00",
+      "endTime": "23:00",
+      "title": "PUSH - Pray Untill Something Happen, Kornelius Media (Renungan Malam)",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-023",
+      "dayOfWeek": "SUN",
+      "startTime": "23:00",
+      "endTime": "23:30",
+      "title": "Lagu, Instrumen, Audio Book, Keluarga Bahagia",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sun-024",
+      "dayOfWeek": "SUN",
+      "startTime": "23:30",
+      "endTime": "00:00",
+      "title": "Lagu",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-025",
+      "dayOfWeek": "MON",
+      "startTime": "00:00",
+      "endTime": "02:30",
+      "title": "Lagu, Instrumen, Pelajaran Alkitab, Kesehatan, Pendidikan, Rumah Tangga dalam Bahasa Inggris",
+      "category": "music",
+      "language": "en",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-026",
+      "dayOfWeek": "MON",
+      "startTime": "02:30",
+      "endTime": "03:00",
+      "title": "Bacaan Amanat Kepada Orang Muda",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-027",
+      "dayOfWeek": "MON",
+      "startTime": "03:00",
+      "endTime": "07:15",
+      "title": "Renungan Pagi, Sekolah Sabat, Ayat Hafalan, Musik",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-028",
+      "dayOfWeek": "MON",
+      "startTime": "07:15",
+      "endTime": "08:00",
+      "title": "Cerita Alkitab Anak",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-029",
+      "dayOfWeek": "MON",
+      "startTime": "08:00",
+      "endTime": "09:00",
+      "title": "Pendidikan Sejati",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-030",
+      "dayOfWeek": "MON",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "title": "Family Program",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-031",
+      "dayOfWeek": "MON",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "title": "Bacaan Kebahagiaan Sejati, Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-032",
+      "dayOfWeek": "MON",
+      "startTime": "10:30",
+      "endTime": "11:00",
+      "title": "BMA-BMD",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-033",
+      "dayOfWeek": "MON",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "title": "Testimony",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-034",
+      "dayOfWeek": "MON",
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "title": "Lagu, Instrumen, Keluarga Bahagia",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-035",
+      "dayOfWeek": "MON",
+      "startTime": "13:00",
+      "endTime": "13:30",
+      "title": "Bacaan Petunjuk Diet & Makanan Anda",
+      "category": "health",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-036",
+      "dayOfWeek": "MON",
+      "startTime": "13:30",
+      "endTime": "14:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-037",
+      "dayOfWeek": "MON",
+      "startTime": "14:00",
+      "endTime": "14:45",
+      "title": "Berita Mission Dewasa",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-038",
+      "dayOfWeek": "MON",
+      "startTime": "14:45",
+      "endTime": "15:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-039",
+      "dayOfWeek": "MON",
+      "startTime": "15:00",
+      "endTime": "15:30",
+      "title": "Bacaan Amanat Kepada Orang Muda",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-040",
+      "dayOfWeek": "MON",
+      "startTime": "15:30",
+      "endTime": "16:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-041",
+      "dayOfWeek": "MON",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "title": "Bible Study",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-042",
+      "dayOfWeek": "MON",
+      "startTime": "17:00",
+      "endTime": "17:15",
+      "title": "Berita Mission Anak",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-043",
+      "dayOfWeek": "MON",
+      "startTime": "17:15",
+      "endTime": "17:30",
+      "title": "Cerita Alkitab Anak",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-044",
+      "dayOfWeek": "MON",
+      "startTime": "17:30",
+      "endTime": "18:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-045",
+      "dayOfWeek": "MON",
+      "startTime": "18:00",
+      "endTime": "18:30",
+      "title": "Menjawab Pertanyaan Pendengar",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-046",
+      "dayOfWeek": "MON",
+      "startTime": "18:30",
+      "endTime": "19:00",
+      "title": "Pelajaran Sekolah Sabat",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-047",
+      "dayOfWeek": "MON",
+      "startTime": "19:00",
+      "endTime": "20:00",
+      "title": "Khotbah Revival",
+      "category": "sermon",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-048",
+      "dayOfWeek": "MON",
+      "startTime": "20:00",
+      "endTime": "20:45",
+      "title": "Health Program",
+      "category": "health",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-049",
+      "dayOfWeek": "MON",
+      "startTime": "20:45",
+      "endTime": "21:00",
+      "title": "Renungan Penatalayanan",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-050",
+      "dayOfWeek": "MON",
+      "startTime": "21:00",
+      "endTime": "21:30",
+      "title": "Devotion",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-051",
+      "dayOfWeek": "MON",
+      "startTime": "21:30",
+      "endTime": "22:00",
+      "title": "Pelajaran Sekolah Sabat",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-052",
+      "dayOfWeek": "MON",
+      "startTime": "22:00",
+      "endTime": "23:00",
+      "title": "PUSH - Pray Untill Something Happen, Kornelius Media (Renungan Malam)",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-053",
+      "dayOfWeek": "MON",
+      "startTime": "23:00",
+      "endTime": "23:30",
+      "title": "Lagu, Instrumen, Audio Book, Keluarga Bahagia",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-mon-054",
+      "dayOfWeek": "MON",
+      "startTime": "23:30",
+      "endTime": "00:00",
+      "title": "Bacaan Petunjuk Diet & Makanan Anda",
+      "category": "health",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-055",
+      "dayOfWeek": "TUE",
+      "startTime": "00:00",
+      "endTime": "02:30",
+      "title": "Lagu, Instrumen, Pelajaran Alkitab, Kesehatan, Pendidikan, Rumah Tangga dalam Bahasa Inggris",
+      "category": "music",
+      "language": "en",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-056",
+      "dayOfWeek": "TUE",
+      "startTime": "02:30",
+      "endTime": "03:00",
+      "title": "Bacaan Amanat Kepada Orang Muda",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-057",
+      "dayOfWeek": "TUE",
+      "startTime": "03:00",
+      "endTime": "07:15",
+      "title": "Renungan Pagi, Sekolah Sabat, Ayat Hafalan, Musik",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-058",
+      "dayOfWeek": "TUE",
+      "startTime": "07:15",
+      "endTime": "08:00",
+      "title": "Cerita Alkitab Anak",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-059",
+      "dayOfWeek": "TUE",
+      "startTime": "08:00",
+      "endTime": "09:00",
+      "title": "Pendidikan Sejati",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-060",
+      "dayOfWeek": "TUE",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "title": "Family Program",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-061",
+      "dayOfWeek": "TUE",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "title": "Bacaan Kebahagiaan Sejati, Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-062",
+      "dayOfWeek": "TUE",
+      "startTime": "10:30",
+      "endTime": "11:00",
+      "title": "BMA-BMD",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-063",
+      "dayOfWeek": "TUE",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "title": "Testimony",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-064",
+      "dayOfWeek": "TUE",
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "title": "Lagu, Instrumen, Keluarga Bahagia",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-065",
+      "dayOfWeek": "TUE",
+      "startTime": "13:00",
+      "endTime": "13:30",
+      "title": "Bacaan Petunjuk Diet & Makanan Anda",
+      "category": "health",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-066",
+      "dayOfWeek": "TUE",
+      "startTime": "13:30",
+      "endTime": "14:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-067",
+      "dayOfWeek": "TUE",
+      "startTime": "14:00",
+      "endTime": "14:45",
+      "title": "Berita Mission Dewasa",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-068",
+      "dayOfWeek": "TUE",
+      "startTime": "14:45",
+      "endTime": "15:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-069",
+      "dayOfWeek": "TUE",
+      "startTime": "15:00",
+      "endTime": "15:30",
+      "title": "Bacaan Amanat Kepada Orang Muda",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-070",
+      "dayOfWeek": "TUE",
+      "startTime": "15:30",
+      "endTime": "16:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-071",
+      "dayOfWeek": "TUE",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "title": "Bible Study",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-072",
+      "dayOfWeek": "TUE",
+      "startTime": "17:00",
+      "endTime": "17:15",
+      "title": "Berita Mission Anak",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-073",
+      "dayOfWeek": "TUE",
+      "startTime": "17:15",
+      "endTime": "17:30",
+      "title": "Cerita Alkitab Anak",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-074",
+      "dayOfWeek": "TUE",
+      "startTime": "17:30",
+      "endTime": "18:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-075",
+      "dayOfWeek": "TUE",
+      "startTime": "18:00",
+      "endTime": "18:30",
+      "title": "Menjawab Pertanyaan Pendengar",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-076",
+      "dayOfWeek": "TUE",
+      "startTime": "18:30",
+      "endTime": "19:00",
+      "title": "Pelajaran Sekolah Sabat",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-077",
+      "dayOfWeek": "TUE",
+      "startTime": "19:00",
+      "endTime": "20:00",
+      "title": "Khotbah Revival",
+      "category": "sermon",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-078",
+      "dayOfWeek": "TUE",
+      "startTime": "20:00",
+      "endTime": "20:45",
+      "title": "Health Program",
+      "category": "health",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-079",
+      "dayOfWeek": "TUE",
+      "startTime": "20:45",
+      "endTime": "21:00",
+      "title": "Renungan Penatalayanan",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-080",
+      "dayOfWeek": "TUE",
+      "startTime": "21:00",
+      "endTime": "21:30",
+      "title": "Devotion",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-081",
+      "dayOfWeek": "TUE",
+      "startTime": "21:30",
+      "endTime": "22:00",
+      "title": "Pelajaran Sekolah Sabat",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-082",
+      "dayOfWeek": "TUE",
+      "startTime": "22:00",
+      "endTime": "23:00",
+      "title": "PUSH - Pray Untill Something Happen, Kornelius Media (Renungan Malam)",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-083",
+      "dayOfWeek": "TUE",
+      "startTime": "23:00",
+      "endTime": "23:30",
+      "title": "Lagu, Instrumen, Audio Book, Keluarga Bahagia",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-tue-084",
+      "dayOfWeek": "TUE",
+      "startTime": "23:30",
+      "endTime": "00:00",
+      "title": "Bacaan Petunjuk Diet & Makanan Anda",
+      "category": "health",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-085",
+      "dayOfWeek": "WED",
+      "startTime": "00:00",
+      "endTime": "02:30",
+      "title": "Lagu, Instrumen, Pelajaran Alkitab, Kesehatan, Pendidikan, Rumah Tangga dalam Bahasa Inggris",
+      "category": "music",
+      "language": "en",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-086",
+      "dayOfWeek": "WED",
+      "startTime": "02:30",
+      "endTime": "03:00",
+      "title": "Bacaan Amanat Kepada Orang Muda",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-087",
+      "dayOfWeek": "WED",
+      "startTime": "03:00",
+      "endTime": "07:15",
+      "title": "Renungan Pagi, Sekolah Sabat, Ayat Hafalan, Musik",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-088",
+      "dayOfWeek": "WED",
+      "startTime": "07:15",
+      "endTime": "08:00",
+      "title": "Cerita Alkitab Anak",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-089",
+      "dayOfWeek": "WED",
+      "startTime": "08:00",
+      "endTime": "09:00",
+      "title": "Pendidikan Sejati",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-090",
+      "dayOfWeek": "WED",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "title": "Family Program",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-091",
+      "dayOfWeek": "WED",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "title": "Bacaan Kebahagiaan Sejati, Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-092",
+      "dayOfWeek": "WED",
+      "startTime": "10:30",
+      "endTime": "11:00",
+      "title": "BMA-BMD",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-093",
+      "dayOfWeek": "WED",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "title": "Testimony",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-094",
+      "dayOfWeek": "WED",
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "title": "Lagu, Instrumen, Keluarga Bahagia",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-095",
+      "dayOfWeek": "WED",
+      "startTime": "13:00",
+      "endTime": "13:30",
+      "title": "Bacaan Petunjuk Diet & Makanan Anda",
+      "category": "health",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-096",
+      "dayOfWeek": "WED",
+      "startTime": "13:30",
+      "endTime": "14:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-097",
+      "dayOfWeek": "WED",
+      "startTime": "14:00",
+      "endTime": "14:45",
+      "title": "Berita Mission Dewasa",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-098",
+      "dayOfWeek": "WED",
+      "startTime": "14:45",
+      "endTime": "15:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-099",
+      "dayOfWeek": "WED",
+      "startTime": "15:00",
+      "endTime": "15:30",
+      "title": "Bacaan Amanat Kepada Orang Muda",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-100",
+      "dayOfWeek": "WED",
+      "startTime": "15:30",
+      "endTime": "16:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-101",
+      "dayOfWeek": "WED",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "title": "Bible Study",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-102",
+      "dayOfWeek": "WED",
+      "startTime": "17:00",
+      "endTime": "17:15",
+      "title": "Berita Mission Anak",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-103",
+      "dayOfWeek": "WED",
+      "startTime": "17:15",
+      "endTime": "17:30",
+      "title": "Cerita Alkitab Anak",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-104",
+      "dayOfWeek": "WED",
+      "startTime": "17:30",
+      "endTime": "18:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-105",
+      "dayOfWeek": "WED",
+      "startTime": "18:00",
+      "endTime": "18:30",
+      "title": "Menjawab Pertanyaan Pendengar",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-106",
+      "dayOfWeek": "WED",
+      "startTime": "18:30",
+      "endTime": "19:00",
+      "title": "Pelajaran Sekolah Sabat",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-107",
+      "dayOfWeek": "WED",
+      "startTime": "19:00",
+      "endTime": "20:00",
+      "title": "Khotbah Revival",
+      "category": "sermon",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-108",
+      "dayOfWeek": "WED",
+      "startTime": "20:00",
+      "endTime": "20:45",
+      "title": "Health Program",
+      "category": "health",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-109",
+      "dayOfWeek": "WED",
+      "startTime": "20:45",
+      "endTime": "21:00",
+      "title": "Renungan Penatalayanan",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-110",
+      "dayOfWeek": "WED",
+      "startTime": "21:00",
+      "endTime": "21:30",
+      "title": "Devotion",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-111",
+      "dayOfWeek": "WED",
+      "startTime": "21:30",
+      "endTime": "22:00",
+      "title": "Pelajaran Sekolah Sabat",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-112",
+      "dayOfWeek": "WED",
+      "startTime": "22:00",
+      "endTime": "23:00",
+      "title": "PUSH - Pray Untill Something Happen, Kornelius Media (Renungan Malam)",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-113",
+      "dayOfWeek": "WED",
+      "startTime": "23:00",
+      "endTime": "23:30",
+      "title": "Lagu, Instrumen, Audio Book, Keluarga Bahagia",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-wed-114",
+      "dayOfWeek": "WED",
+      "startTime": "23:30",
+      "endTime": "00:00",
+      "title": "Bacaan Petunjuk Diet & Makanan Anda",
+      "category": "health",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-115",
+      "dayOfWeek": "THU",
+      "startTime": "00:00",
+      "endTime": "02:30",
+      "title": "Lagu, Instrumen, Pelajaran Alkitab, Kesehatan, Pendidikan, Rumah Tangga dalam Bahasa Inggris",
+      "category": "music",
+      "language": "en",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-116",
+      "dayOfWeek": "THU",
+      "startTime": "02:30",
+      "endTime": "03:00",
+      "title": "Bacaan Amanat Kepada Orang Muda",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-117",
+      "dayOfWeek": "THU",
+      "startTime": "03:00",
+      "endTime": "07:15",
+      "title": "Renungan Pagi, Sekolah Sabat, Ayat Hafalan, Musik",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-118",
+      "dayOfWeek": "THU",
+      "startTime": "07:15",
+      "endTime": "08:00",
+      "title": "Cerita Alkitab Anak",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-119",
+      "dayOfWeek": "THU",
+      "startTime": "08:00",
+      "endTime": "09:00",
+      "title": "Pendidikan Sejati",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-120",
+      "dayOfWeek": "THU",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "title": "Family Program",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-121",
+      "dayOfWeek": "THU",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "title": "Bacaan Kebahagiaan Sejati, Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-122",
+      "dayOfWeek": "THU",
+      "startTime": "10:30",
+      "endTime": "11:00",
+      "title": "BMA-BMD",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-123",
+      "dayOfWeek": "THU",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "title": "Testimony",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-124",
+      "dayOfWeek": "THU",
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "title": "Lagu, Instrumen, Keluarga Bahagia",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-125",
+      "dayOfWeek": "THU",
+      "startTime": "13:00",
+      "endTime": "13:30",
+      "title": "Bacaan Petunjuk Diet & Makanan Anda",
+      "category": "health",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-126",
+      "dayOfWeek": "THU",
+      "startTime": "13:30",
+      "endTime": "14:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-127",
+      "dayOfWeek": "THU",
+      "startTime": "14:00",
+      "endTime": "14:45",
+      "title": "Berita Mission Dewasa",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-128",
+      "dayOfWeek": "THU",
+      "startTime": "14:45",
+      "endTime": "15:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-129",
+      "dayOfWeek": "THU",
+      "startTime": "15:00",
+      "endTime": "15:30",
+      "title": "Bacaan Amanat Kepada Orang Muda",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-130",
+      "dayOfWeek": "THU",
+      "startTime": "15:30",
+      "endTime": "16:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-131",
+      "dayOfWeek": "THU",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "title": "Bible Study",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-132",
+      "dayOfWeek": "THU",
+      "startTime": "17:00",
+      "endTime": "17:15",
+      "title": "Berita Mission Anak",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-133",
+      "dayOfWeek": "THU",
+      "startTime": "17:15",
+      "endTime": "17:30",
+      "title": "Cerita Alkitab Anak",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-134",
+      "dayOfWeek": "THU",
+      "startTime": "17:30",
+      "endTime": "18:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-135",
+      "dayOfWeek": "THU",
+      "startTime": "18:00",
+      "endTime": "18:30",
+      "title": "Menjawab Pertanyaan Pendengar",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-136",
+      "dayOfWeek": "THU",
+      "startTime": "18:30",
+      "endTime": "19:00",
+      "title": "Pelajaran Sekolah Sabat",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-137",
+      "dayOfWeek": "THU",
+      "startTime": "19:00",
+      "endTime": "20:00",
+      "title": "Khotbah Revival",
+      "category": "sermon",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-138",
+      "dayOfWeek": "THU",
+      "startTime": "20:00",
+      "endTime": "20:45",
+      "title": "Health Program",
+      "category": "health",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-139",
+      "dayOfWeek": "THU",
+      "startTime": "20:45",
+      "endTime": "21:00",
+      "title": "Renungan Penatalayanan",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-140",
+      "dayOfWeek": "THU",
+      "startTime": "21:00",
+      "endTime": "21:30",
+      "title": "Devotion",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-141",
+      "dayOfWeek": "THU",
+      "startTime": "21:30",
+      "endTime": "22:00",
+      "title": "Pelajaran Sekolah Sabat",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-142",
+      "dayOfWeek": "THU",
+      "startTime": "22:00",
+      "endTime": "23:00",
+      "title": "PUSH - Pray Untill Something Happen, Kornelius Media (Renungan Malam)",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-143",
+      "dayOfWeek": "THU",
+      "startTime": "23:00",
+      "endTime": "23:30",
+      "title": "Lagu, Instrumen, Audio Book, Keluarga Bahagia",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-thu-144",
+      "dayOfWeek": "THU",
+      "startTime": "23:30",
+      "endTime": "00:00",
+      "title": "Bacaan Petunjuk Diet & Makanan Anda",
+      "category": "health",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-145",
+      "dayOfWeek": "FRI",
+      "startTime": "00:00",
+      "endTime": "02:30",
+      "title": "Lagu, Instrumen, Pelajaran Alkitab, Kesehatan, Pendidikan, Rumah Tangga dalam Bahasa Inggris",
+      "category": "music",
+      "language": "en",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-146",
+      "dayOfWeek": "FRI",
+      "startTime": "02:30",
+      "endTime": "03:00",
+      "title": "Bacaan Amanat Kepada Orang Muda",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-147",
+      "dayOfWeek": "FRI",
+      "startTime": "03:00",
+      "endTime": "07:15",
+      "title": "Renungan Pagi, Sekolah Sabat, Ayat Hafalan, Musik",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-148",
+      "dayOfWeek": "FRI",
+      "startTime": "07:15",
+      "endTime": "08:00",
+      "title": "Cerita Alkitab Anak",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-149",
+      "dayOfWeek": "FRI",
+      "startTime": "08:00",
+      "endTime": "09:00",
+      "title": "Pendidikan Sejati",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-150",
+      "dayOfWeek": "FRI",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "title": "Family Program",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-151",
+      "dayOfWeek": "FRI",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "title": "Bacaan Kebahagiaan Sejati, Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-152",
+      "dayOfWeek": "FRI",
+      "startTime": "10:30",
+      "endTime": "11:00",
+      "title": "BMA-BMD",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-153",
+      "dayOfWeek": "FRI",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "title": "Testimony",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-154",
+      "dayOfWeek": "FRI",
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "title": "Lagu, Instrumen, Keluarga Bahagia",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-155",
+      "dayOfWeek": "FRI",
+      "startTime": "13:00",
+      "endTime": "13:30",
+      "title": "Bacaan Petunjuk Diet & Makanan Anda",
+      "category": "health",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-156",
+      "dayOfWeek": "FRI",
+      "startTime": "13:30",
+      "endTime": "14:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-157",
+      "dayOfWeek": "FRI",
+      "startTime": "14:00",
+      "endTime": "14:45",
+      "title": "Berita Mission Dewasa",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-158",
+      "dayOfWeek": "FRI",
+      "startTime": "14:45",
+      "endTime": "15:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-159",
+      "dayOfWeek": "FRI",
+      "startTime": "15:00",
+      "endTime": "15:30",
+      "title": "Bacaan Amanat Kepada Orang Muda",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-160",
+      "dayOfWeek": "FRI",
+      "startTime": "15:30",
+      "endTime": "16:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-161",
+      "dayOfWeek": "FRI",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "title": "Bible Study",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-162",
+      "dayOfWeek": "FRI",
+      "startTime": "17:00",
+      "endTime": "17:15",
+      "title": "Berita Mission Anak",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-163",
+      "dayOfWeek": "FRI",
+      "startTime": "17:15",
+      "endTime": "17:30",
+      "title": "Cerita Alkitab Anak",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-164",
+      "dayOfWeek": "FRI",
+      "startTime": "17:30",
+      "endTime": "18:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-165",
+      "dayOfWeek": "FRI",
+      "startTime": "18:00",
+      "endTime": "18:30",
+      "title": "Renungan",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-166",
+      "dayOfWeek": "FRI",
+      "startTime": "18:30",
+      "endTime": "19:00",
+      "title": "Pelajaran Sekolah Sabat",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-167",
+      "dayOfWeek": "FRI",
+      "startTime": "19:00",
+      "endTime": "20:00",
+      "title": "Pembahasan Sekolah Sabat",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-168",
+      "dayOfWeek": "FRI",
+      "startTime": "20:00",
+      "endTime": "20:45",
+      "title": "Health Program",
+      "category": "health",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-169",
+      "dayOfWeek": "FRI",
+      "startTime": "20:45",
+      "endTime": "21:00",
+      "title": "Renungan Penatalayanan",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-170",
+      "dayOfWeek": "FRI",
+      "startTime": "21:00",
+      "endTime": "21:30",
+      "title": "Devotion",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-171",
+      "dayOfWeek": "FRI",
+      "startTime": "21:30",
+      "endTime": "22:00",
+      "title": "Pelajaran Sekolah Sabat",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-172",
+      "dayOfWeek": "FRI",
+      "startTime": "22:00",
+      "endTime": "23:00",
+      "title": "PUSH - Pray Untill Something Happen, Kornelius Media (Renungan Malam)",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-173",
+      "dayOfWeek": "FRI",
+      "startTime": "23:00",
+      "endTime": "23:30",
+      "title": "Lagu, Instrumen, Audio Book, Keluarga Bahagia",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-fri-174",
+      "dayOfWeek": "FRI",
+      "startTime": "23:30",
+      "endTime": "00:00",
+      "title": "Bacaan Petunjuk Diet & Makanan Anda",
+      "category": "health",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-175",
+      "dayOfWeek": "SAT",
+      "startTime": "00:00",
+      "endTime": "02:30",
+      "title": "Pembahasan SS, RP.",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-176",
+      "dayOfWeek": "SAT",
+      "startTime": "02:30",
+      "endTime": "03:00",
+      "title": "Bacaan Amanat Kepada Orang Muda",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-177",
+      "dayOfWeek": "SAT",
+      "startTime": "03:00",
+      "endTime": "05:00",
+      "title": "Renungan Pagi, Sekolah Sabat, Ayat Hafalan, Musik",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-178",
+      "dayOfWeek": "SAT",
+      "startTime": "05:00",
+      "endTime": "06:00",
+      "title": "Devotion",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-179",
+      "dayOfWeek": "SAT",
+      "startTime": "06:00",
+      "endTime": "07:15",
+      "title": "Pembahasan SS, RP",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-180",
+      "dayOfWeek": "SAT",
+      "startTime": "07:15",
+      "endTime": "08:00",
+      "title": "Cerita Alkitab Anak",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-181",
+      "dayOfWeek": "SAT",
+      "startTime": "08:00",
+      "endTime": "09:00",
+      "title": "Pendidikan Sejati",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-182",
+      "dayOfWeek": "SAT",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "title": "Family Program",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-183",
+      "dayOfWeek": "SAT",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "title": "Family",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-184",
+      "dayOfWeek": "SAT",
+      "startTime": "10:30",
+      "endTime": "11:00",
+      "title": "BMA-BMD",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-185",
+      "dayOfWeek": "SAT",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "title": "Sekolah Sabat",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-186",
+      "dayOfWeek": "SAT",
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "title": "PP - Pers.",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-187",
+      "dayOfWeek": "SAT",
+      "startTime": "13:00",
+      "endTime": "13:30",
+      "title": "Khotbah",
+      "category": "sermon",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-188",
+      "dayOfWeek": "SAT",
+      "startTime": "13:30",
+      "endTime": "14:00",
+      "title": "We Have This Hope",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-189",
+      "dayOfWeek": "SAT",
+      "startTime": "14:00",
+      "endTime": "14:45",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-190",
+      "dayOfWeek": "SAT",
+      "startTime": "14:45",
+      "endTime": "15:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-191",
+      "dayOfWeek": "SAT",
+      "startTime": "15:00",
+      "endTime": "15:30",
+      "title": "Bacaan Amanat Kepada Orang Muda",
+      "category": "general",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-192",
+      "dayOfWeek": "SAT",
+      "startTime": "15:30",
+      "endTime": "16:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-193",
+      "dayOfWeek": "SAT",
+      "startTime": "16:00",
+      "endTime": "17:00",
+      "title": "Seminar",
+      "category": "sermon",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-194",
+      "dayOfWeek": "SAT",
+      "startTime": "17:00",
+      "endTime": "17:15",
+      "title": "Berita Mission Anak",
+      "category": "family",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-195",
+      "dayOfWeek": "SAT",
+      "startTime": "17:15",
+      "endTime": "17:30",
+      "title": "Cerita Alkitab Anak",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-196",
+      "dayOfWeek": "SAT",
+      "startTime": "17:30",
+      "endTime": "18:00",
+      "title": "Alkitab Audio",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-197",
+      "dayOfWeek": "SAT",
+      "startTime": "18:00",
+      "endTime": "18:30",
+      "title": "Renungan",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-198",
+      "dayOfWeek": "SAT",
+      "startTime": "18:30",
+      "endTime": "19:00",
+      "title": "Pelajaran Sekolah Sabat",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-199",
+      "dayOfWeek": "SAT",
+      "startTime": "19:00",
+      "endTime": "20:00",
+      "title": "Musik",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-200",
+      "dayOfWeek": "SAT",
+      "startTime": "20:00",
+      "endTime": "20:45",
+      "title": "Health Program",
+      "category": "health",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-201",
+      "dayOfWeek": "SAT",
+      "startTime": "20:45",
+      "endTime": "21:00",
+      "title": "Renungan Penatalayanan",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-202",
+      "dayOfWeek": "SAT",
+      "startTime": "21:00",
+      "endTime": "21:30",
+      "title": "Teduh",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-203",
+      "dayOfWeek": "SAT",
+      "startTime": "21:30",
+      "endTime": "22:00",
+      "title": "Pel. SS",
+      "category": "sabbath-school",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-204",
+      "dayOfWeek": "SAT",
+      "startTime": "22:00",
+      "endTime": "23:00",
+      "title": "PUSH",
+      "category": "devotional",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-205",
+      "dayOfWeek": "SAT",
+      "startTime": "23:00",
+      "endTime": "23:30",
+      "title": "Lagu, Instrumen, Audio Book, Keluarga Bahagia",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    },
+    {
+      "id": "ewr-sat-206",
+      "dayOfWeek": "SAT",
+      "startTime": "23:30",
+      "endTime": "00:00",
+      "title": "Lagu",
+      "category": "music",
+      "language": "id",
+      "recurring": true
+    }
+  ]
+}

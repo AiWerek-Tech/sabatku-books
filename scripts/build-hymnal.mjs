@@ -102,6 +102,9 @@ export function buildHymnalPackages({
         }
       }
       for (const m of song.media ?? []) {
+        if (mode === 'production' && !ALLOWED_PRODUCTION_LICENSES.has(m.licenseStatus)) {
+          throw new Error(`LICENSE GATE BLOCKED: media '${m.mediaId}' has status=${m.licenseStatus}`);
+        }
         if (m.mediaType === 'VOCAL') hasVocal = true;
         if (m.mediaType === 'INSTRUMENTAL') hasInstrumental = true;
         if (m.mediaType === 'NOTATION') hasNotation = true;
