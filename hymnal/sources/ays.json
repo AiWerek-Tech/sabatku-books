@@ -9,8 +9,8 @@
     "publisher": "Review and Herald Publishing Association · GC Youth Ministries",
     "copyrightNotice": "© Review and Herald Publishing Association",
     "attribution": "Advent Youth Sing — Review and Herald Publishing Association & General Conference Youth Ministries. Used with official permission.",
-    "revision": "2026.12.09-r6",
-    "updatedAt": "2026-12-09T09:30:00Z",
+    "revision": "2026.12.09-r7",
+    "updatedAt": "2026-12-09T23:45:00Z",
     "license": {
       "status": "LICENSED",
       "holder": "Review and Herald Publishing Association",
@@ -981,7 +981,23 @@
           "bibleVerseEnd": 31
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:002:midi:503",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/503.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/503.mid",
+          "sizeBytes": 13160,
+          "durationMs": 107489,
+          "sha256": "ea2ba14a79431b12c63d47625d7135a641e168884b2d46a98fb695ed7f7cf6a8",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Kehidupan Kristen ini ditulis syairnya oleh Ralph Carmichael, berasal dari sekitar tahun 1967. Lagu ini terkait dengan berita Firman Tuhan dalam Mark 6:31.",
@@ -1051,7 +1067,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:003:midi:172",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/172.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/172.mid",
+          "sizeBytes": 18931,
+          "durationMs": 149699,
+          "sha256": "d27284694252738015fa6745cd6d491f54e199915af756aee0a592b03028390c",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": []
     },
     {
@@ -1113,7 +1145,23 @@
           "bibleVerseEnd": 17
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:004:midi:108",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/108.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/108.mid",
+          "sizeBytes": 22113,
+          "durationMs": 180700,
+          "sha256": "a6f74d1bb227df2512a03464a4f488e05f16197aebbc45ebcbe80f8eac972c4e",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "New Britain",
       "story": {
@@ -1185,7 +1233,23 @@
           "bibleVerseEnd": 19
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:005:midi:271",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/271.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/271.mid",
+          "sizeBytes": 22330,
+          "durationMs": 172036,
+          "sha256": "21c003311f986fc364369df3a3ca277ed81058fa9688fbf663cefb7230092efa",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Bread of Life",
       "story": {
@@ -1304,7 +1368,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:007:midi:101",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/101.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/101.mid",
+          "sizeBytes": 19869,
+          "durationMs": 120960,
+          "sha256": "11c3e0ec263502cb78f63db82d05405cde7f17c0d86768dd54aee72a99b8bb79",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Tryggare Kan Ingen Vara",
       "story": {
@@ -1376,7 +1456,23 @@
           "bibleVerseEnd": 26
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:008:midi:303",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/303.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/303.mid",
+          "sizeBytes": 22185,
+          "durationMs": 141619,
+          "sha256": "f650295e3d0c0a6b5931cf4fc30f25b261efd838dd2be0ff9654d0e3bc2caf25",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "St. Christopher",
       "story": {
@@ -1457,7 +1553,23 @@
           "bibleVerseEnd": 2
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:009:midi:462",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/462.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/462.mid",
+          "sizeBytes": 27090,
+          "durationMs": 172507,
+          "sha256": "66bb9f33204cc93845076edac7c7cf3715aa7c99d98d53acaf079e894dd8a7b2",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Assurance",
       "story": {
@@ -1820,7 +1932,23 @@
           "bibleVerseEnd": 16
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:015:midi:269",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/269.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/269.mid",
+          "sizeBytes": 18995,
+          "durationMs": 131721,
+          "sha256": "7ba5337bf8a6833f5e37119b831dc5c7447aebea6235aa84c9b6a1284110b812",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Roh Kudus ini berasal dari sekitar tahun 1707. Lagu ini terkait dengan berita Firman Tuhan dalam Matthew 3:16.",
@@ -1883,7 +2011,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:016:midi:071",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/071.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/071.mid",
+          "sizeBytes": 21947,
+          "durationMs": 129148,
+          "sha256": "a1175afab87b9355df495cc4a92379bd90ee6be88963dea8d8b6e75abd94e4e0",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Italian Hymn",
       "story": {
@@ -2153,7 +2297,23 @@
           "bibleVerseEnd": 3
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:021:midi:051",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/051.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/051.mid",
+          "sizeBytes": 33060,
+          "durationMs": 215444,
+          "sha256": "1348b7869ea7ea72f96c2c44847161080dbdac22f65574eae76a7e041c3a7f7c",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Chautauqua",
       "story": {
@@ -2411,7 +2571,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:026:midi:240",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/240.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/240.mid",
+          "sizeBytes": 22874,
+          "durationMs": 151353,
+          "sha256": "b668779ef9e0c410306001900dac5433ffbc11251e39202e3f16570f7dda8aa1",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Crusader's Hymn (St. Elizabeth)",
       "story": {
@@ -2492,7 +2668,23 @@
           "bibleVerseEnd": 36
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:027:midi:304",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/304.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/304.mid",
+          "sizeBytes": 19425,
+          "durationMs": 129436,
+          "sha256": "af2a3298a49286cd6af7fc4331fca2efc1cdbca7eedc48d647e73a4e8da2ce92",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "St. Catherine",
       "story": {
@@ -2672,7 +2864,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:031:midi:482",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/482.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/482.mid",
+          "sizeBytes": 14927,
+          "durationMs": 96980,
+          "sha256": "d38bcb5bb7e76bccfede4c94ba9bb21a167d0a036e1f95f140dcecc3e8e0ac6d",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Posen",
       "story": {
@@ -2753,7 +2961,23 @@
           "bibleVerseEnd": null
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:032:midi:493",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/493.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/493.mid",
+          "sizeBytes": 29998,
+          "durationMs": 188165,
+          "sha256": "4289a489659a8473b5c51cb3d08c48018427ef5ce416f74cd1114bb143549c9d",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Kehidupan Kristen ini digubah syair sekaligus melodinya oleh Richard Blanchard, berasal dari sekitar tahun 1959. Lagu ini terkait dengan berita Firman Tuhan dalam John 4.",
@@ -3183,7 +3407,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:040:midi:572",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/572.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/572.mid",
+          "sizeBytes": 33497,
+          "durationMs": 206656,
+          "sha256": "19aa2c48eccab990ab303389d47e1dc41d3ee810a4201c83e2fed5137588607c",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Barnard",
       "story": {
@@ -3247,7 +3487,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:041:midi:121",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/121.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/121.mid",
+          "sizeBytes": 22834,
+          "durationMs": 151716,
+          "sha256": "97f993fce7c6d9577650b5faa321b650ec2aff333ba530c2cbf37abaaf4b1553",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Yesus Kristus · Kelahiran Kristus ini ditulis syairnya oleh American Negro Spiritual, diberi melodi oleh American Negro Spritual, berasal dari sekitar tahun 1907.",
@@ -3365,7 +3621,23 @@
           "bibleVerseEnd": 23
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:043:midi:100",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/100.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/100.mid",
+          "sizeBytes": 30980,
+          "durationMs": 218599,
+          "sha256": "5d176ae8e395ad7f08b20faf51e1da04bb460edb7c6ff4555ddd80b356d6808f",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Faithfulness",
       "story": {
@@ -3880,7 +4152,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:053:midi:251",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/251.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/251.mid",
+          "sizeBytes": 38838,
+          "durationMs": 206224,
+          "sha256": "e5adfae26bf03fe5f65da0a5d34cd9e4e8f51ede0fcde8ec93a70910356a05fb",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Ackley",
       "story": {
@@ -3944,7 +4232,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:054:midi:567",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/567.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/567.mid",
+          "sizeBytes": 19893,
+          "durationMs": 144933,
+          "sha256": "f5ba994f1280ca13dadaf2f025f8b1dc7d29b6156ac59da3fce51c39d611bfdd",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Adelaide",
       "story": {
@@ -4681,7 +4985,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:069:midi:442",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/442.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/442.mid",
+          "sizeBytes": 41596,
+          "durationMs": 192936,
+          "sha256": "f370353511d8e8631a17c8f171ca911b6e092dad4773a04cce036f208b48313d",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Bonnie Eloise",
       "story": {
@@ -4762,7 +5082,23 @@
           "bibleVerseEnd": 12
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:070:midi:511",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/511.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/511.mid",
+          "sizeBytes": 31289,
+          "durationMs": 170104,
+          "sha256": "bf2a8d7fb9493dfcf76605c060a7380a26c3df0f744fed39aa6300d55aeeb64d",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "El Nathan",
       "story": {
@@ -5099,7 +5435,23 @@
           "bibleVerseEnd": 3
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:076:midi:151",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/151.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/151.mid",
+          "sizeBytes": 14534,
+          "durationMs": 90918,
+          "sha256": "c9d752644bc3d78971c5e2a7f61431274a90068efebce86a6b6bba3b486d26b2",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Yesus Kristus ini ditulis syairnya oleh American White Spiritual, diberi melodi oleh American White Spritual, berasal dari sekitar tahun 1955. Lagu ini terkait dengan berita Firman Tuhan dalam Isaiah 63:3.",
@@ -5219,7 +5571,23 @@
           "bibleVerseEnd": 21
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:078:midi:311",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/311.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/311.mid",
+          "sizeBytes": 28852,
+          "durationMs": 172939,
+          "sha256": "80484976d9b90f9a6bb1b789d668828ae93aacf87ef7339891eaa0c2a001b833",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Like Jesus",
       "story": {
@@ -5331,7 +5699,23 @@
           "bibleVerseEnd": 7
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:080:midi:484",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/484.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/484.mid",
+          "sizeBytes": 21407,
+          "durationMs": 141805,
+          "sha256": "ad8203222efd8486e71eedeea015fa77f7d642219bf4a84f0f30d9438927f3c1",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Rutherford",
       "story": {
@@ -5564,7 +5948,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:084:midi:426",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/426.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/426.mid",
+          "sizeBytes": 26607,
+          "durationMs": 157032,
+          "sha256": "30f51f93534302552c12c14b2a172b2ac0354dbb76cfe50ac45085d4242afe00",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Doktrin & Pengharapan · Kehidupan Kekal ini digubah syair sekaligus melodinya oleh W. C Poole, berasal dari sekitar tahun 1915.",
@@ -5682,7 +6082,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:086:midi:343",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/343.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/343.mid",
+          "sizeBytes": 26369,
+          "durationMs": 174451,
+          "sha256": "7168c33d543dec435599046e82861944f4a3f1175dd4551a9fdae29198bd416f",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Injil & Keselamatan ini digubah syair sekaligus melodinya oleh Philip P. Bliss, berasal dari sekitar tahun 1876.",
@@ -5816,7 +6232,23 @@
           "bibleVerseEnd": 22
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:088:midi:310",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/310.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/310.mid",
+          "sizeBytes": 24321,
+          "durationMs": 137860,
+          "sha256": "381416f20bfb7fd791f5373f4c81a8a9b5eaf673e22a4be068da432786f08578",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Injil & Keselamatan · Penyerahan Diri ini digubah syair sekaligus melodinya oleh Robert Harkness, berasal dari sekitar tahun 1902. Lagu ini terkait dengan berita Firman Tuhan dalam Hebrews 10:22.",
@@ -6315,7 +6747,23 @@
           "bibleVerseEnd": null
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:097:midi:487",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/487.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/487.mid",
+          "sizeBytes": 25534,
+          "durationMs": 171120,
+          "sha256": "6793b080c301f89da4c207730de756989d1b7bafab2c127ba97c1ef511de87ea",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Garden",
       "story": {
@@ -6388,7 +6836,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:098:midi:593",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/593.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/593.mid",
+          "sizeBytes": 23087,
+          "durationMs": 190219,
+          "sha256": "9f9a790b2f101efb73a9c50026c6d67b0f9cb808d61aab28ea994031104fc91c",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Jones",
       "story": {
@@ -6691,7 +7155,23 @@
           "bibleVerseEnd": null
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:104:midi:039",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/039.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/039.mid",
+          "sizeBytes": 15848,
+          "durationMs": 91284,
+          "sha256": "06d1907938d71e49b1badcdf65a7b836353e8b063e06939366fa46b82565ed97",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Mear",
       "story": {
@@ -6818,7 +7298,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:106:midi:185",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/185.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/185.mid",
+          "sizeBytes": 28521,
+          "durationMs": 180889,
+          "sha256": "6397c269c5f125b137e4c99670b58780f35629f2975449c2427d2c773a8022a6",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Elizabeth",
       "story": {
@@ -6983,7 +7479,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:109:midi:213",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/213.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/213.mid",
+          "sizeBytes": 24793,
+          "durationMs": 143495,
+          "sha256": "1f79b778ccf7e3e9d260bc3f6d332069af7753b53c1990cf0d09ca8589565141",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Yesus Kristus · Kedatangan Kedua ini digubah syair sekaligus melodinya oleh Jessie E. Strout, berasal dari sekitar tahun 1872.",
@@ -7147,7 +7659,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:112:midi:403",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/403.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/403.mid",
+          "sizeBytes": 13865,
+          "durationMs": 118262,
+          "sha256": "06a4d71e1d2cb3112ac0805faed280a6b7c2b9b1aed1fde9bf97993206a54d63",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Doktrin & Pengharapan · Perjamuan Kudus ini ditulis syairnya oleh American Negro Spiritual, berasal dari sekitar tahun 1978.",
@@ -7281,7 +7809,23 @@
           "bibleVerseEnd": 35
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:114:midi:316",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/316.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/316.mid",
+          "sizeBytes": 27225,
+          "durationMs": 174552,
+          "sha256": "bc296c4a6c42b668bee2d0569cc6db9a93bba125a2f011c5a9c6cc35c80c5712",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Aurelia",
       "story": {
@@ -7754,7 +8298,23 @@
           "bibleVerseEnd": 11
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:122:midi:321",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/321.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/321.mid",
+          "sizeBytes": 29090,
+          "durationMs": 179921,
+          "sha256": "19c549a581ba6d19b7b24cd94617e10e28dc61b8325a92d4189f37a469a099ad",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Gordon",
       "story": {
@@ -7931,7 +8491,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:125:midi:052",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/052.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/052.mid",
+          "sizeBytes": 9735,
+          "durationMs": 77354,
+          "sha256": "5bc17bf49c50da567a1125cb3b7a0e1ecc0ae7d0bf22c04c25dbc773d9ad93d2",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Merrial",
       "story": {
@@ -7993,7 +8569,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:126:midi:319",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/319.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/319.mid",
+          "sizeBytes": 22182,
+          "durationMs": 186478,
+          "sha256": "50cf66566194c2026b5d0e15cbffb06e3d0ad452a3c7c9b31da4f05a36a878be",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Injil & Keselamatan · Penyerahan Diri ini digubah syair sekaligus melodinya oleh American Negro Spiritual, berasal dari sekitar tahun 1756.",
@@ -8319,7 +8911,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:132:midi:245",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/245.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/245.mid",
+          "sizeBytes": 28369,
+          "durationMs": 180210,
+          "sha256": "c237df99143698cb4d85f35f72ba5c79993ba1751aeb62d787dc19d100b60095",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Yesus Kristus ini digubah syair sekaligus melodinya oleh Eliza E. Hewitt, berasal dari sekitar tahun 1887.",
@@ -8523,7 +9131,23 @@
           "bibleVerseEnd": 3
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:135:midi:507",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/507.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/507.mid",
+          "sizeBytes": 37374,
+          "durationMs": 227965,
+          "sha256": "741f390855cddf699a7143260379048a5837b0ce7584dd1ace100224542a429d",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Whittle",
       "story": {
@@ -8595,7 +9219,23 @@
           "bibleVerseEnd": 11
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:136:midi:321",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/321.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/321.mid",
+          "sizeBytes": 29090,
+          "durationMs": 179921,
+          "sha256": "19c549a581ba6d19b7b24cd94617e10e28dc61b8325a92d4189f37a469a099ad",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Gordon",
       "story": {
@@ -8659,7 +9299,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:137:midi:495",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/495.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/495.mid",
+          "sizeBytes": 23419,
+          "durationMs": 176498,
+          "sha256": "65fcf15c7072e98b63be977f598db7b3d810c4231e8ab1df2d20d9396067f80b",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "McAfee",
       "story": {
@@ -8786,7 +9442,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:139:midi:382",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/382.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/382.mid",
+          "sizeBytes": 20656,
+          "durationMs": 137117,
+          "sha256": "b3fdd67a5d6d899ffc96f3116f2b15e767e97c115995c2da17f86392c97594b6",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Ellacombe / Mendebas",
       "story": {
@@ -8850,7 +9522,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:140:midi:602",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/602.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/602.mid",
+          "sizeBytes": 39049,
+          "durationMs": 202824,
+          "sha256": "f479c1fb5276a74bcc78f491e5a799830498fc779c4b24258858b07ea5575ec2",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Be Faithful",
       "story": {
@@ -8921,7 +9609,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:141:midi:326",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/326.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/326.mid",
+          "sizeBytes": 21748,
+          "durationMs": 147480,
+          "sha256": "d84cb7c9eb75fabe8e308b724b9bd00988e5b55579c01040f807064a023e9c21",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": []
     },
     {
@@ -9247,7 +9951,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:147:midi:672",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/672.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/672.mid",
+          "sizeBytes": 7551,
+          "durationMs": 68450,
+          "sha256": "8fbda3acfc4b243cdbc3037e89b866d06ef047df83775019867a137b22824ce5",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Iverson",
       "story": {
@@ -9360,7 +10080,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:149:midi:612",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/612.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/612.mid",
+          "sizeBytes": 37146,
+          "durationMs": 226826,
+          "sha256": "b465dd58294c7819fbcc3a4f021c49f2e3fe4a9b6b166aba82dedcccbde80515",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "St. Gertrude",
       "story": {
@@ -9441,7 +10177,23 @@
           "bibleVerseEnd": 18
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:150:midi:326",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/326.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/326.mid",
+          "sizeBytes": 21748,
+          "durationMs": 147480,
+          "sha256": "d84cb7c9eb75fabe8e308b724b9bd00988e5b55579c01040f807064a023e9c21",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Scott",
       "story": {
@@ -9719,7 +10471,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:155:midi:330",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/330.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/330.mid",
+          "sizeBytes": 23477,
+          "durationMs": 146174,
+          "sha256": "cf94767a72266ccdf83e3a09f3c893b65f2a5d4ed550925dad234ea92c20ce8a",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Hendon / Patmos",
       "story": {
@@ -9929,7 +10697,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:159:midi:545",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/545.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/545.mid",
+          "sizeBytes": 24658,
+          "durationMs": 145432,
+          "sha256": "def22ea932eeefe7d4364166d3d1f8b7c0a5b7a99f2e5ea35cef0e3416d9b1f7",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": []
     },
     {
@@ -9992,7 +10776,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:160:midi:545",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/545.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/545.mid",
+          "sizeBytes": 24658,
+          "durationMs": 145432,
+          "sha256": "def22ea932eeefe7d4364166d3d1f8b7c0a5b7a99f2e5ea35cef0e3416d9b1f7",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": []
     },
     {
@@ -10063,7 +10863,23 @@
           "bibleVerseEnd": 1
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:161:midi:432",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/432.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/432.mid",
+          "sizeBytes": 33486,
+          "durationMs": 175649,
+          "sha256": "bf473b3e73b5cb63f9b6d505a26028cc5c1aea1e93f2eac02de577906f338750",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Doktrin & Pengharapan · Kehidupan Kekal ini digubah syair sekaligus melodinya oleh Robert Lowry, berasal dari sekitar tahun 1864. Lagu ini terkait dengan berita Firman Tuhan dalam Revelation 22:1.",
@@ -10309,7 +11125,23 @@
           "bibleVerseEnd": 26
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:165:midi:195",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/195.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/195.mid",
+          "sizeBytes": 29855,
+          "durationMs": 153424,
+          "sha256": "3729644d119083bd6c4fd552816e980c58e2e4bd139a8cbb28c2111806885338",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Showers of Blessing",
       "story": {
@@ -10438,7 +11270,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:167:midi:578",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/578.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/578.mid",
+          "sizeBytes": 24703,
+          "durationMs": 170608,
+          "sha256": "a8e34c9d060271c9ed6dd0b4aeb979aea7b008bbf2686074a193ef57b356d0b1",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Kehidupan Kristen ini digubah syair sekaligus melodinya oleh E. Margaret Clarkson, berasal dari sekitar tahun 1973.",
@@ -10562,7 +11410,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:169:midi:518",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/518.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/518.mid",
+          "sizeBytes": 32024,
+          "durationMs": 135916,
+          "sha256": "9a2a416f994d370483c4ea4f0b7e54e1be95b8c185af75488b69319be06e6eba",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Promises",
       "story": {
@@ -10635,7 +11499,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:170:midi:428",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/428.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/428.mid",
+          "sizeBytes": 26009,
+          "durationMs": 149639,
+          "sha256": "4e0b17b40681d23c4ae54d23742a1c32580721e88308768473bde1cdc300c132",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Sweet By and By",
       "story": {
@@ -10748,7 +11628,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:172:midi:262",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/262.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/262.mid",
+          "sizeBytes": 15182,
+          "durationMs": 118709,
+          "sha256": "dbe5d39867259f3f0b2fc2b2e5905e54b17b1c9e5f256105d599cdd5c231f6e1",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": []
     },
     {
@@ -10802,7 +11698,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:173:midi:627",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/627.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/627.mid",
+          "sizeBytes": 14790,
+          "durationMs": 97365,
+          "sha256": "91c98f31582ca25fb4d42847bd97740a3627ce62bbbbdfa3511eb40bafd00b61",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": []
     },
     {
@@ -10903,7 +11815,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:175:midi:474",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/474.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/474.mid",
+          "sizeBytes": 27593,
+          "durationMs": 177424,
+          "sha256": "f948848c3495f57c84a69b7c7a6eae95594a2bf1db035d176e766fc07013a842",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Precious Name",
       "story": {
@@ -11180,7 +12108,23 @@
           "bibleVerseEnd": 1
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:180:midi:336",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/336.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/336.mid",
+          "sizeBytes": 45873,
+          "durationMs": 261303,
+          "sha256": "26f1bc00d20cb90a4abae2a58b6e3b648ad8b5a324d7038bcd3ff4f9e7d8cb61",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Cleansing Fountain",
       "story": {
@@ -11356,7 +12300,23 @@
           "bibleVerseEnd": 16
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:183:midi:159",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/159.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/159.mid",
+          "sizeBytes": 31502,
+          "durationMs": 187478,
+          "sha256": "25b79c6e29afa64706332a3d0504bede098631018752f4a8d2035cd3e0a63023",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Old Rugged Cross",
       "story": {
@@ -11421,7 +12381,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:184:midi:289",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/289.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/289.mid",
+          "sizeBytes": 21755,
+          "durationMs": 143558,
+          "sha256": "af9afa35e5141de9972d30c084fd57ca9eb1be63cf6f8d44a15591b54fd7eb55",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": []
     },
     {
@@ -11632,7 +12608,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:188:midi:092",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/092.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/092.mid",
+          "sizeBytes": 21029,
+          "durationMs": 132274,
+          "sha256": "1897278df8eb886cee7b987f065109f2fa575919c7c92bf298bd1ec3d0cb3640",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Terra Beata",
       "story": {
@@ -11768,7 +12760,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:190:midi:290",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/290.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/290.mid",
+          "sizeBytes": 25874,
+          "durationMs": 185712,
+          "sha256": "a6db8c9325f874f848f5cc43e2026f4d54580211dca8eee36d9395cce9ebd6ae",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Lemmel",
       "story": {
@@ -11999,7 +13007,23 @@
           "bibleVerseEnd": 6
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:194:midi:008",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/008.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/008.mid",
+          "sizeBytes": 17866,
+          "durationMs": 101399,
+          "sha256": "7797caec8ab7a4245b8f73862bf818b418430deb8da2d830b4c1a4410683fdcd",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Kremser",
       "story": {
@@ -12057,7 +13081,23 @@
           "bibleVerseEnd": 13
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:195:midi:214",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/214.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/214.mid",
+          "sizeBytes": 26863,
+          "durationMs": 172912,
+          "sha256": "32b2bb71f4e7f35fb58f5fab9bf8fd10821f6aed641b1803d2ad414713141114",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "General Conference",
       "story": {
@@ -12302,7 +13342,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:199:midi:422",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/422.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/422.mid",
+          "sizeBytes": 37601,
+          "durationMs": 186198,
+          "sha256": "5d04ca29d33b8eff402f857c65752a70e4020903274acabf12c0f90ea3987b79",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": []
     },
     {
@@ -12426,7 +13482,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:201:midi:469",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/469.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/469.mid",
+          "sizeBytes": 27578,
+          "durationMs": 135467,
+          "sha256": "449ebd44399188ef27b50ddbe0a1c0783eccaaccdb88510fae5296caff123375",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": []
     },
     {
@@ -12480,7 +13552,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:202:midi:499",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/499.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/499.mid",
+          "sizeBytes": 24061,
+          "durationMs": 149171,
+          "sha256": "16b2d31ee85017fa3957768ef656c6eeea063be01aaab44457481b320ec66f47",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Converse",
       "story": {
@@ -12660,7 +13748,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:205:midi:633",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/633.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/633.mid",
+          "sizeBytes": 29646,
+          "durationMs": 175835,
+          "sha256": "11d70942bb19409b3901efd5c85bb4beef0a03d962b390e8610b21a1e61e6f00",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Heaven",
       "story": {
@@ -12923,7 +14027,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:210:midi:438",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/438.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/438.mid",
+          "sizeBytes": 36011,
+          "durationMs": 145946,
+          "sha256": "a7b82fb325346681b3be362c5f5d6db18ee91db1ff4ce9213a97fc519149d75c",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Warisan Advent ini berasal dari sekitar tahun 1843.",
@@ -13161,7 +14281,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "ays:214:midi:189",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/189.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/189.mid",
+          "sizeBytes": 31643,
+          "durationMs": 200060,
+          "sha256": "74234b0148091987b28a27b68a5ce3aafd56fbc77b44a97ad846d14b0abe92f8",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Yesus Kristus ini digubah syair sekaligus melodinya oleh Thoro Harris, berasal dari sekitar tahun 1931.",

@@ -9,8 +9,8 @@
     "publisher": "Indonesia Publishing House (IPH)",
     "copyrightNotice": "© Indonesia Publishing House (IPH)",
     "attribution": "Lagu Sion Edisi Lengkap — Hak cipta milik Indonesia Publishing House (IPH). Digunakan dengan izin resmi.",
-    "revision": "2026.12.09-r6",
-    "updatedAt": "2026-12-09T09:30:00Z",
+    "revision": "2026.12.09-r7",
+    "updatedAt": "2026-12-09T23:45:00Z",
     "license": {
       "status": "LICENSED",
       "holder": "Indonesia Publishing House (IPH)",
@@ -15037,6 +15037,21 @@
           "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/partitur/lseb/095.jpg",
           "sizeBytes": 190967,
           "sha256": "79f151c7b789684a31e7d2df5986436b968aef585219e1dd84a17ebac80e7876"
+        },
+        {
+          "mediaId": "lseb:095:midi:205",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/205.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/205.mid",
+          "sizeBytes": 31157,
+          "durationMs": 179743,
+          "sha256": "e99e064a7f7c239390ff825034776a9b24b575f14b7a40eb8362264fa47f4a37",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
         }
       ],
       "timings": [],
@@ -23873,6 +23888,21 @@
           "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/partitur/lseb/151.jpg",
           "sizeBytes": 247172,
           "sha256": "ad67ea13fbe4bf705deb7baef4b5b113d1683a12ad656fa71464073fb74e9266"
+        },
+        {
+          "mediaId": "lseb:151:midi:192",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/192.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/192.mid",
+          "sizeBytes": 27765,
+          "durationMs": 178278,
+          "sha256": "6b11cb2196325336a2196962c56586c2488c4df1876678a0dd4ef1a094a2df4b",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
         }
       ],
       "timings": [],
@@ -28315,6 +28345,21 @@
           "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/partitur/lseb/182.jpg",
           "sizeBytes": 194850,
           "sha256": "b1d6d2b6a18b2ea129c83a8eeb3686e47eec6fe85ae94e3f5958083f6c055766"
+        },
+        {
+          "mediaId": "lseb:182:midi:244",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/244.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/244.mid",
+          "sizeBytes": 24128,
+          "durationMs": 133164,
+          "sha256": "75d915cb7027b505c7cad4be6c964f2770554ea9925c9ebd4571bb6d8b847410",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
         }
       ],
       "timings": [],
@@ -38482,6 +38527,21 @@
           "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/partitur/lseb/251.jpg",
           "sizeBytes": 190007,
           "sha256": "a82c8e12be87abe7d717905c3b703a4f2b28c247c2ae1b18b9de153e3a9ebc14"
+        },
+        {
+          "mediaId": "lseb:251:midi:326",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/326.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/326.mid",
+          "sizeBytes": 21748,
+          "durationMs": 147480,
+          "sha256": "d84cb7c9eb75fabe8e308b724b9bd00988e5b55579c01040f807064a023e9c21",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
         }
       ],
       "timings": [],
@@ -45943,6 +46003,21 @@
           "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/partitur/lseb/310.jpg",
           "sizeBytes": 189375,
           "sha256": "63ca7a608f37b3e0bc6b142d68cbf89b3109cb7bca3604413eec8e2f2dbfde63"
+        },
+        {
+          "mediaId": "lseb:310:midi:280",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/280.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/280.mid",
+          "sizeBytes": 33199,
+          "durationMs": 181361,
+          "sha256": "ec8670245d3e7208db350531e7964381c040f681bdf46e9e509139f677ca2f6f",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
         }
       ],
       "timings": [],
@@ -49342,6 +49417,21 @@
           "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/partitur/lseb/337.jpg",
           "sizeBytes": 162416,
           "sha256": "13317317f5d7b53cb81806ffd034d08ef779cb4e1d4cdda2fb5ca9d946f7dfc5"
+        },
+        {
+          "mediaId": "lseb:337:midi:377",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/377.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/377.mid",
+          "sizeBytes": 18240,
+          "durationMs": 113620,
+          "sha256": "0b0818f110b11ca333486a096d954c905ea602260a16a9e5b74a107a5a09b094",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
         }
       ],
       "timings": [],
@@ -53286,6 +53376,21 @@
           "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/partitur/lseb/367.jpg",
           "sizeBytes": 225123,
           "sha256": "656732d9aef6f79fcecb66d3c70d5912b6da022d10faa130aeb2a2e042139a5f"
+        },
+        {
+          "mediaId": "lseb:367:midi:428",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/428.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/428.mid",
+          "sizeBytes": 26009,
+          "durationMs": 149639,
+          "sha256": "4e0b17b40681d23c4ae54d23742a1c32580721e88308768473bde1cdc300c132",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
         }
       ],
       "timings": [],
@@ -54825,6 +54930,21 @@
           "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/partitur/lseb/379.jpg",
           "sizeBytes": 191489,
           "sha256": "87e7cb59e486bbb6a795f4480e0a7f407eb86b9f2cee6a3b4ee1c364ac10d689"
+        },
+        {
+          "mediaId": "lseb:379:midi:211",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/211.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/211.mid",
+          "sizeBytes": 22732,
+          "durationMs": 125638,
+          "sha256": "5b7dacb5854ead92a484fd50d589c616d74478268a1251ade7676beee27ece4b",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
         }
       ],
       "timings": [],
@@ -55556,6 +55676,21 @@
           "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/partitur/lseb/384.jpg",
           "sizeBytes": 178731,
           "sha256": "fc7b27a36f8ace12be7168ef65eb9b9a9f111960e4f9195622a1a91b29ec21aa"
+        },
+        {
+          "mediaId": "lseb:384:midi:444",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/444.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/444.mid",
+          "sizeBytes": 25032,
+          "durationMs": 115411,
+          "sha256": "557ea721a969dce4ca007a4316cd0e12e7262a1cd557101b62c4a3e9acfb537e",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
         }
       ],
       "timings": [],
@@ -57106,6 +57241,21 @@
           "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/partitur/lseb/395.jpg",
           "sizeBytes": 252587,
           "sha256": "1a5e5c3d9a59823b8646fc1c8be9891cc035556923572a4013a66cbecf642ff8"
+        },
+        {
+          "mediaId": "lseb:395:midi:463",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/463.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/463.mid",
+          "sizeBytes": 10789,
+          "durationMs": 104908,
+          "sha256": "260a1ecfe8c40eed20a7dd6300778c96be1cebafe950b2d3dc300e6c65bd53b3",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
         }
       ],
       "timings": [],
@@ -64593,6 +64743,21 @@
           "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/partitur/lseb/448.jpg",
           "sizeBytes": 213660,
           "sha256": "8afc505297dffee88a0b07bd483e981ce9832446099488a71ecda37b4d27e30a"
+        },
+        {
+          "mediaId": "lseb:448:midi:528",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/528.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/528.mid",
+          "sizeBytes": 33864,
+          "durationMs": 165901,
+          "sha256": "0f345cacc2df6facce31bc668f8b75363d1021cd0072c67bba4e671b278421d7",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
         }
       ],
       "timings": [],
@@ -69621,6 +69786,21 @@
           "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/partitur/lseb/482.jpg",
           "sizeBytes": 213744,
           "sha256": "94fe8ef22cfe27e2770f424e66674701933470f387607de1cb77e167ed8ea060"
+        },
+        {
+          "mediaId": "lseb:482:midi:599",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/599.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/599.mid",
+          "sizeBytes": 25128,
+          "durationMs": 182071,
+          "sha256": "4f96683f480000be7d84169067764d9d53c98b966266c299bd58fd6ed7ef9b12",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
         }
       ],
       "timings": [],

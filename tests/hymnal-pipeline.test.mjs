@@ -26,7 +26,7 @@ test('build-hymnal validates and builds authorized LSEB, LSEL, Pelangi Kasih, SD
     assert.equal(byCode.pk.songCount, 305);
     assert.equal(byCode.pk.capabilities.notation, false);
     assert.equal(byCode.pk.capabilities.vocalAudio, false);
-    assert.equal(byCode.pk.capabilities.instrumentalAudio, false);
+    assert.equal(byCode.pk.capabilities.instrumentalAudio, true);
 
     assert.equal(byCode.hymnal.songCount, 695);
     assert.equal(byCode.hymnal.capabilities.notation, false);
@@ -36,7 +36,7 @@ test('build-hymnal validates and builds authorized LSEB, LSEL, Pelangi Kasih, SD
     assert.equal(byCode.ays.songCount, 214);
     assert.equal(byCode.ays.capabilities.notation, false);
     assert.equal(byCode.ays.capabilities.vocalAudio, false);
-    assert.equal(byCode.ays.capabilities.instrumentalAudio, false);
+    assert.equal(byCode.ays.capabilities.instrumentalAudio, true);
 
     assert.equal(fs.existsSync(path.join(tmpOut, 'manifest.json')), true);
     assert.equal(fs.existsSync(path.join(tmpOut, 'license-index.json')), true);

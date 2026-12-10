@@ -9,8 +9,8 @@
     "publisher": "Indonesia Publishing House (IPH)",
     "copyrightNotice": "© Indonesia Publishing House (IPH)",
     "attribution": "Pelangi Kasih — Hak cipta milik Indonesia Publishing House (IPH). Digunakan dengan izin resmi.",
-    "revision": "2026.12.09-r6",
-    "updatedAt": "2026-12-09T09:30:00Z",
+    "revision": "2026.12.09-r7",
+    "updatedAt": "2026-12-09T23:45:00Z",
     "license": {
       "status": "LICENSED",
       "holder": "Indonesia Publishing House (IPH)",
@@ -2436,7 +2436,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:029:midi:687",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/687.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/687.mid",
+          "sizeBytes": 5729,
+          "durationMs": 50974,
+          "sha256": "5ef9120fa9de1b714146970006142433f5bc65c63b777bea64f4fa73747f6d9a",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Quam Dilecta",
       "story": {
@@ -3193,7 +3209,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:041:midi:690",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/690.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/690.mid",
+          "sizeBytes": 6180,
+          "durationMs": 42477,
+          "sha256": "4052f628f13902af344d14b81b7936a38be71825568191a6f98bf1ef9ca6a971",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Benediction",
       "story": {
@@ -3494,7 +3526,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:046:midi:249",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/249.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/249.mid",
+          "sizeBytes": 31077,
+          "durationMs": 159842,
+          "sha256": "eb3984ebc1c44795a82b568dbf91a7c864338cf72a19b6ea1786a859914dfc86",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Yesus Kristus ini digubah syair sekaligus melodinya oleh Fanny J. Crosby, berasal dari sekitar tahun 1869. Lagu ini dikenal dengan judul asli 'Praise Him, Praise Him'.",
@@ -4418,7 +4466,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:061:midi:668",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/668.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/668.mid",
+          "sizeBytes": 7105,
+          "durationMs": 61182,
+          "sha256": "d6398ad750049eff676265dffb8177664b2725623693023ea64fd5c711f5fea7",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Tanggapan Ibadah ini digubah syair sekaligus melodinya oleh George Whelpton, berasal dari sekitar tahun 1870. Lagu ini dikenal dengan judul asli 'O Thou Who Hearest Every'.",
@@ -4475,7 +4539,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:062:midi:684",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/684.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/684.mid",
+          "sizeBytes": 3977,
+          "durationMs": 39770,
+          "sha256": "d75e9bb5a0edd03ef9f17275ad54c51e98a8febb0867b6c448e374484c83ed3a",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Tanggapan Ibadah ini digubah syair sekaligus melodinya oleh Frederick A. Jackson, berasal dari sekitar tahun 1930. Lagu ini dikenal dengan judul asli 'Hear Our Prayer, O Lord'.",
@@ -4585,7 +4665,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:064:midi:693",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/693.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/693.mid",
+          "sizeBytes": 4402,
+          "durationMs": 43312,
+          "sha256": "fc9de1a2b0a6efa9b60dad7857531305ea2c5ce2ad605d2694ae9a8364c5be95",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Tanggapan Ibadah ini digubah syair sekaligus melodinya oleh Arr. From Felix Mendelssohn, berasal dari sekitar tahun 1846. Lagu ini dikenal dengan judul asli 'Almighty Father'.",
@@ -4642,7 +4738,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:065:midi:672",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/672.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/672.mid",
+          "sizeBytes": 7551,
+          "durationMs": 68450,
+          "sha256": "8fbda3acfc4b243cdbc3037e89b866d06ef047df83775019867a137b22824ce5",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Iverson",
       "story": {
@@ -4700,7 +4812,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:066:midi:670",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/670.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/670.mid",
+          "sizeBytes": 5370,
+          "durationMs": 36175,
+          "sha256": "285f368701e18ae7da1605e28827665d5cccd489152d136a1799a60b45886038",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Schumann",
       "story": {
@@ -5242,7 +5370,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:075:midi:635",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/635.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/635.mid",
+          "sizeBytes": 20096,
+          "durationMs": 109687,
+          "sha256": "b65d7fff724b9774dd69f6f88beec5ab5be582d8cb54a1770a9b9c5831727b37",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Kehidupan Kristen · Penatalayanan ini digubah syair sekaligus melodinya oleh Albert F. Bayly. Lagu ini dikenal dengan judul asli 'Lord Of All Good'.",
@@ -6546,7 +6690,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:093:midi:681",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/681.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/681.mid",
+          "sizeBytes": 5998,
+          "durationMs": 38532,
+          "sha256": "893a38eef75c1177ece099fd51388e3327db09b4cb1d5a815f9e33b19611997f",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Tanggapan Ibadah ini digubah syair sekaligus melodinya oleh Isaac Watts, berasal dari sekitar tahun 1719. Lagu ini dikenal dengan judul asli 'This Is The Day The Lord Hath Made'.",
@@ -7210,7 +7370,23 @@
           "bibleVerseEnd": null
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:102:midi:012",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/012.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/012.mid",
+          "sizeBytes": 22119,
+          "durationMs": 126152,
+          "sha256": "827b5299d46b6939d2436cd373eb4fcefbe31aa5ac2cde0ac903b9e949100aac",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Hymn to Joy",
       "story": {
@@ -7930,7 +8106,23 @@
           "bibleVerseEnd": null
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:113:midi:004",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/004.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/004.mid",
+          "sizeBytes": 24462,
+          "durationMs": 132839,
+          "sha256": "891c05891e7cebdff75c9b4a970266f3694525d0c13d81aec609f3ceab94e5a6",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Lauda Anima",
       "story": {
@@ -8182,7 +8374,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:117:midi:073",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/073.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/073.mid",
+          "sizeBytes": 27199,
+          "durationMs": 185233,
+          "sha256": "ae563e9454787bc098bfadeb8da0adf96b25efae07fe3934fc8a6e90f1638415",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Nicaea",
       "story": {
@@ -8613,7 +8821,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:123:midi:124",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/124.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/124.mid",
+          "sizeBytes": 19193,
+          "durationMs": 116835,
+          "sha256": "ede3cd9df2d620997f58cdb732a427042af618ea5c724f9bdec8519174f26875",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Yesus Kristus · Kelahiran Kristus ini digubah syair sekaligus melodinya oleh Little Children's Book, berasal dari sekitar tahun 1934. Lagu ini dikenal dengan judul asli 'Away In A Manger'.",
@@ -9636,7 +9860,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:138:midi:290",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/290.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/290.mid",
+          "sizeBytes": 25874,
+          "durationMs": 185712,
+          "sha256": "a6db8c9325f874f848f5cc43e2026f4d54580211dca8eee36d9395cce9ebd6ae",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Lemmel",
       "story": {
@@ -10634,7 +10874,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:152:midi:669",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/669.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/669.mid",
+          "sizeBytes": 10081,
+          "durationMs": 73785,
+          "sha256": "64688b64ca538984057e1c32041440a860e78f82e450610f8d6183f910b1b20e",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Choral Blessing",
       "story": {
@@ -10715,7 +10971,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:153:midi:579",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/579.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/579.mid",
+          "sizeBytes": 36014,
+          "durationMs": 119027,
+          "sha256": "9d19fa279bd5380158fd0d0056319da87b928fcd4a02dde41a1cd0c6a66fdd34",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Love at Home",
       "story": {
@@ -11270,7 +11542,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:162:midi:248",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/248.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/248.mid",
+          "sizeBytes": 22585,
+          "durationMs": 121285,
+          "sha256": "eb061eb186a42faccdf4d39144c397678b1135774b9420ac92992ca7a92cf5a1",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": []
     },
     {
@@ -11455,7 +11743,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:165:midi:456",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/456.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/456.mid",
+          "sizeBytes": 28250,
+          "durationMs": 139369,
+          "sha256": "47a79c260634010b817968d702940bfde53f4bbf8815d726d3c441241fe89477",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Himne pujian ini digubah syair sekaligus melodinya oleh Mrs. David J. Beattie. Lagu ini dikenal dengan judul asli 'I Have A Friend'.",
@@ -12257,7 +12561,23 @@
           "bibleVerseEnd": 17
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:177:midi:236",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/236.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/236.mid",
+          "sizeBytes": 21607,
+          "durationMs": 147314,
+          "sha256": "11ce9206cfc7dbb78e5c254a97d8113e21e3627f5bdc4491e3ef96788383f18a",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "I Love Thee",
       "story": {
@@ -12322,7 +12642,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:178:midi:248",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/248.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/248.mid",
+          "sizeBytes": 22585,
+          "durationMs": 121285,
+          "sha256": "eb061eb186a42faccdf4d39144c397678b1135774b9420ac92992ca7a92cf5a1",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Himne pujian ini digubah syair sekaligus melodinya oleh Frederick Whitefield. Lagu ini dikenal dengan judul asli 'Oh, How I Love Jesus'.",
@@ -12506,7 +12842,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:181:midi:623",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/623.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/623.mid",
+          "sizeBytes": 37804,
+          "durationMs": 209679,
+          "sha256": "6b3be4ff3b412d16be897671939d40f75c4431617318b96ba52d29a59e3da073",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Kehidupan Kristen · Perjalanan Iman ini digubah syair sekaligus melodinya oleh Grace Glen, berasal dari sekitar tahun 1886. Lagu ini dikenal dengan judul asli 'I Will Follow Thee'.",
@@ -14349,7 +14701,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:210:midi:350",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/350.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/350.mid",
+          "sizeBytes": 17269,
+          "durationMs": 113091,
+          "sha256": "6a8634abc133177bf86dd83ea17ae5afb8e31d437c6c076cbf2fa1f11395e9d9",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Dennis",
       "story": {
@@ -15034,7 +15402,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:220:midi:190",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/190.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/190.mid",
+          "sizeBytes": 19970,
+          "durationMs": 115755,
+          "sha256": "c7afe03f9b53d37fe69ec4d06328267542e999dd120c1822e795de0e329b0269",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "China (Bradbury)",
       "story": {
@@ -16815,7 +17199,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:245:midi:580",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/580.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/580.mid",
+          "sizeBytes": 21051,
+          "durationMs": 92561,
+          "sha256": "bf1472018108a3254a794d8283a8477fa1658f68efa1da6c6ed3dd6e87034cb8",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu kesaksian klasik yang berakar pada sabda Yesus dalam Matius 5:14-16 ('Kamu adalah terang dunia'). Dinyanyikan lintas generasi anak-anak dan pemuda sebagai tekad untuk memancarkan kasih Kristus ke mana pun mereka pergi.",
@@ -17033,7 +17433,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:248:midi:245",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/245.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/245.mid",
+          "sizeBytes": 28369,
+          "durationMs": 180210,
+          "sha256": "c237df99143698cb4d85f35f72ba5c79993ba1751aeb62d787dc19d100b60095",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Yesus Kristus ini digubah syair sekaligus melodinya oleh E. E. Hewitt, berasal dari sekitar tahun 1887. Lagu ini dikenal dengan judul asli 'More About Jesus'.",
@@ -18640,7 +19056,23 @@
       ],
       "credits": [],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:271:midi:213",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/213.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/213.mid",
+          "sizeBytes": 24793,
+          "durationMs": 143495,
+          "sha256": "1f79b778ccf7e3e9d260bc3f6d332069af7753b53c1990cf0d09ca8589565141",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Yesus Kristus · Kedatangan Kedua ini digubah syair sekaligus melodinya oleh Jessie E. Strout, berasal dari sekitar tahun 1872. Lagu ini dikenal dengan judul asli 'Jesus Is Coming'.",
@@ -18721,7 +19153,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:272:midi:216",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/216.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/216.mid",
+          "sizeBytes": 31147,
+          "durationMs": 139517,
+          "sha256": "f501020c45ca9ddfb0d899aa311517310be1495142de8ea42aa5908ae638913f",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "tuneName": "Roll Call",
       "story": {
@@ -19675,7 +20123,23 @@
         }
       ],
       "crossReferences": [],
-      "media": [],
+      "media": [
+        {
+          "mediaId": "pk:285:midi:678",
+          "mediaType": "INSTRUMENTAL",
+          "pageNumber": 1,
+          "mimeType": "audio/midi",
+          "url": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/hymnal-midi-v1/678.mid",
+          "fallbackUrl": "https://aiwerek-tech.github.io/sabatku-books/hymnal/midi/678.mid",
+          "sizeBytes": 6929,
+          "durationMs": 55371,
+          "sha256": "368f8abe1bfc55b876cefe0e3ccf28b04ad9a1391c2699b3129d8abd17eaa62c",
+          "mediaRevision": "v1",
+          "offlineAllowed": true,
+          "licenseStatus": "LICENSED",
+          "attribution": "SabatKu Worship Instrumental MIDI"
+        }
+      ],
       "timings": [],
       "story": {
         "storyId": "Lagu rohani bertema Tanggapan Ibadah ini digubah syair sekaligus melodinya oleh Sarum Primer, berasal dari sekitar tahun 1958. Lagu ini dikenal dengan judul asli 'God Be In My Head'.",
