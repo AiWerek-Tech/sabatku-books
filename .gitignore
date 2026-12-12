@@ -4,3 +4,7 @@ public/
 *.log
 __pycache__/
 *.pyc
+horizons/raw/
+horizons/dist/
+bibles/.cache/
+bibles/dist/

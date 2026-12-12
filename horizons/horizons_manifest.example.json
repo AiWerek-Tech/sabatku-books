@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-10T00:00:00Z",
+  "baseUrl": "https://github.com/AiWerek-Tech/sabatku-books/releases/download/sabatku-horizons-v1/",
+  "defaultFallbackId": "nusantara_dawn_01",
+  "scenes": [
+    {
+      "id": "papua_sogokmo_01",
+      "level": "district",
+      "titleId": "Perbukitan Sogokmo, Asotipo",
+      "titleEn": "Sogokmo Hills, Asotipo",
+      "locationLabel": "Sogokmo · Asotipo",
+      "file": "papua_sogokmo_01.webp",
+      "focalY": 0.42,
+      "credit": "Koleksi SabatKu",
+      "license": "Izin Resmi SabatKu",
+      "sourceUrl": "",
+      "match": {
+        "districts": ["sogokmo", "asotipo", "hubikosi"],
+        "regencies": ["jayawijaya"],
+        "provinces": ["papua pegunungan"],
+        "country": "ID",
+        "lat": -4.1150,
+        "lon": 138.9750,
+        "radiusKm": 35
+      }
+    },
+    {
+      "id": "papua_jayawijaya_01",
+      "level": "regency",
+      "titleId": "Lembah Baliem, Jayawijaya",
+      "titleEn": "Baliem Valley, Jayawijaya",
+      "locationLabel": "Lembah Baliem",
+      "file": "papua_jayawijaya_01.webp",
+      "focalY": 0.40,
+      "credit": "SabatKu Horizons",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "",
+      "match": {
+        "districts": ["wamena", "kurulu", "asotipo", "sogokmo"],
+        "regencies": ["jayawijaya", "tolikara", "lanny jaya", "yalimo"],
+        "provinces": ["papua pegunungan"],
+        "country": "ID",
+        "lat": -4.0989,
+        "lon": 138.9489,
+        "radiusKm": 160
+      }
+    },
+    {
+      "id": "papua_pegunungan_01",
+      "level": "province",
+      "titleId": "Pegunungan Tengah Papua",
+      "titleEn": "Central Papua Highlands",
+      "locationLabel": "Papua Pegunungan",
+      "file": "papua_pegunungan_01.webp",
+      "focalY": 0.38,
+      "credit": "SabatKu Horizons",
+      "license": "CC BY 4.0",
+      "sourceUrl": "",
+      "match": {
+        "districts": [],
+        "regencies": [],
+        "provinces": ["papua pegunungan"],
+        "country": "ID",
+        "lat": -4.0600,
+        "lon": 138.9500,
+        "radiusKm": 260
+      }
+    },
+    {
+      "id": "sulut_manado_01",
+      "level": "district",
+      "titleId": "Teluk Manado & Manado Tua",
+      "titleEn": "Manado Bay & Manado Tua",
+      "locationLabel": "Teluk Manado",
+      "file": "sulut_manado_01.webp",
+      "focalY": 0.44,
+      "credit": "SabatKu Horizons",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "",
+      "match": {
+        "districts": ["manado", "bunaken", "wenang", "malalayang"],
+        "regencies": ["manado"],
+        "provinces": ["sulawesi utara"],
+        "country": "ID",
+        "lat": 1.4748,
+        "lon": 124.8421,
+        "radiusKm": 45
+      }
+    },
+    {
+      "id": "sulut_minahasa_01",
+      "level": "regency",
+      "titleId": "Danau Tondano & Gunung Klabat",
+      "titleEn": "Lake Tondano & Mt. Klabat",
+      "locationLabel": "Minahasa · Tondano",
+      "file": "sulut_minahasa_01.webp",
+      "focalY": 0.42,
+      "credit": "SabatKu Horizons",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "",
+      "match": {
+        "districts": ["tondano", "airmadidi", "tomohon", "kawangkoan", "langowan"],
+        "regencies": ["minahasa", "minahasa utara", "minahasa selatan", "tomohon", "bitung"],
+        "provinces": ["sulawesi utara"],
+        "country": "ID",
+        "lat": 1.2400,
+        "lon": 124.9100,
+        "radiusKm": 120
+      }
+    },
+    {
+      "id": "sulut_prov_01",
+      "level": "province",
+      "titleId": "Pesona Bunaken, Sulawesi Utara",
+      "titleEn": "Bunaken Seascape, North Sulawesi",
+      "locationLabel": "Sulawesi Utara",
+      "file": "sulut_prov_01.webp",
+      "focalY": 0.44,
+      "credit": "SabatKu Horizons",
+      "license": "CC0 / Public Domain",
+      "sourceUrl": "",
+      "match": {
+        "districts": [],
+        "regencies": [],
+        "provinces": ["sulawesi utara"],
+        "country": "ID",
+        "lat": 1.6225,
+        "lon": 124.7562,
+        "radiusKm": 200
+      }
+    },
+    {
+      "id": "nusantara_dawn_01",
+      "level": "national",
+      "titleId": "Fajar Nusantara",
+      "titleEn": "Indonesian Dawn",
+      "locationLabel": "Nusantara",
+      "file": "nusantara_dawn_01.webp",
+      "focalY": 0.42,
+      "credit": "SabatKu",
+      "license": "Koleksi SabatKu",
+      "sourceUrl": "",
+      "match": {
+        "districts": [],
+        "regencies": [],
+        "provinces": [],
+        "country": "ID"
+      }
+    }
+  ]
+}
