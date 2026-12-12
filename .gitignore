@@ -8,3 +8,5 @@ horizons/raw/
 horizons/dist/
 bibles/.cache/
 bibles/dist/
+bibles/study-dist/
+.cache/
