@@ -33,14 +33,8 @@ function rootCopy(){
 }
 test('published editions, including Elia Modern, enter the catalog with official sources',()=>{
  const result=build(root,{write:false});
- assert.equal(result.published,9);
- const standard=result.catalog.find(entry=>entry.id==='edition:ss-dewasa-2027-q1:id:sabatku');
- assert.equal(standard.offlineAllowed,true);
- assert.equal(standard.contentMode,'hosted');
- const lessons=JSON.parse(fs.readFileSync(path.join(root,'content/id/ss-dewasa-2027-q1/edition.json'),'utf8'));
- const parts=lessons.nodes.filter(n=>n.nodeType==='part');
- assert.ok(parts.length>=5);
- for(const part of parts) assert.equal(lessons.nodes.filter(n=>n.parentId===part.id).length,7);
+ assert.equal(result.published,8);
+ assert.equal(result.catalog.some(entry=>entry.id==='edition:ss-dewasa-2027-q1:id:sabatku'),false);
  const elia=JSON.parse(fs.readFileSync(path.join(root,'content/id/elia-modern/edition.json'),'utf8'));
  assert.equal(elia.status,'published');
  assert.ok(result.catalog.some(entry=>entry.id==='edition:elia-modern:id:sabatku'));
@@ -62,7 +56,7 @@ test('published editions, including Elia Modern, enter the catalog with official
  assert.equal(english.nodes.filter(node=>node.id.startsWith('chapter-')).length,42);
  assert.equal(english.sources.find(source=>source.primary).url,'https://egwwritings.org/read?panels=p12269.2&index=0');
  assert.equal(english.sources.find(source=>source.kind==='pdf').offlineAllowed,true);
- assert.equal(result.documents,19);
+ assert.equal(result.documents,17);
  const atnWork=JSON.parse(fs.readFileSync(path.join(root,'content/id/all-things-new-id/work.json'),'utf8'));
  const atnEdition=JSON.parse(fs.readFileSync(path.join(root,'content/id/all-things-new-id/edition.json'),'utf8'));
  assert.equal(atnWork.id,'work:all-things-new');

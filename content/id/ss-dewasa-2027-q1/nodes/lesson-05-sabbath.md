@@ -1,9 +1,0 @@
-Bacalah untuk Pelajaran Pekan Ini: Daniel 9; Ibr. 10: 8–10; Ezra 7.
-
-AYAT HAFALAN: “Tetapi dia tertikam oleh karena pemberontakan kita, dia diremukkan oleh karena kejahatan kita; ganjaran yang mendatangkan keselamatan bagi kita ditimpakan kepadanya, dan oleh bilur-bilurnya kita menjadi sembuh” (Yes. 53: 5).
-
-Salah satu contoh doa syafaat yang paling indah dan penuh kuasa terdapat di dalam Daniel 9, ketika Daniel yang sudah lanjut usia memohon dengan sungguh-sungguh kepada Allah demi pemulihan Israel setelah beberapa dekade dalam penawanan. Ayat demi ayat dilantunkan dengan pengakuan Daniel atas dosa-dosanya dan “dosa bangsaku Israel” (Dan. 9: 20). Doanya memerikan teladan akan kebutuhan kita terhadap kasih karunia dan belas kasihan Allah karena itu mengungkapkan jurang pemisah antara Allah yang kudus dan umat manusia yang berdosa—suatu jurang yang hanya dapat dijembatani oleh Mesias, Allah yang menjadi manusia dan dengan demikian merupakan satu-satunya Pribadi yang dapat menjembatani jurang pemisah antara umat manusia dan Allah, dan, sekali lagi, yang pelayanan-Nya kita rayakan saat ini, 2.000 tahun kemudian.
-
-Mungkin itulah sebabnya pasal ini diakhiri dengan salah satu nubuat Mesianik yang paling memukau dan intens di dalam Perjanjian Lama, satu nubuat yang dengan kuat menubuatkan kedatangan Yesus, yang datang untuk menjembatani jurang pemisah tersebut. Nubuatannya membayangkan, berabad-abad sebelumnya, kata-kata ini: “yaitu tentang Yesus dari Nazaret; bagaimana Allah mengurapi Dia dengan Roh Kudus dan kuat kuasa, Dia, yang berjalan berkeliling sambil berbuat baik dan menyembuhkan semua orang yang dikuasai Iblis, sebab Allah menyertai Dia” (Kis. 10: 38).
-
-Di sini, di beberapa ayat dalam Daniel 9, kita melihat Yesus, sang Mesias, “Yang Diurapi”, yang pekerjaan penebusan-Nya demi kita diuraikan lebih dari lima ratus tahun sebelum hal itu diwujudkan dalam daging.
