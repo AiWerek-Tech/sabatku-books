@@ -1,0 +1,11 @@
+Bacalah untuk Pelajaran Pekan Ini: Daniel 8.
+
+AYAT HAFALAN: “Lalu datanglah ia ke tempat aku berdiri, dan ketika ia datang, terkejutlah aku dan jatuh tertelungkup, lalu ia berkata kepadaku: ‘Pahamilah, anak manusia, bahwa penglihatan itu mengenai akhir masa!’” (Dan. 8: 17).
+
+Meskipun dalam banyak hal mirip dengan Daniel 7, Daniel 8 mengembangkan sebuah tema yang tidak ditemukan di dalam Daniel 7, yaitu serangan terhadap Kristus, bukan sebagai manusia di bumi melainkan sebagai Imam Besar di Bait Suci surgawi.
+
+Daniel 8 sarat dengan gambaran dan bahasa Bait Suci. Sebagai contoh, binatang-binatang yang digunakan sebagai simbol dalam Daniel 7 adalah najis (singa, beruang, macan tutul), sedangkan yang digunakan dalam Daniel 8 adalah halal (domba jantan, kambing jantan). Selain itu, berbeda dengan binatang-binatang di dalam Daniel 7, binatang-binatang di dalam Daniel 8 adalah binatang-binatang Bait Suci, binatang yang digunakan dalam upacara Bait Suci Ibrani (bahkan digunakan pada Hari Pendamaian). Dengan menggunakan binatang-binatang ini sebagai simbol dari kerajaan-kerajaan (terutama berbeda dengan binatang-binatang yang digunakan dalam pasal sebelumnya), Tuhan tampaknya mengarahkan pikiran pembaca ke arah Bait Suci, dengan demikian memberikan petunjuk tentang bagaimana kita dapat memahami dan menafsirkan penglihatan tersebut.
+
+Daniel 8 juga menekankan elemen konflik, tetapi pada dua tingkat: sejarah (horizontal) dan rohani (vertikal). Kambing jantan menyerang domba jantan dan meraih kemenangan; tanduk kecil menyerang ke selatan (timur dan Palestina) dan meraih kemenangan. Namun kemudian, tanduk kecil itu melakukan sesuatu yang belum pernah dilakukan oleh kerajaan lain mana pun: ia melawan Panglima Bala Tentara di Bait Suci surgawi. Ini adalah dimensi vertikal dari serangannya: Ia melancarkan serangan terhadap Surga itu sendiri!
+
+Bagaimana hal itu bisa terjadi? Pelajarilah pelajaran pekan ini dan temukan jawabannya.

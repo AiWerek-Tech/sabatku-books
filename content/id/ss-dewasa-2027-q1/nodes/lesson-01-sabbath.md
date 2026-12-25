@@ -1,0 +1,9 @@
+Bacalah untuk Pelajaran Pekan Ini: Dan. 2: 28; Mat. 24: 15, 16; 2 Tes. 2: 3–8; Luk. 24: 27.
+
+AYAT HAFALAN: "Rahasia, yang ditanyakan tuanku raja, tidaklah dapat diberitahukan kepada raja oleh orang bijaksana, ahli jampi, orang berilmu atau ahli nujum. Tetapi di sorga ada Allah yang menyingkapkan rahasia-rahasia; Ia telah memberitahukan kepada tuanku raja Nebukadnezar apa yang akan terjadi pada hari-hari yang akan datang" (Daniel 2: 27, 28).
+
+Aalah satu kontribusi besar pemikiran Alkitab adalah konsep waktu linier, yaitu bahwa waktu bergerak dalam garis lurus dari suatu awal yang pasti menuju suatu akhir yang pasti. Pandangan ini bertentangan dengan gagasan bahwa waktu itu melingkar, siklis, sesuatu yang terus-menerus kembali ke awalnya, dan melewati semua siklus itu, berulang-ulang, tanpa akhir.
+
+Itu bukanlah model alkitabiah, yang mengajarkan bahwa dunia memiliki awal tertentu dalam waktu dan akhir yang tertentu. Dan meskipun kita mengetahui masa lalu, kita sebagai manusia lebih peduli dengan masa depan. Apa yang akan terjadi, kapan, dan mengapa? Yang paling penting, bagaimana hal itu akan memengaruhi kehidupan kita?
+
+Allah mengetahui kekhawatiran ini, itulah sebabnya Ia telah menyingkapkan masa depan kepada kita melalui nubuatan-nubuatan apokaliptik, meskipun Ia melakukannya dengan cara yang “aneh”: Ia menyembunyikan pekabaran tersebut di balik simbol-simbol dan gambaran-gambaran yang sering kali sulit dipahami, dengan demikian menarik perhatian kita pada keunikannya dan kepentingannya. Itulah sebabnya, selain menggunakan simbol-simbol dan gambaran-gambaran ini untuk membagikan rencana-Nya tentang masa depan kepada kita dan untuk menasihati kita, Tuhan telah menyediakan, di dalam Alkitab itu sendiri, metode untuk menafsirkan gambaran-gambaran dan simbol-simbol ini. Pekan ini, kita akan meneliti metode tersebut.

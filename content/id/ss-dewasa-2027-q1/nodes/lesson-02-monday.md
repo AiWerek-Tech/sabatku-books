@@ -1,0 +1,13 @@
+“Sesudah itu akan ada suatu kerajaan yang keempat, yang keras seperti besi, tepat seperti besi yang meremukkan dan menghancurkan segala sesuatu; dan seperti besi yang menghancur-luluhkan, maka kerajaan ini akan meremukkan dan menghancur-luluhkan semuanya” (Dan. 2: 40)
+
+“Lalu aku ingin mendapat penjelasan tentang binatang yang keempat itu, yang berbeda dengan segala binatang yang lain, yang sangat menakutkan, dengan gigi besinya dan kuku tembaganya, yang melahap dan meremukkan dan menginjak-injak sisanya dengan kakinya” (Dan. 7: 19). Lihat juga Daniel 7: 7.
+
+Kesamaan apakah yang terdapat di antara bahasa yang digunakan di dalam Daniel 7 untuk menggambarkan kerajaan keempat dan kata-kata yang digunakan untuk menggambarkannya di dalam Daniel 2?
+
+Binatang yang melambangkan Kekaisaran Romawi tidak seperti binatang lainnya. Daniel menggambarkannya sebagai “menakutkan dan mendahsyatkan, dan ia sangat kuat” (Dan. 7: 7). Itu adalah kekuatan yang tak terkalahkan, yang bertekad untuk menaklukkan melalui peperangan. The Cambridge Ancient History menunjukkan bahwa “sejak akhir abad ketiga [SM] dan seterusnya, kebijakan Romawi bersikap agresif, tidak memiliki minat untuk menyelesaikan perselisihan melalui negosiasi melainkan membuat tuntutan-tuntutan kepada bangsa-bangsa lain yang membuat perlawanan tidak dapat dihindari” (A. E. Austin, ed., [Cambridge Companion to the University Press, 1989, jld. 8, hlm. 382). Kekejaman menandai sikap Kekaisaran Romawi terhadap mereka yang ditaklukkannya, sebuah kekejaman yang dilambangkan oleh “gigi besinya” (Dan. 7: 19).
+
+Apakah yang akan terjadi pada Kekaisaran Romawi yang kuat itu? Bacalah Daniel 2: 41 dan Daniel 7: 24.
+
+Banyak alasan dapat diberikan untuk perpecahan Kekaisaran Romawi, tetapi pada kenyataannya serbuan besar-besaran, yang terus-menerus terjadi selama paruh kedua abad kelima, yang meruntuhkan Kekaisaran tersebut (The New Encyclopedia Britannica: Macropoedia, [Chicago: Encyclopaedia Britanica, Inc., 1981, edisi ke-15], jld. 15 hlm. 1.132).
+
+Tidak seperti tiga kuasa yang mendahuluinya, Roma tidak digantikan oleh kuasa tunggal lainnya sebagaimana cara Media-Persia menggantikan Babel atau Yunani menggantikan Media-Persia. Sebaliknya, kerajaan itu pecah menjadi bagian-bagian yang lebih kecil, tepat seperti yang ditunjukkan oleh penglihatan Daniel. Betapa menakjubkan bahwa Daniel, berabad-abad sebelum peristiwa ini, menggambarkan kejatuhan Roma kafir dengan begitu akurat. Jika Allah dapat memberi tahu masa depan dengan kerajinan-terperinci, pastilah Ia memegang masa depan pribadi kita di tangan-Nya juga. Bagaimanakah pengetahuan itu memberi Anda penghiburan, terutama di tengah-tengah pencobaan yang mengerikan?
