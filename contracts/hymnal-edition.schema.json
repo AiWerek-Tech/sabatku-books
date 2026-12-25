@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contracts.sabatku.org/schemas/v1/domains/hymnal/hymnal-edition.schema.json",
+  "title": "SabatKu Hymnal Edition Content Package v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "edition",
+    "categories",
+    "songs"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "sabatku-hymnal-edition-v1" },
+    "edition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "name",
+        "shortName",
+        "language",
+        "revision",
+        "updatedAt",
+        "attribution",
+        "license"
+      ],
+      "properties": {
+        "code": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,31}$" },
+        "name": { "type": "string", "minLength": 1 },
+        "shortName": { "type": "string", "minLength": 1 },
+        "language": { "type": "string", "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$" },
+        "country": { "type": ["string", "null"] },
+        "publisher": { "type": ["string", "null"] },
+        "copyrightNotice": { "type": ["string", "null"] },
+        "attribution": { "type": "string", "minLength": 1 },
+        "revision": { "type": "string", "minLength": 1 },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "license": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status", "holder", "offlineAllowed", "redistributionAllowed"],
+          "properties": {
+            "status": { "enum": ["PUBLIC_DOMAIN", "LICENSED", "BLOCKED_PENDING_LICENSE"] },
+            "holder": { "type": "string", "minLength": 1 },
+            "offlineAllowed": { "type": "boolean" },
+            "redistributionAllowed": { "type": "boolean" },
+            "evidence": { "type": ["string", "null"] }
+          }
+        }
+      }
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "nameId", "nameEn", "sortOrder"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "nameId": { "type": "string", "minLength": 1 },
+          "nameEn": { "type": "string", "minLength": 1 },
+          "sortOrder": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "curatedCollections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["slug", "titleId", "titleEn", "descriptionId", "descriptionEn", "worshipContext", "hymnIds", "sortOrder"],
+        "properties": {
+          "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "titleId": { "type": "string", "minLength": 1 },
+          "titleEn": { "type": "string", "minLength": 1 },
+          "descriptionId": { "type": "string" },
+          "descriptionEn": { "type": "string" },
+          "worshipContext": { "type": "string", "minLength": 1 },
+          "hymnIds": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9-]+:[a-z0-9]+$" } },
+          "sortOrder": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "songs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "number",
+          "title",
+          "licenseStatus",
+          "sections",
+          "performanceSequence"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+:[a-z0-9]+$" },
+          "number": { "type": "string", "minLength": 1, "maxLength": 16 },
+          "numberInt": { "type": ["integer", "null"], "minimum": 1 },
+          "title": { "type": "string", "minLength": 1 },
+          "originalTitle": { "type": ["string", "null"] },
+          "author": { "type": ["string", "null"] },
+          "composer": { "type": ["string", "null"] },
+          "arranger": { "type": ["string", "null"] },
+          "translator": { "type": ["string", "null"] },
+          "tuneName": { "type": ["string", "null"] },
+          "meter": { "type": ["string", "null"] },
+          "musicalKey": { "type": ["string", "null"] },
+          "timeSignature": { "type": ["string", "null"] },
+          "tempoBpm": { "type": ["integer", "null"], "minimum": 30, "maximum": 240 },
+          "scriptureRef": { "type": ["string", "null"] },
+          "themes": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+          "categories": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9-]+$" } },
+          "copyright": { "type": ["string", "null"] },
+          "story": {
+            "type": ["object", "null"],
+            "additionalProperties": false,
+            "required": ["storyId"],
+            "properties": {
+              "storyId": { "type": "string", "minLength": 1, "maxLength": 1600 },
+              "storyEn": { "type": ["string", "null"], "maxLength": 1200 },
+              "worshipNoteId": { "type": ["string", "null"], "maxLength": 240 },
+              "worshipNoteEn": { "type": ["string", "null"], "maxLength": 240 },
+              "topicId": { "type": ["string", "null"], "maxLength": 120 },
+              "topicEn": { "type": ["string", "null"], "maxLength": 120 },
+              "yearWritten": { "type": ["integer", "null"], "minimum": 300, "maximum": 2100 }
+            }
+          },
+          "licenseStatus": { "enum": ["PUBLIC_DOMAIN", "LICENSED", "BLOCKED_PENDING_LICENSE"] },
+          "sections": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["key", "type", "label", "body"],
+              "properties": {
+                "key": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+                "type": { "enum": ["VERSE", "CHORUS", "REFRAIN", "BRIDGE", "CODA", "INTRO", "OUTRO"] },
+                "label": { "type": "string", "minLength": 1 },
+                "body": { "type": "string", "minLength": 1 },
+                "chordBody": { "type": ["string", "null"] }
+              }
+            }
+          },
+          "performanceSequence": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }
+          },
+          "credits": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["role", "name"],
+              "properties": {
+                "role": { "enum": ["WORDS", "COMPOSER", "ARRANGER", "TRANSLATOR", "RECORDING", "ACCOMPANIMENT", "PUBLISHER"] },
+                "name": { "type": "string", "minLength": 1 },
+                "yearInfo": { "type": ["string", "null"] },
+                "note": { "type": ["string", "null"] }
+              }
+            }
+          },
+          "crossReferences": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["relationType"],
+              "properties": {
+                "relationType": { "enum": ["EDITION_EQUIVALENT", "SCRIPTURE", "TUNE_SHARED"] },
+                "targetHymnId": { "type": ["string", "null"] },
+                "targetEdition": { "type": ["string", "null"] },
+                "targetNumber": { "type": ["string", "null"] },
+                "bibleBook": { "type": ["string", "null"] },
+                "bibleChapter": { "type": ["integer", "null"], "minimum": 1 },
+                "bibleVerseStart": { "type": ["integer", "null"], "minimum": 1 },
+                "bibleVerseEnd": { "type": ["integer", "null"], "minimum": 1 }
+              }
+            }
+          },
+          "media": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["mediaId", "mediaType", "mimeType", "mediaRevision", "offlineAllowed", "licenseStatus"],
+              "properties": {
+                "mediaId": { "type": "string", "minLength": 1 },
+                "mediaType": { "enum": ["VOCAL", "INSTRUMENTAL", "NOTATION", "PRACTICE_STEM", "PRACTICE_CUE"] },
+                "partCode": { "type": ["string", "null"], "enum": ["S", "A", "T", "B", "K", "ORGAN", "PIANO", null] },
+                "pageNumber": { "type": "integer", "minimum": 1 },
+                "mimeType": { "type": "string", "minLength": 3 },
+                "url": { "type": ["string", "null"], "pattern": "^https://" },
+                "fallbackUrl": { "type": ["string", "null"], "pattern": "^https://" },
+                "bundledAssetPath": { "type": ["string", "null"] },
+                "sizeBytes": { "type": ["integer", "null"], "minimum": 1 },
+                "durationMs": { "type": ["integer", "null"], "minimum": 1 },
+                "sha256": { "type": ["string", "null"], "pattern": "^[a-f0-9]{64}$" },
+                "mediaRevision": { "type": "string", "minLength": 1 },
+                "offlineAllowed": { "type": "boolean" },
+                "licenseStatus": { "enum": ["PUBLIC_DOMAIN", "LICENSED", "BLOCKED_PENDING_LICENSE"] },
+                "attribution": { "type": ["string", "null"] }
+              }
+            }
+          },
+          "timings": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["mediaId", "mediaRevision", "sectionKey", "startMs", "endMs"],
+              "properties": {
+                "mediaId": { "type": "string", "minLength": 1 },
+                "mediaRevision": { "type": "string", "minLength": 1 },
+                "sectionKey": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+                "phraseIndex": { "type": "integer", "minimum": 0 },
+                "phraseText": { "type": ["string", "null"] },
+                "startMs": { "type": "integer", "minimum": 0 },
+                "endMs": { "type": "integer", "minimum": 1 }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

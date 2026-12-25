@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://contracts.sabatku.org/schemas/v1/domains/hymnal/hymnal-manifest.schema.json",
+  "title": "SabatKu Hymnal Static Content Manifest v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "contentVersion",
+    "minAppVersionCode",
+    "generatedAt",
+    "editions"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "sabatku-hymnal-manifest-v1"
+    },
+    "contentVersion": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "minAppVersionCode": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updatePolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "checkIntervalHours": { "type": "integer", "minimum": 1, "maximum": 720 },
+        "wifiRecommendedThresholdBytes": { "type": "integer", "minimum": 0 },
+        "allowRollback": { "type": "boolean" }
+      }
+    },
+    "collectionsUrl": {
+      "type": ["string", "null"],
+      "pattern": "^https://"
+    },
+    "collectionsSha256": {
+      "type": ["string", "null"],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "editions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "code",
+          "name",
+          "shortName",
+          "language",
+          "revision",
+          "releaseDate",
+          "packageUrl",
+          "packageFormat",
+          "compressedSizeBytes",
+          "uncompressedSizeBytes",
+          "sha256",
+          "songCount",
+          "capabilities",
+          "attribution",
+          "license"
+        ],
+        "properties": {
+          "code": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,31}$" },
+          "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+          "shortName": { "type": "string", "minLength": 1, "maxLength": 32 },
+          "language": { "type": "string", "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$" },
+          "country": { "type": ["string", "null"], "pattern": "^[A-Z]{2}$" },
+          "revision": { "type": "string", "minLength": 1, "maxLength": 64 },
+          "releaseDate": { "type": "string", "format": "date" },
+          "packageUrl": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "packageFormat": { "enum": ["json-v1", "sqlite-v1"] },
+          "audioIndexUrl": { "type": ["string", "null"], "pattern": "^https://" },
+          "notationIndexUrl": { "type": ["string", "null"], "pattern": "^https://" },
+          "practiceIndexUrl": { "type": ["string", "null"], "pattern": "^https://" },
+          "compressedSizeBytes": { "type": "integer", "minimum": 0 },
+          "uncompressedSizeBytes": { "type": "integer", "minimum": 0 },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "songCount": { "type": "integer", "minimum": 0 },
+          "capabilities": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "lyrics",
+              "vocalAudio",
+              "instrumentalAudio",
+              "notation",
+              "stanzaTimings",
+              "choirStems"
+            ],
+            "properties": {
+              "lyrics": { "type": "boolean" },
+              "vocalAudio": { "type": "boolean" },
+              "instrumentalAudio": { "type": "boolean" },
+              "notation": { "type": "boolean" },
+              "stanzaTimings": { "type": "boolean" },
+              "choirStems": { "type": "boolean" }
+            }
+          },
+          "attribution": { "type": "string", "minLength": 1 },
+          "license": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["status", "holder", "offlineAllowed", "redistributionAllowed"],
+            "properties": {
+              "status": { "enum": ["PUBLIC_DOMAIN", "LICENSED", "BLOCKED_PENDING_LICENSE"] },
+              "holder": { "type": "string", "minLength": 1 },
+              "offlineAllowed": { "type": "boolean" },
+              "redistributionAllowed": { "type": "boolean" },
+              "evidence": { "type": ["string", "null"] }
+            }
+          },
+          "deprecated": { "type": "boolean" },
+          "migrationNotes": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "deprecatedEditions": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,31}$" }
+    }
+  }
+}

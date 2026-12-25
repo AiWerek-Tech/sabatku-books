@@ -2,10 +2,14 @@
   "sourceRepository": "https://github.com/AiWerek-Tech/sabatku-contracts",
   "sourcePaths": {
     "digital-content.schema.json": "schemas/v1/domains/digital-content.schema.json",
-    "library-taxonomy.v1.json": "registries/library-taxonomy.v1.json"
+    "library-taxonomy.v1.json": "registries/library-taxonomy.v1.json",
+    "hymnal-edition.schema.json": "schemas/v1/domains/hymnal/hymnal-edition.schema.json",
+    "hymnal-manifest.schema.json": "schemas/v1/domains/hymnal/hymnal-manifest.schema.json"
   },
   "files": {
     "digital-content.schema.json": "339f03c6abe287aa5228f9bb6bab15d8d968748042a7e11b9d3404e88013a6ad",
-    "library-taxonomy.v1.json": "b7257e4e420f9da7e89e91ef07aadc3b835b18791dead3ef3b18ebcd86e64ae8"
+    "library-taxonomy.v1.json": "b7257e4e420f9da7e89e91ef07aadc3b835b18791dead3ef3b18ebcd86e64ae8",
+    "hymnal-edition.schema.json": "43d5745da4c391986c798c0b4bcdf1e3f5735244b7bb0da32e39275e38848a12",
+    "hymnal-manifest.schema.json": "3e4f492ef6dff0ffdb77868e91c795c43351610a43640673eae85dcc8da982da"
   }
 }
